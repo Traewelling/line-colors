@@ -3755,6 +3755,7 @@ svv-oebb,S3,osterreichische-bundesbahnen,4-81-3-1451275-5318936,#3ab048,#ffffff,
 svv-slb,R33,salzburger-lokalbahnen,,#c22438,#ffffff,,rectangle-rounded-corner,,,
 svv-slb,S1,salzburger-lokalbahnen,4-810007-1,#c22438,#ffffff,,rectangle-rounded-corner,,,
 svv-slb,S11,salzburger-lokalbahnen,4-810007-11,#c22438,#ffffff,,rectangle-rounded-corner,,,
+sweg-sudwest,MEX14b,,,#00a99d,#ffffff,,rectangle,Q142163698,10939,Südwestdeutsche Verkehrs-AG
 sweg-sudwest,RB42,,,#088c3c,#ffffff,,rectangle,Q142164210,10939,Südwestdeutsche Verkehrs-AG
 sweg-sudwest,RB42a,,,#f06c1c,#ffffff,,rectangle,Q142175919,10939,Südwestdeutsche Verkehrs-AG
 sweg-sudwest,RE42,,,#088c3c,#ffffff,,rectangle,Q142175963,10939,Südwestdeutsche Verkehrs-AG
@@ -3768,6 +3769,7 @@ sweg-sudwest,RB68,,,#ec2933,#ffffff,,rectangle,Q121096307,10939,Südwestdeutsche
 sweg-sudwest,RB68a,,,#d30630,#ffffff,,rectangle,Q142176574,10939,Südwestdeutsche Verkehrs-AG
 sweg-sudwest,RB69,,,#f27320,#ffffff,,rectangle,Q142176590,10939,Südwestdeutsche Verkehrs-AG
 sweg-sudwest,RB76,,,#aa0044,#ffffff,,rectangle,Q136692471,10939,Südwestdeutsche Verkehrs-AG
+sweg-sudwest,RE87,,,#9f5a2c,#ffffff,,rectangle,Q142175658,10939,Südwestdeutsche Verkehrs-AG
 sweg-sudwest,RS1,,,#1d4e9e,#ffffff,,pill,Q133798416,10939,Südwestdeutsche Verkehrs-AG
 sweg-sudwest,RS11,,,#009ddb,#ffffff,,pill,Q133798420,10939,Südwestdeutsche Verkehrs-AG
 sweg-sudwest,RS12,,,#74ba24,#ffffff,,pill,Q133798421,10939,Südwestdeutsche Verkehrs-AG
