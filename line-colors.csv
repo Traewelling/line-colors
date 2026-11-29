@@ -343,6 +343,7 @@ db-regio-ag-baden-wurttemberg,RE 87,,,#9f5a2c,#ffffff,,rectangle,Q142175658,1044
 db-regio-ag-baden-wurttemberg,RE 90,,,#e4007c,#ffffff,,rectangle,Q64512220,10443,DB Regio AG Baden-Württemberg
 db-regio-ag-baden-wurttemberg,RB 91,,,#afca0b,#ffffff,,rectangle,Q142175704,10443,DB Regio AG Baden-Württemberg
 db-regio-ag-baden-wurttemberg,RB 93,,,#009fe3,#ffffff,,rectangle,Q142175726,10443,DB Regio AG Baden-Württemberg
+db-regio-ag-baden-wurttemberg,MEX 90,db-regio-ag-baden-wurttemberg,90,#e5007d,#ffffff,,rectangle,Q141933530,10443,DB Regio AG Baden-Württemberg
 db-regio-ag-baden-wurttemberg,RE 200,db-regio-ag-baden-wurttemberg,re-200,#aa0344,#ffffff,,rectangle,Q114680512,10443,DB Regio AG Baden-Württemberg
 db-regio-bayern,RB 6,db-regio-ag-bayern,rb-6,#e50000,#ffffff,,rectangle,,10446,DB Regio AG Bayern
 db-regio-bayern,RB 10,db-regio-ag-bayern,rb-10,#90bf26,#ffffff,,rectangle,,10446,DB Regio AG Bayern
