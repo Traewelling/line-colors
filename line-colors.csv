@@ -557,7 +557,7 @@ db-regio-sudost,RE21,,,#e30613,#ffffff,,rectangle-rounded-corner,,10437,DB Regio
 db-regio-sudost,RE24,,,#00497f,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
 db-regio-sudost,RE30,,,#009edc,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
 db-regio-sudost,RE31,,,#e30613,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
-db-regio-sudost,S1,,,#e2001a,#ffffff,,pill,,10437,DB Regio AG Südost
+db-regio-sudost,S1,,,#e2001a,#ffffff,,pill,Q63435439,10437,DB Regio AG Südost
 db-regio-sudost,S1,db-regio-ag-sudost,4-800486-1,#f5de2b,#000000,,pill,Q56600177,10437,DB Regio AG Südost
 db-regio-sudost,S2,db-regio-ag-sudost,4-8004a9-2,#18a2e3,#ffffff,,pill,Q56809294,10437,DB Regio AG Südost
 db-regio-sudost,S3,db-regio-ag-sudost,4-800486-3,#e1001e,#ffffff,,pill,Q62749908,10437,DB Regio AG Südost
