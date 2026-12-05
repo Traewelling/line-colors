@@ -2903,6 +2903,7 @@ nrw-sbahn,S 3,db-regio-ag-nrw,4-8003l1-3,#fff200,#000000,,pill,,10436,DB Regio A
 nrw-sbahn,S 4,db-regio-ag-nrw,4-800337-4,#f5821f,#ffffff,,pill,,10436,DB Regio AG NRW
 nrw-sbahn,S 5,db-regio-ag-nrw,4-800354-5,#80c342,#ffffff,,pill,,10436,DB Regio AG NRW
 nrw-sbahn,S 6,db-regio-ag-nrw,4-8003s-6,#e21d3c,#ffffff,,pill,,10436,DB Regio AG NRW
+nrw-sbahn,S 7,rheinruhrbahn-transdev,4-tdrr-s7,#00afb5,#ffffff,,pill,,14173,RheinRuhrBahn
 nrw-sbahn,S 8,db-regio-ag-nrw,4-800354-8,#b23815,#ffffff,,pill,,10436,DB Regio AG NRW
 nrw-sbahn,S 9,db-regio-ag-nrw,4-8003l1-9,#c6168d,#ffffff,,pill,,10436,DB Regio AG NRW
 nrw-sbahn,S 11,db-regio-ag-nrw,4-8003s-11,#f26522,#ffffff,,pill,,10436,DB Regio AG NRW
@@ -5778,6 +5779,7 @@ vrr-rheinbahn,O5,,,#f1db68,#000000,#f1db68,rectangle,,7764,Rheinbahn Bus
 vrr-rheinbahn,O6,,,#f1db68,#000000,#f1db68,rectangle,,7764,Rheinbahn Bus
 vrr-rheinbahn,O10,,,#f1db68,#000000,#f1db68,rectangle,,7764,Rheinbahn Bus
 vrr-rheinbahn,O11,,,#f1db68,#000000,#f1db68,rectangle,,7764,Rheinbahn Bus
+vrr-rheinbahn,O12,,,#f1db68,#000000,#f1db68,rectangle,,7764,Rheinbahn Bus
 vrr-rheinbahn,O13,,,#f1db68,#000000,#f1db68,rectangle,,7764,Rheinbahn Bus
 vrr-rheinbahn,O14,,,#f1db68,#000000,#f1db68,rectangle,,7764,Rheinbahn Bus
 vrr-rheinbahn,O15,,,#f1db68,#000000,#f1db68,rectangle,,7764,Rheinbahn Bus
@@ -7561,7 +7563,7 @@ wt-padersprinter,42,,5-vph063-42,#9d9d9c,#ffffff,,rectangle,,9316,Padersprinter
 wt-padersprinter,43,,5-vph063-43,#9d9d9c,#ffffff,,rectangle,,9316,Padersprinter
 wt-padersprinter,44,,5-vph063-44,#9d9d9c,#ffffff,,rectangle,,9316,Padersprinter
 wt-padersprinter,45,,5-vph063-45,#9d9d9c,#ffffff,,rectangle,,9316,Padersprinter
-wt-padersprinter,46ALF,,9-vph063-46alf,#ffffff,#9d9d9c,#9d9d9c,rectangle,,9316,Padersprinter
+wt-padersprinter,46,,9-vph063-46alf,#ffffff,#9d9d9c,#9d9d9c,rectangle,,9316,Padersprinter
 wt-padersprinter,47,,5-vph063-47,#9d9d9c,#ffffff,,rectangle,,9316,Padersprinter
 wt-padersprinter,48,,5-vph063-48,#9d9d9c,#ffffff,,rectangle,,9316,Padersprinter
 wt-padersprinter,100,,5-vph063-100,#8e97cb,#ffffff,,rectangle,,9316,Padersprinter
