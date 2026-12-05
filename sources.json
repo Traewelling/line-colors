@@ -652,6 +652,9 @@
             },
             {
                 "github": "SpielenmitLili"
+            },
+            {
+                "github": "moorjan"
             }
         ],
         "sources": [
@@ -670,6 +673,10 @@
             {
                 "name": "NASA Netzplan - Sachsen-Anhalt",
                 "source": "https://www.mein-takt.de/fileadmin/content/mein-takt/fahrplan/landesnetz/Liniennetzplan_Mein-Takt.pdf"
+            },
+			{
+                "name": "NASA Linienverzeichnis - Sachsen-Anhalt",
+                "source": "https://www.mein-takt.de/fileadmin/content/mein-takt/fahrplan/landesnetz/Linienverzeichnis_Mein-Takt.pdf"
             }
         ]
     },
@@ -2975,6 +2982,20 @@
             }
         ]
     },
+	{
+		"shortOperatorName": "nasa-kvg-salzland",
+    	"contributors": [
+			{
+	      	  "github": "moorjan"
+			}
+		],
+		"sources": [
+			{
+				 "name": "KVG Salzland Liniennetzpläne (Salzlandkreis, Aschersleben, Bernburg, Schönebeck)",
+      	    	 "source": "https://www.kvg-salzland.de/liniennetzplaene/"
+			 }
+	   ]
+	},
     {
         "shortOperatorName": "nvm-wvv",
         "contributors": [

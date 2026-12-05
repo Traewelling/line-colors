@@ -535,10 +535,29 @@ db-regio-nordost,S2,db-regio-ag-nordost,4-800156-2,#a0138e,#ffffff,,rectangle,,1
 db-regio-nordost,S2X,db-regio-ag-nordost,4-800156-2x,#a0138e,#ffffff,,rectangle,,10434,DB Regio AG Nordost
 db-regio-nordost,S3,db-regio-ag-nordost,4-800156-3,#a64c35,#ffffff,,rectangle,,10434,DB Regio AG Nordost
 db-regio-sudost,RB 51,db-regio-ag-sudost,rb-51,#469cd7,#ffffff,,rectangle,,10437,DB Regio AG Südost
+db-regio-sudost,RB35,,,#00497f,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RB36,,,#00497f,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RB40,,,#86bc25,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RB41,,,#f7a600,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RB43,,,#e30613,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RB44,,,#00497f,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RB47,,,#cda37d,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RB50,,,#86bc25,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RB77,,,#009edc,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
 db-regio-sudost,RE 7,db-regio-ag-sudost,re-7,#992e00,#ffffff,,rectangle,Q1885609,10437,DB Regio AG Südost
 db-regio-sudost,RE 13,db-regio-ag-sudost,re-13,#ebaa3b,#ffffff,,rectangle,Q113505112,10437,DB Regio AG Südost
 db-regio-sudost,RE 14,db-regio-ag-sudost,re-14,#a98956,#ffffff,,rectangle,,10437,DB Regio AG Südost
 db-regio-sudost,RE 57,db-regio-ag-sudost,re-57,#992e00,#ffffff,,rectangle,,10437,DB Regio AG Südost
+db-regio-sudost,RE4,,,#00497f,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RE6,,,#00497f,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RE10,,,#f7a600,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RE11,,,#e30613,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RE20,,,#009641,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RE21,,,#e30613,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RE24,,,#00497f,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RE30,,,#009edc,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RE31,,,#e30613,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,S1,,,#e2001a,#ffffff,,pill,,10437,DB Regio AG Südost
 db-regio-sudost,S1,db-regio-ag-sudost,4-800486-1,#f5de2b,#000000,,pill,Q56600177,10437,DB Regio AG Südost
 db-regio-sudost,S2,db-regio-ag-sudost,4-8004a9-2,#18a2e3,#ffffff,,pill,Q56809294,10437,DB Regio AG Südost
 db-regio-sudost,S3,db-regio-ag-sudost,4-800486-3,#e1001e,#ffffff,,pill,Q62749908,10437,DB Regio AG Südost
@@ -2804,6 +2823,52 @@ naldo-willy-kopp,361,,,#f9a72b,#ffffff,,pill,,8159,Fa. Willy Kopp Omnibusverkehr
 naldo-willy-kopp,362,,,#f68712,#ffffff,,pill,,8159,Fa. Willy Kopp Omnibusverkehr
 naldo-willy-kopp,363,,,#00a650,#ffffff,,pill,,8159,Fa. Willy Kopp Omnibusverkehr
 naldo-willy-kopp,364,,,#00adea,#ffffff,,pill,,8159,Fa. Willy Kopp Omnibusverkehr
+nasa-kvg-salzland,110,,,#7a7b7a,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,111,,,#70a33c,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,112,,,#a4c41a,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,113,,,#2a2c87,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,114,,,#01a242,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,115,,,#c94e97,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,116,,,#d0af57,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,117,,,#714d8d,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,118,,,#40c7f4,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,119,,,#c87eaf,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,120,,,#714e8d,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,121,,,#9192c0,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,122,,,#f2a488,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,123,,,#4e9e72,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,125,,,#e8646f,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,126,,,#95af34,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,130A,,,#f7a500,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,130B,,,#2a2c87,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,131,,,#d9c849,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,132,,,#fec125,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,133,,,#4e9e72,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,134,,,#566592,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,135,,,#2390cf,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,136,,,#9192c0,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,137,,,#95af34,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,138,,,#9d9f93,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,139,,,#f27839,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,140,,,#f69450,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,141,,,#e40e4f,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,142,,,#f39100,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,143,,,#188136,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,144,,,#fec125,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,145,,,#9192c0,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,146,,,#c7beac,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,147,,,#714d8d,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,148,,,#f69450,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,149,,,#40c7f4,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,150,,,#efa725,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,151,,,#89b6cf,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,153,,,#8bc19d,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,156,,,#ed1e3a,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,157,,,#d0af57,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,158,,,#6c6ba9,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,159,,,#b34588,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,160,,,#1667b3,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
+nasa-kvg-salzland,161,,,#3e9eab,#ffffff,,circle,Q1787835,de:nasa:15089,KVG Salzland
 neb-niederbarnimer-eisenbahn,RB12,neb-niederbarnimer-eisenbahn,rb-12,#a5027d,#ffffff,,rectangle,,10912,NEB Niederbarnimer Eisenbahn
 neb-niederbarnimer-eisenbahn,RB25,neb-niederbarnimer-eisenbahn,rb-25,#007cb0,#ffffff,,rectangle,,10912,NEB Niederbarnimer Eisenbahn
 neb-niederbarnimer-eisenbahn,RB26,neb-niederbarnimer-eisenbahn,rb-26,#009686,#ffffff,,rectangle,,10912,NEB Niederbarnimer Eisenbahn
