@@ -4231,6 +4231,20 @@
         ]
     },
     {
+        "shortOperatorName": "vbb-bvg-bus",
+        "contributors": [
+            {
+                "github": "kajwich"
+            }
+        ],
+        "sources": [
+            {
+                "name": "BVG Bus- und Fährnetz",
+                "source": "https://www.bvg.de/dam/jcr:ee4647c3-ce1e-4b0a-9546-b1848b85ee7e/BVG_BusNetz_ABC_Web_202401.pdf"
+            }
+        ]
+    },
+    {
         "shortOperatorName": "vbb-bvg-tram",
         "contributors": [
             {
