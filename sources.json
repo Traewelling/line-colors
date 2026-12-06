@@ -1,4 +1,18 @@
 [
+	{
+        "shortOperatorName": "abellio-md",
+        "contributors": [
+            {
+                "github": "hosekobold50"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Abellio Liniennetzplan 2024",
+                "source": "https://de.wikipedia.org/wiki/Abellio_Rail_Mitteldeutschland#/media/Datei:Netzplan_Saale-Th%C3%BCringen-S%C3%BCdharz_V2024.2.png"
+            }
+        ]
+	},
     {
         "shortOperatorName": "agilis",
         "contributors": [
@@ -655,6 +669,9 @@
             },
             {
                 "github": "moorjan"
+            },
+			{
+                "github": "hosekobold50"
             }
         ],
         "sources": [
@@ -677,6 +694,10 @@
 			{
                 "name": "NASA Linienverzeichnis - Sachsen-Anhalt",
                 "source": "https://www.mein-takt.de/fileadmin/content/mein-takt/fahrplan/landesnetz/Linienverzeichnis_Mein-Takt.pdf"
+			},
+			{
+                "name": "Liniennetzplan Thürigen 2025",
+                "source": "https://assets.static-bahn.de/dam/jcr:cb3dfd17-0353-40e4-a743-68f46f24099e/Streckennetz_Thueringen2026.2025-12-22-15-45-22.pdf"
             }
         ]
     },
@@ -691,6 +712,20 @@
             {
                 "name": "Liniennetzplan Kurhessenbahn",
                 "source": "https://assets.static-bahn.de/dam/jcr:b737f134-1813-418d-87a9-20738d930f0b/245174-325972.2022-12-12-08-23-18.pdf"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "db-regionetz-oberweisbacher-berg-schwarzatalb",
+        "contributors": [
+            {
+                "github": "hosekobold50"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Liniennetzplan Thürigen 2025",
+                "source": "https://assets.static-bahn.de/dam/jcr:cb3dfd17-0353-40e4-a743-68f46f24099e/Streckennetz_Thueringen2026.2025-12-22-15-45-22.pdf"
             }
         ]
     },
@@ -1465,6 +1500,20 @@
             {
                 "name": "HNV Liniennetzplan Landkreis Heilbronn 2026",
                 "source": "https://www.h3nv.de/fileadmin/pdf/liniennetzplan-lkhn.pdf"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "hsb",
+        "contributors": [
+            {
+                "github": "hosekobold50"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Liniennetzplan Thürigen 2025",
+                "source": "https://assets.static-bahn.de/dam/jcr:cb3dfd17-0353-40e4-a743-68f46f24099e/Streckennetz_Thueringen2026.2025-12-22-15-45-22.pdf"
             }
         ]
     },
@@ -4906,6 +4955,34 @@
         ]
     },
     {
+        "shortOperatorName": "vmt-gvb-tram",
+        "contributors": [
+            {
+                "github": "hosekobold50"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Netzplan Gera",
+                "source": "https://www.gvbgera.de/fileadmin/user_upload/Downloads/GVB/GVB-Liniennetzplan.pdf"
+            }
+        ]
+    },
+	    {
+        "shortOperatorName": "vmt-gvb-bus",
+        "contributors": [
+            {
+                "github": "hosekobold50"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Netzplan Gera",
+                "source": "https://www.gvbgera.de/fileadmin/user_upload/Downloads/GVB/GVB-Liniennetzplan.pdf"
+            }
+        ]
+	},
+    {
         "shortOperatorName": "vmt-jena-bus",
         "contributors": [
             {
@@ -4933,6 +5010,20 @@
             }
         ]
     },
+	{
+        "shortOperatorName": "vmt-rvg-bus",
+        "contributors": [
+            {
+                "github": "hosekobold50"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Netzplan rvg",
+                "source": "https://www.bus-greiz.de/files/176660CFDDA/Landkreis-Liniennetzplan.pdf"
+            }
+        ]
+	},
     {
         "shortOperatorName": "vmt-weimar",
         "contributors": [
