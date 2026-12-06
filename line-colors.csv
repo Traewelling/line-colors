@@ -4682,24 +4682,24 @@ vmt-evag-tram,3,,8-rmteva-3,#67095f,#ffffff,,rectangle,,11742,Erfurter Verkehrsb
 vmt-evag-tram,4,,8-rmteva-4,#007ac3,#ffffff,,rectangle,,11742,Erfurter Verkehrsbetriebe AG
 vmt-evag-tram,5,,8-rmteva-5,#00883c,#ffffff,,rectangle,,11742,Erfurter Verkehrsbetriebe AG
 vmt-evag-tram,6,,8-rmteva-6,#78ac28,#ffffff,,rectangle,,11742,Erfurter Verkehrsbetriebe AG
-vmt-gvb-tram,1,,,#f18700,#ffffff,,rectangle,,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-tram,2,,,#fbba00,#ffffff,,rectangle,,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-tram,3,,,#e30018,#ffffff,,rectangle,,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,10,,,#e25328a,#ffffff,,circle,,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,11,,,#65b2e4,#ffffff,,circle,,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,12,,,#009bac,#ffffff,,circle,,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,13,,,#009a93,#ffffff,,circle,,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,14,,,#6ebd8a,#ffffff,,circle,,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,15,,,#afca05,#ffffff,,circle,,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,16,,,#a0a341,#ffffff,,circle,,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,17,,,#0080c8,#ffffff,,circle,,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,18,,,#76b828,#ffffff,,circle,,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,19,,,#aad19a,#ffffff,,circle,,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,20,,,#c7007e,#ffffff,,circle,,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,23,,,#5c62aa,#ffffff,,circle,,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,24,,,#d0a9d0,#ffffff,,circle,,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,25,,,#009647,#ffffff,,circle,,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,26,,,#62c3d0,#ffffff,,circle,,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-tram,1,,,#f18700,#ffffff,,rectangle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-tram,2,,,#fbba00,#ffffff,,rectangle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-tram,3,,,#e30018,#ffffff,,rectangle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-bus,10,,,#e25328a,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-bus,11,,,#65b2e4,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-bus,12,,,#009bac,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-bus,13,,,#009a93,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-bus,14,,,#6ebd8a,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-bus,15,,,#afca05,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-bus,16,,,#a0a341,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-bus,17,,,#0080c8,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-bus,18,,,#76b828,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-bus,19,,,#aad19a,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-bus,20,,,#c7007e,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-bus,23,,,#5c62aa,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-bus,24,,,#d0a9d0,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-bus,25,,,#009647,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-bus,26,,,#62c3d0,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
 vmt-rvg-bus,200,,,#1b0d8a,#ffffff,,circle,,,10278,RVG Regionalverkehr Gera/Land
 vmt-rvg-bus,201,,,#822a00,#ffffff,,circle,,,10278,RVG Regionalverkehr Gera/Land
 vmt-rvg-bus,203,,,#f97424,#ffffff,,circle,,,10278,RVG Regionalverkehr Gera/Land
