@@ -583,7 +583,7 @@ db-regio-sudost,S8,db-regio-ag-sudost,4-8004a9-8,#5c2582,#ffffff,,pill,Q63213955
 db-regio-sudost,S9,db-regio-ag-sudost,4-8004a9-9,#be006b,#ffffff,,pill,Q63217750,10437,DB Regio AG Südost
 db-regio-sudost,S11,db-regio-ag-sudost,,#309f98,#ffffff,,pill,Q131460494,10437,DB Regio AG Südost
 db-regio-sudost,RB52,db-regio-ag-sudost,,#841912,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
-db-regio-sudost,RB53,db-regio-ag-sudost,,#8e61354,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RB53,db-regio-ag-sudost,,#e61354,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
 db-regionetz-kurhessenbahn,RB4,,,#ec1f25,#ffffff,,rectangle,,10441,DB RegioNetz Verkehrs GmbH Kurhessenbahn
 db-regionetz-kurhessenbahn,RB38,,,#73c15f,#ffffff,,rectangle,,10441,DB RegioNetz Verkehrs GmbH Kurhessenbahn
 db-regionetz-kurhessenbahn,RB39,,,#0bb14c,#ffffff,,rectangle,,10441,DB RegioNetz Verkehrs GmbH Kurhessenbahn
