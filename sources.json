@@ -652,6 +652,9 @@
             },
             {
                 "github": "SpielenmitLili"
+            },
+            {
+                "github": "moorjan"
             }
         ],
         "sources": [
@@ -670,6 +673,10 @@
             {
                 "name": "NASA Netzplan - Sachsen-Anhalt",
                 "source": "https://www.mein-takt.de/fileadmin/content/mein-takt/fahrplan/landesnetz/Liniennetzplan_Mein-Takt.pdf"
+            },
+			{
+                "name": "NASA Linienverzeichnis - Sachsen-Anhalt",
+                "source": "https://www.mein-takt.de/fileadmin/content/mein-takt/fahrplan/landesnetz/Linienverzeichnis_Mein-Takt.pdf"
             }
         ]
     },
@@ -2971,6 +2978,20 @@
             }
         ]
     },
+	{
+		"shortOperatorName": "nasa-kvg-salzland",
+    	"contributors": [
+			{
+	      	  "github": "moorjan"
+			}
+		],
+		"sources": [
+			{
+				 "name": "KVG Salzland Liniennetzpläne (Salzlandkreis, Aschersleben, Bernburg, Schönebeck)",
+      	    	 "source": "https://www.kvg-salzland.de/liniennetzplaene/"
+			 }
+	   ]
+	},
     {
         "shortOperatorName": "nvm-wvv",
         "contributors": [
@@ -3907,6 +3928,18 @@
         "sources": {
             "name": "SBB Liniennetzplan Fernverkehr, gültig ab 15.12.2025",
             "source": "https://company.sbb.ch/content/dam/infrastruktur/trafimage/karten/FV-Liniennetzplan-de.pdf"
+        }
+    },
+    {
+        "shortOperatorName": "sl",
+        "contributors": [
+            {
+                "github": "teogramm"
+            }
+        ],
+        "sources": {
+                "name": "Stockholm - Spårtrafikkarta",
+                "source": "https://images.ctfassets.net/9t2ujbulz1j7/KPuTvfWiEovOdFcO8q2kQ/b37312b61e82f24a52502a05b425ec4c/SL_Spartrafikkarta_250414.png"
         }
     },
     {
