@@ -881,7 +881,6 @@ hans,RB34,hanseatische-eisenbahn-gmbh,rb-34,#0066ad,#ffffff,,rectangle,,10927,Ha
 hans,RB73,hanseatische-eisenbahn-gmbh,rb-73,#009686,#ffffff,,rectangle,,10927,Hanseatische Eisenbahn GmbH
 hans,RB74,hanseatische-eisenbahn-gmbh,rb-74,#0066ad,#ffffff,,rectangle,,10927,Hanseatische Eisenbahn GmbH
 hans,RE27,hanseatische-eisenbahn-gmbh,re27,#399fdf,#ffffff,,rectangle,,10927,Hanseatische Eisenbahn GmbH
-hsb,HSB,,,#4d56a2,#ffffff,,rectangle-rounded-corner,,10875,Harzer Schmalspurbahn
 hlb,RB21,hlb-hessenbahn-gmbh,hlb-rb21,#007ec5,#ffffff,,rectangle-rounded-corner,,11046,Hessische Landesbahn GmbH
 hlb,RB29,hlb-hessenbahn-gmbh,hlb-rb29,#c77db4,#ffffff,,rectangle-rounded-corner,,11046,Hessische Landesbahn GmbH
 hlb,RB37,hlb-hessenbahn-gmbh,hlb-rb37,#970c7e,#ffffff,,rectangle-rounded-corner,,11046,Hessische Landesbahn GmbH
@@ -902,6 +901,7 @@ hlb,RE59,hlb-hessenbahn-gmbh,hlb-re59,#970c7e,#ffffff,,rectangle-rounded-corner,
 hlb,RE24,hlb-hessenbahn-gmbh,hlb-re24,#007ec5,#ffffff,,rectangle-rounded-corner,,11046,Hessische Landesbahn GmbH
 hlb,RE98,hlb-hessenbahn-gmbh,hlb-re98,#e3a02e,#ffffff,,rectangle-rounded-corner,,11046,Hessische Landesbahn GmbH
 hlb,RE99,hlb-hessenbahn-gmbh,hlb-re99,#e3a02e,#ffffff,,rectangle-rounded-corner,,11046,Hessische Landesbahn GmbH
+hsb,HSB,,,#4d56a2,#ffffff,,rectangle-rounded-corner,,10875,Harzer Schmalspurbahn
 hnv-db-bus,602,,,#ffffff,#d5b15f,,rectangle,,13517,Bus (Region)
 hnv-db-bus,602R,,,#ffffff,#d5b15f,,rectangle,,13517,Bus (Region)
 hnv-db-bus,604,,,#ffffff,#00a9c1,,rectangle,,13517,Bus (Region)
@@ -4682,9 +4682,6 @@ vmt-evag-tram,3,,8-rmteva-3,#67095f,#ffffff,,rectangle,,11742,Erfurter Verkehrsb
 vmt-evag-tram,4,,8-rmteva-4,#007ac3,#ffffff,,rectangle,,11742,Erfurter Verkehrsbetriebe AG
 vmt-evag-tram,5,,8-rmteva-5,#00883c,#ffffff,,rectangle,,11742,Erfurter Verkehrsbetriebe AG
 vmt-evag-tram,6,,8-rmteva-6,#78ac28,#ffffff,,rectangle,,11742,Erfurter Verkehrsbetriebe AG
-vmt-gvb-tram,1,,,#f18700,#ffffff,,rectangle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-tram,2,,,#fbba00,#ffffff,,rectangle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-tram,3,,,#e30018,#ffffff,,rectangle,,10272,Verkehrs- und Betriebsgesellschaft Gera
 vmt-gvb-bus,10,,,#e25328a,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
 vmt-gvb-bus,11,,,#65b2e4,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
 vmt-gvb-bus,12,,,#009bac,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
@@ -4700,21 +4697,9 @@ vmt-gvb-bus,23,,,#5c62aa,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellscha
 vmt-gvb-bus,24,,,#d0a9d0,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
 vmt-gvb-bus,25,,,#009647,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
 vmt-gvb-bus,26,,,#62c3d0,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-rvg-bus,200,,,#1b0d8a,#ffffff,,circle,,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,201,,,#822a00,#ffffff,,circle,,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,203,,,#f97424,#ffffff,,circle,,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,204,,,#ad0009,#ffffff,,circle,,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,205,,,#e7918a,#ffffff,,circle,,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,208,,,#ead210,#ffffff,,circle,,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,219,,,#822a00,#ffffff,,circle,,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,220,,,#88b117,#ffffff,,circle,,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,222,,,#c5009e,#ffffff,,circle,,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,225,,,#c5009e,#ffffff,,circle,,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,226,,,#ad0009,#ffffff,,circle,,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,227,,,#ead210,#ffffff,,circle,,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,229,,,#88b117,#ffffff,,circle,,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,233,,,#f97424,#ffffff,,circle,,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,251,,,#f97424,#ffffff,,circle,,,10278,RVG Regionalverkehr Gera/Land
+vmt-gvb-tram,1,,,#f18700,#ffffff,,rectangle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-tram,2,,,#fbba00,#ffffff,,rectangle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-tram,3,,,#e30018,#ffffff,,rectangle,,10272,Verkehrs- und Betriebsgesellschaft Gera
 vmt-jena-bus,10,,5-rmtjnv-10,#77c3ee,#ffffff,,pill,,10283,Jenaer Nahverkehr GmbH
 vmt-jena-bus,11,,5-rmtjnv-11,#2f277e,#ffffff,,pill,,10283,Jenaer Nahverkehr GmbH
 vmt-jena-bus,12,,5-rmtjnv-12,#4295b9,#ffffff,,pill,,10283,Jenaer Nahverkehr GmbH
@@ -4736,6 +4721,21 @@ vmt-jena-tram,2,,8-rmtjnv-2,#f0ba46,#ffffff,,rectangle,,10283,Jenaer Nahverkehr 
 vmt-jena-tram,3,,,#765c1b,#ffffff,,rectangle,,10283,Jenaer Nahverkehr GmbH
 vmt-jena-tram,4,,8-rmtjnv-4,#c92d24,#ffffff,,rectangle,,10283,Jenaer Nahverkehr GmbH
 vmt-jena-tram,5,,8-rmtjnv-5,#633271,#ffffff,,rectangle,,10283,Jenaer Nahverkehr GmbH
+vmt-rvg-bus,200,,,#1b0d8a,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
+vmt-rvg-bus,201,,,#822a00,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
+vmt-rvg-bus,203,,,#f97424,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
+vmt-rvg-bus,204,,,#ad0009,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
+vmt-rvg-bus,205,,,#e7918a,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
+vmt-rvg-bus,208,,,#ead210,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
+vmt-rvg-bus,219,,,#822a00,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
+vmt-rvg-bus,220,,,#88b117,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
+vmt-rvg-bus,222,,,#c5009e,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
+vmt-rvg-bus,225,,,#c5009e,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
+vmt-rvg-bus,226,,,#ad0009,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
+vmt-rvg-bus,227,,,#ead210,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
+vmt-rvg-bus,229,,,#88b117,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
+vmt-rvg-bus,233,,,#f97424,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
+vmt-rvg-bus,251,,,#f97424,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
 vmt-weimar,1,,,#d42987,#ffffff,,circle,,10287,Stadtwirtschaft Weimar GmbH
 vmt-weimar,2,,,#5e111a,#ffffff,,circle,,10287,Stadtwirtschaft Weimar GmbH
 vmt-weimar,3,,,#00aba9,#ffffff,,circle,,10287,Stadtwirtschaft Weimar GmbH
