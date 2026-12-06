@@ -901,7 +901,6 @@ hlb,RE59,hlb-hessenbahn-gmbh,hlb-re59,#970c7e,#ffffff,,rectangle-rounded-corner,
 hlb,RE24,hlb-hessenbahn-gmbh,hlb-re24,#007ec5,#ffffff,,rectangle-rounded-corner,,11046,Hessische Landesbahn GmbH
 hlb,RE98,hlb-hessenbahn-gmbh,hlb-re98,#e3a02e,#ffffff,,rectangle-rounded-corner,,11046,Hessische Landesbahn GmbH
 hlb,RE99,hlb-hessenbahn-gmbh,hlb-re99,#e3a02e,#ffffff,,rectangle-rounded-corner,,11046,Hessische Landesbahn GmbH
-hsb,HSB,,,#4d56a2,#ffffff,,rectangle-rounded-corner,,10875,Harzer Schmalspurbahn
 hnv-db-bus,602,,,#ffffff,#d5b15f,,rectangle,,13517,Bus (Region)
 hnv-db-bus,602R,,,#ffffff,#d5b15f,,rectangle,,13517,Bus (Region)
 hnv-db-bus,604,,,#ffffff,#00a9c1,,rectangle,,13517,Bus (Region)
@@ -1050,6 +1049,7 @@ hnv-zartmann,X91,,,#7ab51d,#ffffff,,rectangle-rounded-corner,,13517,Bus (Region)
 hnv-zartmann,X93,,,#dd5f9b,#ffffff,,rectangle-rounded-corner,,13517,Bus (Region)
 hnv-zartmann,X95,,,#003c67,#ffffff,,rectangle-rounded-corner,,13517,Bus (Region)
 hnv-zuegel,636,,,#ffffff,#949b4f,,rectangle,,13517,Bus (Region)
+hsb,HSB,,,#4d56a2,#ffffff,,rectangle-rounded-corner,,10875,Harzer Schmalspurbahn
 hvv-akn,A 1,,,#f7931d,#ffffff,,pill,Q19368804,10833,AKN Eisenbahn AG
 hvv-akn,A 2,,,#f7931d,#ffffff,,pill,Q19582807,10833,AKN Eisenbahn AG
 hvv-akn,A 3,,,#f7931d,#ffffff,,pill,Q19606155,10833,AKN Eisenbahn AG
@@ -4682,7 +4682,7 @@ vmt-evag-tram,3,,8-rmteva-3,#67095f,#ffffff,,rectangle,,11742,Erfurter Verkehrsb
 vmt-evag-tram,4,,8-rmteva-4,#007ac3,#ffffff,,rectangle,,11742,Erfurter Verkehrsbetriebe AG
 vmt-evag-tram,5,,8-rmteva-5,#00883c,#ffffff,,rectangle,,11742,Erfurter Verkehrsbetriebe AG
 vmt-evag-tram,6,,8-rmteva-6,#78ac28,#ffffff,,rectangle,,11742,Erfurter Verkehrsbetriebe AG
-vmt-gvb-bus,10,,,#e25328a,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-bus,10,,,#25328a,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
 vmt-gvb-bus,11,,,#65b2e4,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
 vmt-gvb-bus,12,,,#009bac,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
 vmt-gvb-bus,13,,,#009a93,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
