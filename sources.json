@@ -3935,6 +3935,18 @@
         }
     },
     {
+        "shortOperatorName": "sl",
+        "contributors": [
+            {
+                "github": "teogramm"
+            }
+        ],
+        "sources": {
+                "name": "Stockholm - Spårtrafikkarta",
+                "source": "https://images.ctfassets.net/9t2ujbulz1j7/KPuTvfWiEovOdFcO8q2kQ/b37312b61e82f24a52502a05b425ec4c/SL_Spartrafikkarta_250414.png"
+        }
+    },
+    {
         "shortOperatorName": "stadtlinie-limburg",
         "contributors": [
             {
