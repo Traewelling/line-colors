@@ -1,4 +1,26 @@
 shortOperatorName,lineName,backgroundColor,textColor,borderColor,shape,wikidataQid,GTFSAgencyID,GTFSAgencyName
+sl,7,#80857e,#ffffff,,rectangle,Q1138075,275,Storstockholms Lokaltrafik
+sl,10,#0091d2,#ffffff,,rectangle-rounded-corner,Q3239219,275,Storstockholms Lokaltrafik
+sl,11,#0091d2,#ffffff,,rectangle-rounded-corner,Q3239220,275,Storstockholms Lokaltrafik
+sl,12,#738ba4,#ffffff,,rectangle,Q1759931,275,Storstockholms Lokaltrafik
+sl,13,#e31f26,#ffffff,,rectangle-rounded-corner,Q3239222,275,Storstockholms Lokaltrafik
+sl,14,#e31f26,#ffffff,,rectangle-rounded-corner,Q3239223,275,Storstockholms Lokaltrafik
+sl,17,#00b259,#ffffff,,rectangle-rounded-corner,Q3239225,275,Storstockholms Lokaltrafik
+sl,18,#00b259,#ffffff,,rectangle-rounded-corner,Q3239226,275,Storstockholms Lokaltrafik
+sl,19,#00b259,#ffffff,,rectangle-rounded-corner,Q3239227,275,Storstockholms Lokaltrafik
+sl,21,#b66732,#ffffff,,rectangle,Q1432090,275,Storstockholms Lokaltrafik
+sl,25,#00aaad,#ffffff,,rectangle,Q119905177,275,Storstockholms Lokaltrafik
+sl,26,#00aaad,#ffffff,,rectangle,Q119905487,275,Storstockholms Lokaltrafik
+sl,27,#a05da6,#ffffff,,rectangle,Q106813236,275,Storstockholms Lokaltrafik
+sl,28,#a05da6,#ffffff,,rectangle,Q106813260,275,Storstockholms Lokaltrafik
+sl,29,#a05da6,#ffffff,,rectangle,Q106813276,275,Storstockholms Lokaltrafik
+sl,30,#de8221,#ffffff,,rectangle,Q119890957,275,Storstockholms Lokaltrafik
+sl,31,#de8221,#ffffff,,rectangle,Q119891049,275,Storstockholms Lokaltrafik
+sl,40,#f067a6,#ffffff,,pill,Q106806725,275,Storstockholms Lokaltrafik
+sl,41,#f067a6,#ffffff,,pill,Q106806951,275,Storstockholms Lokaltrafik
+sl,43,#f067a6,#ffffff,,pill,Q106806959,275,Storstockholms Lokaltrafik
+sl,43X,#f067a6,#ffffff,,pill,Q114313225,275,Storstockholms Lokaltrafik
+sl,48,#f067a6,#ffffff,,pill,Q106808255,275,Storstockholms Lokaltrafik
 vt-boras,3,#a54499,#ffffff,,rectangle-rounded-corner,,279,Västtrafik
 vt-boras,5,#c6df8f,#0b2c53,,rectangle-rounded-corner,,279,Västtrafik
 vt-boras,6,#9c5708,#ffffff,,rectangle-rounded-corner,,279,Västtrafik
