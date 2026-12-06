@@ -97,8 +97,8 @@
         ],
         "sources": [
             {
-                "name": "Liniennetzkarte Regionalverkehr 2026",
-                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_16-11-2025_barrierefrei.pdf"
+                "name": "Liniennetzkarte Regionalverkehr 2027",
+                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_25-11-2026_barrierefrei.pdf"
             }
         ]
     },
@@ -513,7 +513,7 @@
         "sources": [
             {
                 "name": "Liniennetzplan bwegt",
-                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_09-11-2026_barrierefrei.pdf"
+                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_25-11-2026_barrierefrei.pdf"
             },
             {
                 "name": "Liniennetzplan Rheinland-Pfalz",
@@ -574,7 +574,7 @@
             },
             {
                 "name": "Liniennetzplan bwegt",
-                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_16-11-2025_barrierefrei.pdf"
+                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_25-11-2026_barrierefrei.pdf"
             },
             {
                 "name": "RSNP 2026",
@@ -4014,12 +4014,23 @@
         "contributors": [
             {
                 "github": "oneriricbotcelot"
+            },
+			{
+                "github": "wittighausen"
             }
         ],
         "sources": [
             {
                 "name": "Gesamtnetz Zollern-Alb und Ulmer Stern",
                 "source": "https://www.sweg.de/fileadmin//user_upload/pdf/liniennetzplaene/zollernalb/2021_11_22_SWEG_bwegt_GesamtNetz.pdf"
+            },
+			{
+                "name": "Liniennetzplan Hermann-Hesse-Bahn",
+                "source": "https://www.sweg.de/fileadmin//user_upload/pdf/liniennetzplaene/nordschwarzwald-heckengaeu/SWEG_Liniennetzplan_HHB-2.pdf"
+            },
+			{
+                "name": "Liniennetzplan bwegt",
+                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_25-11-2026_barrierefrei.pdf"
             }
         ]
     },
