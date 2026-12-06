@@ -4955,7 +4955,7 @@
         ]
     },
     {
-        "shortOperatorName": "vmt-gvb-bahn",
+        "shortOperatorName": "vmt-gvb-tram",
         "contributors": [
             {
                 "github": "hosekobold50"
@@ -5011,7 +5011,7 @@
         ]
     },
 	{
-        "shortOperatorName": "vmt-rvg-bahn",
+        "shortOperatorName": "vmt-rvg-bus",
         "contributors": [
             {
                 "github": "hosekobold50"
