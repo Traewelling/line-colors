@@ -1,4 +1,12 @@
 shortOperatorName,lineName,hafasOperatorCode,hafasLineId,backgroundColor,textColor,borderColor,shape,wikidataQid,delfiAgencyID,delfiAgencyName
+abellio-md,RE8,abellio-md,,#ffd700,#ffffff,,rectangle-rounded-corner,,11961,Abellio Rail Mitteldeutschland GmbH
+abellio-md,RE9,abellio-md,,#f39200,#ffffff,,rectangle-rounded-corner,,11961,Abellio Rail Mitteldeutschland GmbH
+abellio-md,RE15,abellio-md,,#eb0016,#ffffff,,rectangle-rounded-corner,,11961,Abellio Rail Mitteldeutschland GmbH
+abellio-md,RE16,abellio-md,,#814896,#ffffff,,rectangle-rounded-corner,,11961,Abellio Rail Mitteldeutschland GmbH
+abellio-md,RB20,abellio-md,,#1354c0,#ffffff,,rectangle-rounded-corner,,11961,Abellio Rail Mitteldeutschland GmbH
+abellio-md,RB25,abellio-md,,#2f9fd1,#ffffff,,rectangle-rounded-corner,,11961,Abellio Rail Mitteldeutschland GmbH
+abellio-md,RB57,abellio-md,,#009f99,#ffffff,,rectangle-rounded-corner,,11961,Abellio Rail Mitteldeutschland GmbH
+abellio-md,RB59,abellio-md,,#62a615,#ffffff,,rectangle-rounded-corner,,11961,Abellio Rail Mitteldeutschland GmbH
 agilis,RB 15,agilis,ag-rb15,#24b27d,#ffffff,,rectangle,Q130542089,10838,agilis
 agilis,RB 17,agilis,ag-rb17,#90bf26,#ffffff,,rectangle,Q130542097,10838,agilis
 agilis,RB 18,agilis,ag-rb18,#ff9999,#ffffff,,rectangle,Q104149638,10838,agilis
@@ -535,10 +543,34 @@ db-regio-nordost,S2,db-regio-ag-nordost,4-800156-2,#a0138e,#ffffff,,rectangle,,1
 db-regio-nordost,S2X,db-regio-ag-nordost,4-800156-2x,#a0138e,#ffffff,,rectangle,,10434,DB Regio AG Nordost
 db-regio-nordost,S3,db-regio-ag-nordost,4-800156-3,#a64c35,#ffffff,,rectangle,,10434,DB Regio AG Nordost
 db-regio-sudost,RB 51,db-regio-ag-sudost,rb-51,#469cd7,#ffffff,,rectangle,,10437,DB Regio AG Südost
+db-regio-sudost,RB35,,,#00497f,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RB36,,,#00497f,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RB40,,,#86bc25,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RB41,,,#f7a600,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RB43,,,#e30613,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RB44,,,#00497f,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RB47,,,#cda37d,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RB50,,,#86bc25,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RB77,,,#009edc,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RE1,db-regio-ag-sudost,,#d22b45,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RE3,db-regio-ag-sudost,,#ec6914,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
 db-regio-sudost,RE 7,db-regio-ag-sudost,re-7,#992e00,#ffffff,,rectangle,Q1885609,10437,DB Regio AG Südost
+db-regio-sudost,RE11,db-regio-ag-sudost,,#561219,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
 db-regio-sudost,RE 13,db-regio-ag-sudost,re-13,#ebaa3b,#ffffff,,rectangle,Q113505112,10437,DB Regio AG Südost
 db-regio-sudost,RE 14,db-regio-ag-sudost,re-14,#a98956,#ffffff,,rectangle,,10437,DB Regio AG Südost
+db-regio-sudost,RE55,db-regio-ag-sudost,,#4b67af,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RE56,db-regio-ag-sudost,,#5088c6,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
 db-regio-sudost,RE 57,db-regio-ag-sudost,re-57,#992e00,#ffffff,,rectangle,,10437,DB Regio AG Südost
+db-regio-sudost,RE4,,,#00497f,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RE6,,,#00497f,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RE10,,,#f7a600,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RE11,,,#e30613,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RE20,,,#009641,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RE21,,,#e30613,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RE24,,,#00497f,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RE30,,,#009edc,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RE31,,,#e30613,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,S1,,,#e2001a,#ffffff,,pill,Q63435439,10437,DB Regio AG Südost
 db-regio-sudost,S1,db-regio-ag-sudost,4-800486-1,#f5de2b,#000000,,pill,Q56600177,10437,DB Regio AG Südost
 db-regio-sudost,S2,db-regio-ag-sudost,4-8004a9-2,#18a2e3,#ffffff,,pill,Q56809294,10437,DB Regio AG Südost
 db-regio-sudost,S3,db-regio-ag-sudost,4-800486-3,#e1001e,#ffffff,,pill,Q62749908,10437,DB Regio AG Südost
@@ -550,6 +582,8 @@ db-regio-sudost,S6,db-regio-ag-sudost,4-800486-6,#5c1239,#ffffff,,pill,Q63217185
 db-regio-sudost,S8,db-regio-ag-sudost,4-8004a9-8,#5c2582,#ffffff,,pill,Q63213955,10437,DB Regio AG Südost
 db-regio-sudost,S9,db-regio-ag-sudost,4-8004a9-9,#be006b,#ffffff,,pill,Q63217750,10437,DB Regio AG Südost
 db-regio-sudost,S11,db-regio-ag-sudost,,#309f98,#ffffff,,pill,Q131460494,10437,DB Regio AG Südost
+db-regio-sudost,RB52,db-regio-ag-sudost,,#841912,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
+db-regio-sudost,RB53,db-regio-ag-sudost,,#e61354,#ffffff,,rectangle-rounded-corner,,10437,DB Regio AG Südost
 db-regionetz-kurhessenbahn,RB4,,,#ec1f25,#ffffff,,rectangle,,10441,DB RegioNetz Verkehrs GmbH Kurhessenbahn
 db-regionetz-kurhessenbahn,RB38,,,#73c15f,#ffffff,,rectangle,,10441,DB RegioNetz Verkehrs GmbH Kurhessenbahn
 db-regionetz-kurhessenbahn,RB39,,,#0bb14c,#ffffff,,rectangle,,10441,DB RegioNetz Verkehrs GmbH Kurhessenbahn
@@ -557,6 +591,9 @@ db-regionetz-kurhessenbahn,RE39,,,#0bb14c,#ffffff,,rectangle,,10441,DB RegioNetz
 db-regionetz-kurhessenbahn,RB94,,,#fecb09,#000000,,rectangle,,10441,DB RegioNetz Verkehrs GmbH Kurhessenbahn
 db-regionetz-kurhessenbahn,RB97,,,#0072bc,#ffffff,,rectangle,,10441,DB RegioNetz Verkehrs GmbH Kurhessenbahn
 db-regionetz-kurhessenbahn,RE97,,,#0072bc,#ffffff,,rectangle,,10441,DB RegioNetz Verkehrs GmbH Kurhessenbahn
+db-regionetz-oberweisbacher-berg-schwarzatalb,RB60,,,#603d1e,#ffffff,,rectangle-rounded-corner,,10439,DB RegioNetz Verkehrs GmbH Oberweisbacher Berg+Schwarzatalb
+db-regionetz-oberweisbacher-berg-schwarzatalb,RB61,,,#603d1e,#ffffff,,rectangle-rounded-corner,,10439,DB RegioNetz Verkehrs GmbH Oberweisbacher Berg+Schwarzatalb
+db-regionetz-oberweisbacher-berg-schwarzatalb,OBB,,,#a2891c,#ffffff,,rectangle-rounded-corner,,10439,DB RegioNetz Verkehrs GmbH Oberweisbacher Berg+Schwarzatalb
 db-regionetz-sudostbayernbahn,RE 4,db-regionetz-verkehrs-gmbh-sudostbayernbahn,re-4,#ffffff,#992e00,#992e00,rectangle,,10448,DB RegioNetz Verkehrs GmbH Südostbayernbahn
 db-regionetz-sudostbayernbahn,RB 32,db-regionetz-verkehrs-gmbh-sudostbayernbahn,rb-32,#e5a05c,#ffffff,,rectangle,,10448,DB RegioNetz Verkehrs GmbH Südostbayernbahn
 db-regionetz-sudostbayernbahn,RB 40,db-regionetz-verkehrs-gmbh-sudostbayernbahn,rb-40,#e5a05c,#ffffff,,rectangle,,10448,DB RegioNetz Verkehrs GmbH Südostbayernbahn
@@ -1012,6 +1049,7 @@ hnv-zartmann,X91,,,#7ab51d,#ffffff,,rectangle-rounded-corner,,13517,Bus (Region)
 hnv-zartmann,X93,,,#dd5f9b,#ffffff,,rectangle-rounded-corner,,13517,Bus (Region)
 hnv-zartmann,X95,,,#003c67,#ffffff,,rectangle-rounded-corner,,13517,Bus (Region)
 hnv-zuegel,636,,,#ffffff,#949b4f,,rectangle,,13517,Bus (Region)
+hsb,HSB,,,#4d56a2,#ffffff,,rectangle-rounded-corner,,10875,Harzer Schmalspurbahn
 hvv-akn,A 1,,,#f7931d,#ffffff,,pill,Q19368804,10833,AKN Eisenbahn AG
 hvv-akn,A 2,,,#f7931d,#ffffff,,pill,Q19582807,10833,AKN Eisenbahn AG
 hvv-akn,A 3,,,#f7931d,#ffffff,,pill,Q19606155,10833,AKN Eisenbahn AG
@@ -2804,6 +2842,52 @@ naldo-willy-kopp,361,,,#f9a72b,#ffffff,,pill,,8159,Fa. Willy Kopp Omnibusverkehr
 naldo-willy-kopp,362,,,#f68712,#ffffff,,pill,,8159,Fa. Willy Kopp Omnibusverkehr
 naldo-willy-kopp,363,,,#00a650,#ffffff,,pill,,8159,Fa. Willy Kopp Omnibusverkehr
 naldo-willy-kopp,364,,,#00adea,#ffffff,,pill,,8159,Fa. Willy Kopp Omnibusverkehr
+nasa-kvg-salzland,110,,,#7a7b7a,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,111,,,#70a33c,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,112,,,#a4c41a,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,113,,,#2a2c87,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,114,,,#01a242,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,115,,,#c94e97,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,116,,,#d0af57,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,117,,,#714d8d,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,118,,,#40c7f4,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,119,,,#c87eaf,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,120,,,#714e8d,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,121,,,#9192c0,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,122,,,#f2a488,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,123,,,#4e9e72,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,125,,,#e8646f,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,126,,,#95af34,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,130A,,,#f7a500,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,130B,,,#2a2c87,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,131,,,#d9c849,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,132,,,#fec125,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,133,,,#4e9e72,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,134,,,#566592,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,135,,,#2390cf,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,136,,,#9192c0,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,137,,,#95af34,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,138,,,#9d9f93,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,139,,,#f27839,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,140,,,#f69450,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,141,,,#e40e4f,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,142,,,#f39100,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,143,,,#188136,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,144,,,#fec125,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,145,,,#9192c0,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,146,,,#c7beac,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,147,,,#714d8d,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,148,,,#f69450,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,149,,,#40c7f4,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,150,,,#efa725,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,151,,,#89b6cf,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,153,,,#8bc19d,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,156,,,#ed1e3a,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,157,,,#d0af57,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,158,,,#6c6ba9,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,159,,,#b34588,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,160,,,#1667b3,#ffffff,,circle,,8871,KVG Salzland
+nasa-kvg-salzland,161,,,#3e9eab,#ffffff,,circle,,8871,KVG Salzland
 neb-niederbarnimer-eisenbahn,RB12,neb-niederbarnimer-eisenbahn,rb-12,#a5027d,#ffffff,,rectangle,,10912,NEB Niederbarnimer Eisenbahn
 neb-niederbarnimer-eisenbahn,RB25,neb-niederbarnimer-eisenbahn,rb-25,#007cb0,#ffffff,,rectangle,,10912,NEB Niederbarnimer Eisenbahn
 neb-niederbarnimer-eisenbahn,RB26,neb-niederbarnimer-eisenbahn,rb-26,#009686,#ffffff,,rectangle,,10912,NEB Niederbarnimer Eisenbahn
@@ -2970,7 +3054,7 @@ nvs,16,,5-vwmbus-16,#a65a44,#ffffff,,pill,,8219,Schwerin Bus
 nvs,17,,5-vwmbus-17,#afca05,#ffffff,,pill,,8219,Schwerin Bus
 nvs,18,,5-vwmbus-18,#00963f,#ffffff,,pill,,8219,Schwerin Bus
 nvs,19,,5-vwmbus-19,#f7a940,#ffffff,,pill,,8219,Schwerin Bus
-nvv-kassel-tram,1,,,#e30513,#ffffff,,rectangle,,9142,KVG Tram
+nvv-kassel-tram,1,,,#009640,#ffffff,,rectangle,,9142,KVG Tram
 nvv-kassel-tram,2,,,#ffffff,#0069b4,#0069b4,rectangle,,9142,KVG Tram
 nvv-kassel-tram,3,,,#94c11e,#ffffff,,rectangle,,9142,KVG Tram
 nvv-kassel-tram,4,,,#f08100,#ffffff,,rectangle,,9142,KVG Tram
@@ -3904,6 +3988,205 @@ uestra,610,,5-webueb-610,#ffffff,#2c2e35,#3ebc6d,pill,,554,üstra Hannoversche V
 uestra,611,,5-webueb-611,#ffffff,#2c2e35,#af2a21,pill,,554,üstra Hannoversche Verkehrsbetriebe AG
 uestra,631,,5-webueb-631,#ffffff,#2c2e35,#95cc45,pill,,554,üstra Hannoversche Verkehrsbetriebe AG
 uestra,800,,5-webueb-800,#ffffff,#2c2e35,#35ccf6,pill,,554,üstra Hannoversche Verkehrsbetriebe AG
+vbb-bvg-bus,M11,,,#92c01c,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,M19,,,#e3007c,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,M21,,,#008d35,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,M27,,,#bc1320,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,M29,,,#2b2c82,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,M32,,,#a61280,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,M36,,,#33a8df,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,M37,,,#e43028,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,M41,,,#006631,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,M43,,,#00afea,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,M44,,,#f8b031,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,M45,,,#d40550,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,M46,,,#00943e,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,M48,,,#f8b031,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,M49,,,#604d42,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,M76,,,#2b2c82,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,M77,,,#f19000,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,M82,,,#e1000f,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,M85,,,#a61280,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,X7,,,#e1000f,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,X11,,,#006631,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,X21,,,#e2000e,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,X33,,,#29ab64,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,X34,,,#c79c66,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,X36,,,#bc1320,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,X37,,,#925e36,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,X49,,,#007a3b,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,X54,,,#006631,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,X69,,,#00afea,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,X71,,,#836caa,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,X76,,,#009de1,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,X83,,,#836caa,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,100,,,#e1000f,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,101,,,#1a6fb7,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,106,,,#e1000f,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,107,,,#e84d17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,108,,,#e1000f,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,109,,,#836caa,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,110,,,#ffd400,#1a1a17,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,112,,,#bc1320,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,114,,,#e84c09,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,115,,,#dc6aa6,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,118,,,#33a8df,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,120,,,#1a6fb7,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,122,,,#af7d48,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,123,,,#f19000,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,124,,,#a61280,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,125,,,#dc6aa6,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,128,,,#94c01b,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,130,,,#c79c66,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,131,,,#92c01c,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,133,,,#006631,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,134,,,#36a834,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,135,,,#009f99,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,136,,,#ed7000,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,137,,,#f19000,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,139,,,#dc6aa6,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,140,,,#f19000,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,142,,,#e3007c,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,143,,,#e84c09,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,147,,,#925e36,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,150,,,#836caa,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,154,,,#005899,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,155,,,#36a834,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,156,,,#dc6aa6,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,158,,,#e1000f,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,160,,,#f08700,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,161,,,#006631,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,162,,,#e84c09,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,163,,,#009de1,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,164,,,#bc1320,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,165,,,#dc6aa6,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,166,,,#796857,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,168,,,#0064ad,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,169,,,#f8b031,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,170,,,#009f99,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,171,,,#a61280,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,172,,,#dc6aa6,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,175,,,#e84d17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,179,,,#009f99,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,181,,,#9a2a47,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,184,,,#805136,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,186,,,#a28779,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,187,,,#92c01c,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,188,,,#dc6aa6,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,190,,,#009f99,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,191,,,#92c01c,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,192,,,#796857,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,194,,,#1a6fb7,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,195,,,#bc1320,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,197,,,#a61280,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,200,,,#e84d17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,204,,,#009f99,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,218,,,#1a6fb7,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,220,,,#64b22c,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,221,,,#9a2a47,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,222,,,#f8b031,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,234,,,#836caa,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,237,,,#f8b031,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,240,,,#009de1,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,245,,,#008d35,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,246,,,#e41671,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,247,,,#29ab64,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,248,,,#bc1320,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,249,,,#f8b031,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,250,,,#7c4d22,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,255,,,#33a8df,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,256,,,#f19000,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,259,,,#a28779,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,260,,,#1a6fb7,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,263,,,#642181,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,265,,,#36a834,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,269,,,#1a6fb7,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,271,,,#00afea,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,275,,,#36a834,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,277,,,#dc6aa6,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,282,,,#29ab64,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,283,,,#008d35,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,284,,,#33a8df,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,285,,,#e84d17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,291,,,#008d35,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,294,,,#009f99,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,296,,,#92c01c,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,300,,,#836caa,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,309,,,#836caa,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,310,,,#33a8df,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,316,,,#925e36,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,318,,,#006631,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,320,,,#805136,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,322,,,#009de1,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,324,,,#1a6fb7,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,326,,,#bc1320,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,327,,,#f8b031,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,334,,,#009de1,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,337,,,#dc6aa6,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,347,,,#921880,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,349,,,#009f99,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,350,,,#92c01c,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,353,,,#007a3b,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,363,,,#60ac2b,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,365,,,#921880,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,369,,,#796857,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,371,,,#008d35,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,372,,,#925e36,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,377,,,#009de1,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,380,,,#005899,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,390,,,#64b22c,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,395,,,#009de1,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,396,,,#c79c66,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,398,,,#dc6aa6,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,399,,,#ae5836,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N1,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N2,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N3,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N5,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N6,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N7,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N8,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N9,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N10,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N12,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N18,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N20,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N22,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N23,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N24,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N25,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N26,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N30,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N33,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N34,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N35,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N39,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N40,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N42,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N43,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N50,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N52,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N53,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N56,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N58,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N60,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N61,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N62,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N63,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N64,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N65,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N68,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N69,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N70,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N77,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N81,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N84,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N88,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N91,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N94,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N95,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N96,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
+vbb-bvg-bus,N97,,,#1a1a17,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
 vbb-bvg-tram,M1,,8-vbbbvt-m1,#63b9e9,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
 vbb-bvg-tram,M2,,8-vbbbvt-m2,#7ab929,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
 vbb-bvg-tram,M4,,8-vbbbvt-m4,#ca1214,#ffffff,,rectangle,,796,Berliner Verkehrsbetriebe
@@ -4399,6 +4682,24 @@ vmt-evag-tram,3,,8-rmteva-3,#67095f,#ffffff,,rectangle,,11742,Erfurter Verkehrsb
 vmt-evag-tram,4,,8-rmteva-4,#007ac3,#ffffff,,rectangle,,11742,Erfurter Verkehrsbetriebe AG
 vmt-evag-tram,5,,8-rmteva-5,#00883c,#ffffff,,rectangle,,11742,Erfurter Verkehrsbetriebe AG
 vmt-evag-tram,6,,8-rmteva-6,#78ac28,#ffffff,,rectangle,,11742,Erfurter Verkehrsbetriebe AG
+vmt-gvb-bus,10,,,#25328a,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-bus,11,,,#65b2e4,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-bus,12,,,#009bac,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-bus,13,,,#009a93,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-bus,14,,,#6ebd8a,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-bus,15,,,#afca05,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-bus,16,,,#a0a341,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-bus,17,,,#0080c8,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-bus,18,,,#76b828,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-bus,19,,,#aad19a,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-bus,20,,,#c7007e,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-bus,23,,,#5c62aa,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-bus,24,,,#d0a9d0,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-bus,25,,,#009647,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-bus,26,,,#62c3d0,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-tram,1,,,#f18700,#ffffff,,rectangle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-tram,2,,,#fbba00,#ffffff,,rectangle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-tram,3,,,#e30018,#ffffff,,rectangle,,10272,Verkehrs- und Betriebsgesellschaft Gera
 vmt-jena-bus,10,,5-rmtjnv-10,#77c3ee,#ffffff,,pill,,10283,Jenaer Nahverkehr GmbH
 vmt-jena-bus,11,,5-rmtjnv-11,#2f277e,#ffffff,,pill,,10283,Jenaer Nahverkehr GmbH
 vmt-jena-bus,12,,5-rmtjnv-12,#4295b9,#ffffff,,pill,,10283,Jenaer Nahverkehr GmbH
@@ -4420,6 +4721,21 @@ vmt-jena-tram,2,,8-rmtjnv-2,#f0ba46,#ffffff,,rectangle,,10283,Jenaer Nahverkehr 
 vmt-jena-tram,3,,,#765c1b,#ffffff,,rectangle,,10283,Jenaer Nahverkehr GmbH
 vmt-jena-tram,4,,8-rmtjnv-4,#c92d24,#ffffff,,rectangle,,10283,Jenaer Nahverkehr GmbH
 vmt-jena-tram,5,,8-rmtjnv-5,#633271,#ffffff,,rectangle,,10283,Jenaer Nahverkehr GmbH
+vmt-rvg-bus,200,,,#1b0d8a,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
+vmt-rvg-bus,201,,,#822a00,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
+vmt-rvg-bus,203,,,#f97424,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
+vmt-rvg-bus,204,,,#ad0009,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
+vmt-rvg-bus,205,,,#e7918a,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
+vmt-rvg-bus,208,,,#ead210,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
+vmt-rvg-bus,219,,,#822a00,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
+vmt-rvg-bus,220,,,#88b117,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
+vmt-rvg-bus,222,,,#c5009e,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
+vmt-rvg-bus,225,,,#c5009e,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
+vmt-rvg-bus,226,,,#ad0009,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
+vmt-rvg-bus,227,,,#ead210,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
+vmt-rvg-bus,229,,,#88b117,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
+vmt-rvg-bus,233,,,#f97424,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
+vmt-rvg-bus,251,,,#f97424,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
 vmt-weimar,1,,,#d42987,#ffffff,,circle,,10287,Stadtwirtschaft Weimar GmbH
 vmt-weimar,2,,,#5e111a,#ffffff,,circle,,10287,Stadtwirtschaft Weimar GmbH
 vmt-weimar,3,,,#00aba9,#ffffff,,circle,,10287,Stadtwirtschaft Weimar GmbH
