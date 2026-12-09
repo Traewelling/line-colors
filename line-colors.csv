@@ -6324,6 +6324,7 @@ vrs-rvk,880,,,#000000,#ffffff,,rectangle,,7974,Meckenheim
 vrs-rvk,881,,,#a95fa6,#ffffff,,rectangle,,7974,Meckenheim
 vrs-rvk,882,,,#1596b3,#ffffff,,rectangle,,7974,Meckenheim
 vrs-rvk,SB40,,,#9b8ec4,#ffffff,,rectangle,,7976,Bergisch Gladbach
+vrs-rvk,SB85,,,#57585b,#ffffff,,rectangle,,7974,Meckenheim
 vrs-stadtbahn,1,,8-vrs001-1,#e1081c,#ffffff,,rectangle-rounded-corner,Q63442516,7969,Kölner VB
 vrs-stadtbahn,3,,8-vrs001-3,#f29ec2,#ffffff,,rectangle-rounded-corner,Q63442521,7969,Kölner VB
 vrs-stadtbahn,4,,8-vrs001-4,#eb72a5,#ffffff,,rectangle-rounded-corner,,7969,Kölner VB
@@ -6396,7 +6397,6 @@ vrs-swb,N7,,,#ffffff,#7c7056,,rectangle,,7971,Stadtwerke Bonn
 vrs-swb,N8,,,#ffffff,#49a25a,,rectangle,,7971,Stadtwerke Bonn
 vrs-swb,N9,,,#ffffff,#7ebe7a,,rectangle,,7971,Stadtwerke Bonn
 vrs-swb,N10,,,#ffffff,#e7cf51,,rectangle,,7971,Stadtwerke Bonn
-vrs-swb,SB60,,,#859268,#ffffff,,rectangle,,7971,Stadtwerke Bonn
 vrs-swb,SB69,,,#df6a3c,#ffffff,,rectangle,,7971,Stadtwerke Bonn
 vrs-swb,T638,,,#9e6045,#ffffff,,rectangle,,7971,Stadtwerke Bonn
 vrs-wupsi,201,,5-vrs003-201,#faad19,#ffffff,,rectangle,,9338,wupsi GmbH
