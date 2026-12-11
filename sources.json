@@ -13,6 +13,20 @@
             }
         ]
 	},
+	{
+        "shortOperatorName": "afo",
+        "contributors": [
+            {
+                "github": "sahrawismus"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Lignes régulières",
+                "source": "https://www.alpbus-mobilites.fr/transport-regulier/lignes-regulieres"
+            }
+        ]
+    },
     {
         "shortOperatorName": "agilis",
         "contributors": [
@@ -111,8 +125,8 @@
         ],
         "sources": [
             {
-                "name": "Liniennetzkarte Regionalverkehr 2026",
-                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_16-11-2025_barrierefrei.pdf"
+                "name": "Liniennetzkarte Regionalverkehr 2027",
+                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_25-11-2026_barrierefrei.pdf"
             }
         ]
     },
@@ -527,7 +541,7 @@
         "sources": [
             {
                 "name": "Liniennetzplan bwegt",
-                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_02-07-2026_barrierefrei.pdf"
+                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_25-11-2026_barrierefrei.pdf"
             },
             {
                 "name": "Liniennetzplan Rheinland-Pfalz",
@@ -588,7 +602,7 @@
             },
             {
                 "name": "Liniennetzplan bwegt",
-                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_16-11-2025_barrierefrei.pdf"
+                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_25-11-2026_barrierefrei.pdf"
             },
             {
                 "name": "RSNP 2026",
@@ -1172,12 +1186,8 @@
         ],
         "sources": [
             {
-                "name": "Go-Ahead BW Netzplan",
-                "source": "https://www.go-ahead-bw.de/fileadmin/user_upload/content/unterwegs/liniennetz/GABW_Netz_A4_220315_pr.pdf"
-            },
-            {
-                "name": "Streckenfahrplan RE8/RB8 2025",
-                "source": "https://www.arverio-bw.de/fileadmin/user_upload/content/unterwegs/fahrplaene/ABW_24_StrFpl_RE8_RB8_2412-2506_web.pdf"
+                "name": "Liniennetz Arverio Baden-Württemberg ab 12.2026",
+                "source": "https://www.arverio-bw.de/fileadmin/user_upload/content/unterwegs/liniennetz/ABW_26_Liniennetz_Baden-Wuerttemberg_750x525_261015.pdf"
             }
         ]
     },
@@ -1653,6 +1663,20 @@
         ]
     },
     {
+        "shortOperatorName": "jac",
+        "contributors": [
+            {
+                "github": "sahrawismus"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Ligne 274",
+                "source": "https://jacquet-autocars.com/ligne-274/"
+            }
+        ]
+    },
+    {
         "shortOperatorName": "kvsh-fmo",
         "contributors": [
             {
@@ -2103,6 +2127,20 @@
             {
                 "name": "metronom Netzplan",
                 "source": "https://www.der-metronom.de/media/metronom/downloads/Streckennetz-me-enno-ohne-Fuss-A4-ab-01-2022.pdf"
+            }
+        ]
+    },
+    {
+        "shortOperatorName": "mgsa",
+        "contributors": [
+            {
+                "github": "sahrawismus"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Mouettes Genevoises Horaires 2025",
+                "source": "https://www.mouettesgenevoises.ch/mouettes-genevoises-horaires-2025/"
             }
         ]
     },
@@ -4054,20 +4092,6 @@
         ]
     },
     {
-        "shortOperatorName": "svg-stuttgart",
-        "contributors": [
-            {
-                "github": "wittighausen"
-            }
-        ],
-        "sources": [
-            {
-                "name": "Liniennetzkarte Regionalverkehr 2026",
-                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_16-11-2025_barrierefrei.pdf"
-            }
-        ]
-    },
-    {
         "shortOperatorName": "svv-brb",
         "contributors": [
             {
@@ -4114,12 +4138,23 @@
         "contributors": [
             {
                 "github": "oneriricbotcelot"
+            },
+			{
+                "github": "wittighausen"
             }
         ],
         "sources": [
             {
                 "name": "Gesamtnetz Zollern-Alb und Ulmer Stern",
                 "source": "https://www.sweg.de/fileadmin//user_upload/pdf/liniennetzplaene/zollernalb/2021_11_22_SWEG_bwegt_GesamtNetz.pdf"
+            },
+			{
+                "name": "Liniennetzplan Hermann-Hesse-Bahn",
+                "source": "https://www.sweg.de/fileadmin//user_upload/pdf/liniennetzplaene/nordschwarzwald-heckengaeu/SWEG_Liniennetzplan_HHB-2.pdf"
+            },
+			{
+                "name": "Liniennetzplan bwegt",
+                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_25-11-2026_barrierefrei.pdf"
             }
         ]
     },
@@ -4231,6 +4266,20 @@
             {
                 "name": "Postgelb für alle Postautos: Markenauftritt PostAuto Schweiz, Farbabklärung Barrierefreiheit",
                 "source": "https://microsites.post.ch/-/media/post-maxisites/microsites/documents/Post-RGB-Barrierefreiheit-160922.pdf"
+            }
+        ]
+    },
+		{
+        "shortOperatorName": "tpg",
+        "contributors": [
+            {
+                "github": "sahrawismus"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Plan tpg diurne 2026",
+                "source": "https://www.tpg.ch/sites/default/files/2026-09/Geneve%20TPG%20Plan%20Schematique%2020260817-1.pdf"
             }
         ]
     },
