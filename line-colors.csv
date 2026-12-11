@@ -1815,15 +1815,16 @@ mvv-mvg-bus,54,,,#d3762b,#ffffff,,rectangle,Q105839971,14943,Bus München
 mvv-mvg-bus,55,,,#d3762b,#ffffff,,rectangle,Q105839974,14943,Bus München
 mvv-mvg-bus,56,,,#d3762b,#ffffff,,rectangle,Q77663730,14943,Bus München
 mvv-mvg-bus,57,,,#d3762b,#ffffff,,rectangle,Q105839978,14943,Bus München
-mvv-mvg-bus,58,,,#d3762b,#ffffff,,rectangle,Q105839981,14943,Bus München
 mvv-mvg-bus,59,,,#d3762b,#ffffff,,rectangle,Q105839983,14943,Bus München
+mvv-mvg-bus,64,,,#d3762b,#ffffff,,rectangle,Q105840211,14943,Bus München
 mvv-mvg-bus,60,,,#d3762b,#ffffff,,rectangle,Q105840211,14943,Bus München
 mvv-mvg-bus,62,,,#d3762b,#ffffff,,rectangle,Q105840214,14943,Bus München
 mvv-mvg-bus,63,,,#d3762b,#ffffff,,rectangle,Q105840215,14943,Bus München
-mvv-mvg-bus,68,,,#d3762b,#ffffff,,rectangle,Q105840226,14943,Bus München
 mvv-mvg-bus,100,,,#325868,#ffffff,,rectangle,Q63709137,14943,Bus München
+mvv-mvg-bus,101,,,#325868,#ffffff,,rectangle,Q63709137,14943,Bus München
 mvv-mvg-bus,130,,,#325868,#ffffff,,rectangle,,14943,Bus München
 mvv-mvg-bus,132,,,#325868,#ffffff,,rectangle,Q63717831,14943,Bus München
+mvv-mvg-bus,133,,,#325868,#ffffff,,rectangle,Q64521087,14943,Bus München
 mvv-mvg-bus,134,,,#325868,#ffffff,,rectangle,Q64521087,14943,Bus München
 mvv-mvg-bus,135,,,#325868,#ffffff,,rectangle,,14943,Bus München
 mvv-mvg-bus,136,,,#325868,#ffffff,,rectangle,,14943,Bus München
@@ -1867,7 +1868,6 @@ mvv-mvg-bus,179,,,#325868,#ffffff,,rectangle,,14943,Bus München
 mvv-mvg-bus,180,,,#325868,#ffffff,,rectangle,,14943,Bus München
 mvv-mvg-bus,181,,,#325868,#ffffff,,rectangle,,14943,Bus München
 mvv-mvg-bus,183,,,#325868,#ffffff,,rectangle,,14943,Bus München
-mvv-mvg-bus,184,,,#325868,#ffffff,,rectangle,,14943,Bus München
 mvv-mvg-bus,185,,,#325868,#ffffff,,rectangle,,14943,Bus München
 mvv-mvg-bus,186,,,#325868,#ffffff,,rectangle,Q63716819,14943,Bus München
 mvv-mvg-bus,187,,,#325868,#ffffff,,rectangle,,14943,Bus München
@@ -1885,8 +1885,6 @@ mvv-mvg-bus,198,,,#325868,#ffffff,,rectangle,,14943,Bus München
 mvv-mvg-bus,199,,,#31567e,#ffffff,,rectangle,,14943,Bus München
 mvv-mvg-bus,N80,,,#ffffff,#2f5465,#2f5465,rectangle,,14941,NachtBus München
 mvv-mvg-bus,N81,,,#ffffff,#2f5465,#2f5465,rectangle,,14941,NachtBus München
-mvv-mvg-bus,X30,,,#798674,#ffffff,,rectangle,Q63436634,14942,ExpressBus München
-mvv-mvg-bus,X35,,,#b5a226,#ffffff,,rectangle,,14942,ExpressBus München
 mvv-mvg-bus,X36,,,#657077,#ffffff,,rectangle,,14942,ExpressBus München
 mvv-mvg-bus,X80,,,#466dae,#ffffff,,rectangle,Q63434328,14942,ExpressBus München
 mvv-mvg-tram,12,,8-swm002-12,#95348b,#ffffff,,rectangle,,14747,Straßenbahn München
@@ -2898,7 +2896,7 @@ neb-niederbarnimer-eisenbahn,RB63,neb-niederbarnimer-eisenbahn,rb-63,#ffd502,#00
 neb-niederbarnimer-eisenbahn,TES,neb-niederbarnimer-eisenbahn,rb-tes,#d70000,#ffffff,,rectangle,,10912,NEB Niederbarnimer Eisenbahn
 nrw-regional,RE 1,national-express,re-1,#e20714,#ffffff,,rectangle-rounded-corner,Q874359,10913,National Express
 nrw-regional,RE 2,db-regio-ag-nrw,re-2,#009de2,#ffffff,,rectangle-rounded-corner,Q382591,10436,DB Regio AG NRW
-nrw-regional,RE 3,eurobahn,re-3,#d46e16,#ffffff,,rectangle-rounded-corner,Q871573,11049,Eurobahn
+nrw-regional,RE 3,vias-rail-gmbh,re-3,#d46e16,#ffffff,,rectangle-rounded-corner,Q871573,10933,VIAS Rail GmbH
 nrw-regional,RE 4,national-express,re-4,#da9400,#ffffff,,rectangle-rounded-corner,Q872372,10913,National Express
 nrw-regional,RE 5,national-express,re-5,#0076b3,#ffffff,,rectangle-rounded-corner,Q872615,10913,National Express
 nrw-regional,RE 6,national-express,re-6,#a61680,#ffffff,,rectangle-rounded-corner,Q870341,10913,National Express
@@ -2908,7 +2906,7 @@ nrw-regional,RE 9,db-regio-ag-nrw,re-9,#521949,#ffffff,,rectangle-rounded-corner
 nrw-regional,RE 10,rheinruhrbahn-transdev,rrb-re10,#da5c99,#ffffff,,rectangle-rounded-corner,Q100456656,14173,RheinRuhrBahn
 nrw-regional,RE 11,national-express,re-11,#65c0be,#ffffff,,rectangle-rounded-corner,Q835014,10913,National Express
 nrw-regional,RE 12,db-regio-ag-nrw,re-12,#a92248,#ffffff,,rectangle-rounded-corner,Q84931378,10436,DB Regio AG NRW
-nrw-regional,RE 13,eurobahn,re-13,#856314,#ffffff,,rectangle-rounded-corner,Q869881,11049,Eurobahn
+nrw-regional,RE 13,db-regio-ag-nrw,re-13,#856314,#ffffff,,rectangle-rounded-corner,,10436,DB Regio AG NRW
 nrw-regional,RE 14,rheinruhrbahn-transdev,rrb-re14,#003328,#ffffff,,rectangle-rounded-corner,,14173,RheinRuhrBahn
 nrw-regional,RE 16,vias-rail-gmbh,via-re16,#005c76,#ffffff,,rectangle-rounded-corner,Q429055,10933,VIAS Rail GmbH
 nrw-regional,RE 17,db-regio-ag-nrw,re-17,#489234,#ffffff,,rectangle-rounded-corner,Q2227173,10436,DB Regio AG NRW
@@ -2926,10 +2924,10 @@ nrw-regional,RB 30,db-regio-ag-nrw,rb-30,#7a7c80,#ffffff,,rectangle-rounded-corn
 nrw-regional,RB 31,rheinruhrbahn-transdev,rrb-rb31,#7a7c80,#ffffff,,rectangle-rounded-corner,,14173,RheinRuhrBahn
 nrw-regional,RB 32,db-regio-ag-nrw,rb-32,#7a7c80,#ffffff,,rectangle-rounded-corner,,10436,DB Regio AG NRW
 nrw-regional,RB 33,db-regio-ag-nrw,rb-33,#7a7c80,#ffffff,,rectangle-rounded-corner,,10436,DB Regio AG NRW
-nrw-regional,RE 34,db-fernverkehr-ag,re-34,#985f85,#ffffff,,rectangle-rounded-corner,,10918,DB Fernverkehr (Codesharing)
+nrw-regional,RE 34,db-fernverkehr-ag,re-34,#985f85,#ffffff,,rectangle-rounded-corner,Q115660992,10918,DB Fernverkehr (Codesharing)
 nrw-regional,RE 34,db-regio-ag-nrw,re-34,#985f85,#ffffff,,rectangle-rounded-corner,Q115660992,10436,DB Regio AG NRW
-nrw-regional,RE 34,hlb-hessenbahn-gmbh,hlb-re34,#8c467d,#ffffff,,rectangle-rounded-corner,,11046,Hessische Landesbahn GmbH
-nrw-regional,RE 34,,,#985f85,#ffffff,,rectangle-rounded-corner,,10933,VIAS Rail GmbH
+nrw-regional,RE 34,hlb-hessenbahn-gmbh,hlb-re34,#8c467d,#ffffff,,rectangle-rounded-corner,Q115660992,11046,Hessische Landesbahn GmbH
+nrw-regional,RE 34,,,#985f85,#ffffff,,rectangle-rounded-corner,Q115660992,13291,WestfalenBahn
 nrw-regional,RB 34,vias-rail-gmbh,via-rb34,#7a7c80,#ffffff,,rectangle-rounded-corner,,10933,VIAS Rail GmbH
 nrw-regional,RB 35,vias-rail-gmbh,via-rb35,#7a7c80,#ffffff,,rectangle-rounded-corner,,10933,VIAS Rail GmbH
 nrw-regional,RB 36,rheinruhrbahn-transdev,rrb-rb36,#7a7c80,#ffffff,,rectangle-rounded-corner,,14173,RheinRuhrBahn
@@ -2937,7 +2935,7 @@ nrw-regional,RB 37,tri-train-rental-gmbh,tri-rb37,#7a7c80,#ffffff,,rectangle-rou
 nrw-regional,RB 38,db-regio-ag-nrw,rb-38,#7a7c80,#ffffff,,rectangle-rounded-corner,,10436,DB Regio AG NRW
 nrw-regional,RB 39,vias-rail-gmbh,via-rb39,#7a7c80,#ffffff,,rectangle-rounded-corner,,10933,VIAS Rail GmbH
 nrw-regional,RB 40,db-regio-ag-nrw,rb-40,#7a7c80,#ffffff,,rectangle-rounded-corner,,10436,DB Regio AG NRW
-nrw-regional,RE 41,db-regio-ag-nrw,re-41,#604696,#ffffff,,rectangle-rounded-corner,,10436,DB Regio AG NRW
+nrw-regional,RE 41,,,#604696,#ffffff,,rectangle-rounded-corner,,10933,VIAS Rail GmbH
 nrw-regional,RE 42,db-regio-ag-nrw,re-42,#d7bd00,#ffffff,,rectangle-rounded-corner,,10436,DB Regio AG NRW
 nrw-regional,RB 43,db-regio-ag-nrw,rb-43,#7a7c80,#ffffff,,rectangle-rounded-corner,,10436,DB Regio AG NRW
 nrw-regional,RE 44,rheinruhrbahn-transdev,rrb-re44,#6799b5,#ffffff,,rectangle-rounded-corner,Q84307934,14173,RheinRuhrBahn
@@ -3941,20 +3939,20 @@ tlx,RE2,trilex-express-die-landerbahn-gmbh-dlb,tlx-re2,#db031c,#ffffff,,rectangl
 tlx,T9,trilex-die-landerbahn-gmbh-dlb,tl-t9,#f6b90b,#ffffff,,rectangle-rounded-corner,,10892,trilex  - Die Länderbahn GmbH DLB
 trans-regio,RE2,,,#7a52a1,#ffffff,,rectangle-rounded-corner,,10946,MittelrheinBahn (Trans Regio)
 trans-regio,RB32,,,#da8a9b,#ffffff,,rectangle-rounded-corner,,10946,MittelrheinBahn (Trans Regio)
-uestra,1,ustra-hannoversche-verkehrsbetriebe-ag,8-webuet-1,#ffffff,#2c2e35,#ff2e3e,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
-uestra,2,ustra-hannoversche-verkehrsbetriebe-ag,8-webuet-2,#ffffff,#2c2e35,#ff2e3e,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
-uestra,3,ustra-hannoversche-verkehrsbetriebe-ag,8-webuet-3,#ffffff,#2c2e35,#0073c0,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
-uestra,4,ustra-hannoversche-verkehrsbetriebe-ag,8-webuet-4,#ffffff,#2c2e35,#ffac2e,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
-uestra,5,ustra-hannoversche-verkehrsbetriebe-ag,8-webuet-5,#ffffff,#2c2e35,#ffac2e,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
-uestra,6,ustra-hannoversche-verkehrsbetriebe-ag,8-webuet-6,#ffffff,#2c2e35,#ffac2e,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
-uestra,7,ustra-hannoversche-verkehrsbetriebe-ag,8-webuet-7,#ffffff,#2c2e35,#0073c0,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
-uestra,8,ustra-hannoversche-verkehrsbetriebe-ag,8-webuet-8,#ffffff,#2c2e35,#ff2e3e,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
-uestra,9,ustra-hannoversche-verkehrsbetriebe-ag,8-webuet-9,#ffffff,#2c2e35,#0073c0,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
-uestra,10,ustra-hannoversche-verkehrsbetriebe-ag,8-webuet-10,#ffffff,#2c2e35,#6dc248,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
-uestra,11,ustra-hannoversche-verkehrsbetriebe-ag,8-webuet-11,#ffffff,#2c2e35,#ffac2e,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
-uestra,12,ustra-hannoversche-verkehrsbetriebe-ag,8-webuet-12,#ffffff,#2c2e35,#6dc248,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
-uestra,13,ustra-hannoversche-verkehrsbetriebe-ag,8-webuet-13,#ffffff,#2c2e35,#0073c0,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
-uestra,17,ustra-hannoversche-verkehrsbetriebe-ag,8-webuet-17,#ffffff,#2c2e35,#6dc248,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
+uestra,1,ustra-hannoversche-verkehrsbetriebe-ag,8-webuet-1,#e01d23,#fdfeff,,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
+uestra,2,ustra-hannoversche-verkehrsbetriebe-ag,8-webuet-2,#e01d23,#fdfeff,,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
+uestra,3,ustra-hannoversche-verkehrsbetriebe-ag,8-webuet-3,#63cdf6,#073562,,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
+uestra,4,ustra-hannoversche-verkehrsbetriebe-ag,8-webuet-4,#fecb28,#073562,,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
+uestra,5,ustra-hannoversche-verkehrsbetriebe-ag,8-webuet-5,#fecb28,#073562,,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
+uestra,6,ustra-hannoversche-verkehrsbetriebe-ag,8-webuet-6,#fecb28,#073562,,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
+uestra,7,ustra-hannoversche-verkehrsbetriebe-ag,8-webuet-7,#63cdf6,#073562,,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
+uestra,8,ustra-hannoversche-verkehrsbetriebe-ag,8-webuet-8,#e01d23,#fdfeff,,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
+uestra,9,ustra-hannoversche-verkehrsbetriebe-ag,8-webuet-9,#63cdf6,#073562,,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
+uestra,10,ustra-hannoversche-verkehrsbetriebe-ag,8-webuet-10,#a2ce59,#073562,,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
+uestra,11,ustra-hannoversche-verkehrsbetriebe-ag,8-webuet-11,#fecb28,#073562,,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
+uestra,12,ustra-hannoversche-verkehrsbetriebe-ag,8-webuet-12,#a2ce59,#073562,,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
+uestra,13,ustra-hannoversche-verkehrsbetriebe-ag,8-webuet-13,#63cdf6,#073562,,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
+uestra,17,ustra-hannoversche-verkehrsbetriebe-ag,8-webuet-17,#a2ce59,#073562,,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
 uestra,100,,5-webueb-100,#ffffff,#2c2e35,#fb3199,pill,,554,üstra Hannoversche Verkehrsbetriebe AG
 uestra,120,,5-webueb-120,#ffffff,#2c2e35,#ff9027,pill,,554,üstra Hannoversche Verkehrsbetriebe AG
 uestra,121,,5-webueb-121,#ffffff,#2c2e35,#95cc45,pill,,554,üstra Hannoversche Verkehrsbetriebe AG
@@ -6250,7 +6248,6 @@ vrs-kvb,117,,,#8a6cb0,#ffffff,,rectangle,,7969,Kölner VB
 vrs-kvb,118,,,#85d1f5,#ffffff,,rectangle,,7969,Kölner VB
 vrs-kvb,120,,,#e30a18,#ffffff,,rectangle,,7969,Kölner VB
 vrs-kvb,121,,,#a2c61e,#ffffff,,rectangle,,7969,Kölner VB
-vrs-kvb,122,,,#0569b3,#ffffff,,rectangle,,7969,Kölner VB
 vrs-kvb,123,,,#f29ec4,#706f6f,#878787,rectangle,,7969,Kölner VB
 vrs-kvb,124,,,#00b3bb,#ffffff,,rectangle,,7969,Kölner VB
 vrs-kvb,125,,,#f7a706,#ffffff,,rectangle,,7969,Kölner VB
@@ -6291,7 +6288,6 @@ vrs-kvb,162,,,#f095be,#ffffff,,rectangle,,7969,Kölner VB
 vrs-kvb,165,,,#84d0f5,#878787,#878787,rectangle,,7969,Kölner VB
 vrs-kvb,166,,,#c6d54f,#878787,#878787,rectangle,,7969,Kölner VB
 vrs-kvb,167,,,#ffcc03,#878787,#878787,rectangle,,7969,Kölner VB
-vrs-kvb,171,,,#00b3bb,#ffffff,,rectangle,,7969,Kölner VB
 vrs-kvb,180,,,#9d9d9c,#ffffff,,pill,,7969,Kölner VB
 vrs-kvb,181,,,#9d9d9c,#ffffff,,pill,,7969,Kölner VB
 vrs-kvb,182,,,#9d9d9c,#ffffff,,pill,,7969,Kölner VB
@@ -6329,6 +6325,7 @@ vrs-rvk,880,,,#000000,#ffffff,,rectangle,,7974,Meckenheim
 vrs-rvk,881,,,#a95fa6,#ffffff,,rectangle,,7974,Meckenheim
 vrs-rvk,882,,,#1596b3,#ffffff,,rectangle,,7974,Meckenheim
 vrs-rvk,SB40,,,#9b8ec4,#ffffff,,rectangle,,7976,Bergisch Gladbach
+vrs-rvk,SB85,,,#57585b,#ffffff,,rectangle,,7974,Meckenheim
 vrs-stadtbahn,1,,8-vrs001-1,#e1081c,#ffffff,,rectangle-rounded-corner,Q63442516,7969,Kölner VB
 vrs-stadtbahn,3,,8-vrs001-3,#f29ec2,#ffffff,,rectangle-rounded-corner,Q63442521,7969,Kölner VB
 vrs-stadtbahn,4,,8-vrs001-4,#eb72a5,#ffffff,,rectangle-rounded-corner,,7969,Kölner VB
@@ -6401,7 +6398,6 @@ vrs-swb,N7,,,#ffffff,#7c7056,,rectangle,,7971,Stadtwerke Bonn
 vrs-swb,N8,,,#ffffff,#49a25a,,rectangle,,7971,Stadtwerke Bonn
 vrs-swb,N9,,,#ffffff,#7ebe7a,,rectangle,,7971,Stadtwerke Bonn
 vrs-swb,N10,,,#ffffff,#e7cf51,,rectangle,,7971,Stadtwerke Bonn
-vrs-swb,SB60,,,#859268,#ffffff,,rectangle,,7971,Stadtwerke Bonn
 vrs-swb,SB69,,,#df6a3c,#ffffff,,rectangle,,7971,Stadtwerke Bonn
 vrs-swb,T638,,,#9e6045,#ffffff,,rectangle,,7971,Stadtwerke Bonn
 vrs-wupsi,201,,5-vrs003-201,#faad19,#ffffff,,rectangle,,9338,wupsi GmbH
@@ -6879,20 +6875,20 @@ vvo-bus,93,,9-voe023-93,#9c9661,#ffffff,,pill,,,DVB-Bus
 vvo-bus,98A,,5-voe022-98a,#b1aa6e,#ffffff,,pill,,,MüllerBusReisen
 vvo-bus,98B,,5-voe022-98b,#dbd186,#ffffff,,pill,,,MüllerBusReisen
 vvo-bus,98C,,5-voe022-98c,#c6be7a,#ffffff,,pill,,,MüllerBusReisen
+vvo-bus,140,,,#c54b96,#ffffff,,circle,,8191,OVPS-Stadtbus
+vvo-bus,141,,,#fbcc3e,#ffffff,,circle,,8191,OVPS-Stadtbus
+vvo-bus,142,,,#57bbaf,#ffffff,,circle,,8191,OVPS-Stadtbus
+vvo-bus,143,,,#784192,#ffffff,,circle,,8191,OVPS-Stadtbus
+vvo-bus,146,,,#bf2036,#ffffff,,circle,,8191,OVPS-Stadtbus
+vvo-bus,147,,,#f4911c,#ffffff,,circle,,8191,OVPS-Stadtbus
+vvo-bus,149,,,#a6c833,#ffffff,,circle,,8191,OVPS-Stadtbus
+vvo-bus,151,,,#0086cd,#ffffff,,circle,,8191,OVPS-Stadtbus
 vvo-bus,160,,5-voe023-160,#ec1d35,#ffffff,,pill,,,RVD-Busverkehr
 vvo-bus,161,,,#5a9230,#ffffff,,pill,,,RVD-Busverkehr
 vvo-bus,162,,,#00a77f,#ffffff,,pill,,,RVD-Busverkehr
 vvo-bus,163,,,#6e2c91,#ffffff,,pill,,,RVD-Busverkehr
 vvo-bus,164,,,#f9aa1b,#ffffff,,pill,,,RVD-Busverkehr
 vvo-bus,166,,5-voe023-166,#35a9e1,#ffffff,,pill,,,DVB-Bus
-vvo-bus,A (Heidenau),,,#008fd5,#ffffff,,pill,,,OVPS-Stadtbus
-vvo-bus,B (Heidenau),,,#ec1d35,#ffffff,,pill,,,OVPS-Stadtbus
-vvo-bus,G/L (Pirna),,,#00acdd,#ffffff,,pill,,,OVPS-Stadtbus
-vvo-bus,H/S (Pirna),,,#9d7a39,#ffffff,,pill,,,OVPS-Stadtbus
-vvo-bus,M (Pirna),,,#f27022,#ffffff,,pill,,,OVPS-Stadtbus
-vvo-bus,N (Pirna),,,#7bc243,#ffffff,,pill,,,OVPS-Stadtbus
-vvo-bus,P (Pirna),,,#5a9230,#ffffff,,pill,,,OVPS-Stadtbus
-vvo-bus,Z (Pirna),,,#f6b12f,#000000,,pill,,,OVPS-Stadtbus
 vvo-bus,1,,,#ec1d35,#ffffff,,circle,,8198,VGH Busverkehr
 vvo-bus,2,,,#5a9230,#ffffff,,circle,,8198,VGH Busverkehr
 vvo-bus,3,,,#0073bd,#ffffff,,circle,,8198,VGH Busverkehr
