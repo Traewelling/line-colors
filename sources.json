@@ -5081,7 +5081,7 @@
         ]
     },
     {
-        "shortOperatorName": "vpe-binder",
+        "shortOperatorName": "kvv-ex-vpe-binder",
         "contributors": [
             {
                 "github": "wittighausen"
@@ -5095,7 +5095,7 @@
         ]
     },
     {
-        "shortOperatorName": "vpe-db-bus",
+        "shortOperatorName": "kvv-ex-vpe-db-bus",
         "contributors": [
             {
                 "github": "wittighausen"
@@ -5109,7 +5109,7 @@
         ]
     },
     {
-        "shortOperatorName": "vpe-eberhardt",
+        "shortOperatorName": "kvv-ex-vpe-eberhardt",
         "contributors": [
             {
                 "github": "wittighausen"
@@ -5123,7 +5123,7 @@
         ]
     },
     {
-        "shortOperatorName": "vpe-engel",
+        "shortOperatorName": "kvv-ex-vpe-engel",
         "contributors": [
             {
                 "github": "wittighausen"
@@ -5141,7 +5141,7 @@
         ]
     },
     {
-        "shortOperatorName": "vpe-klingel",
+        "shortOperatorName": "kvv-ex-vpe-klingel",
         "contributors": [
             {
                 "github": "wittighausen"
@@ -5155,7 +5155,7 @@
         ]
     },
     {
-        "shortOperatorName": "vpe-pforzheim",
+        "shortOperatorName": "kvv-ex-vpe-pforzheim",
         "contributors": [
             {
                 "github": "luna-cant-code"
@@ -5169,7 +5169,7 @@
         ]
     },
     {
-        "shortOperatorName": "vpe-mueller",
+        "shortOperatorName": "kvv-ex-vpe-mueller",
         "contributors": [
             {
                 "github": "wittighausen"
@@ -5183,7 +5183,7 @@
         ]
     },
     {
-        "shortOperatorName": "vpe-sweg",
+        "shortOperatorName": "kvv-ex-vpe-sweg",
         "contributors": [
             {
                 "github": "wittighausen"
@@ -5197,7 +5197,7 @@
         ]
     },
     {
-        "shortOperatorName": "vpe-willi-maisch",
+        "shortOperatorName": "kvv-ex-vpe-willi-maisch",
         "contributors": [
             {
                 "github": "wittighausen"
@@ -5211,7 +5211,7 @@
         ]
     },
     {
-        "shortOperatorName": "vpe-woehrle",
+        "shortOperatorName": "kvv-ex-vpe-woehrle",
         "contributors": [
             {
                 "github": "wittighausen"
