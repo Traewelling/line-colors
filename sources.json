@@ -1,4 +1,32 @@
 [
+	{
+        "shortOperatorName": "abellio-md",
+        "contributors": [
+            {
+                "github": "hosekobold50"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Abellio Liniennetzplan 2024",
+                "source": "https://de.wikipedia.org/wiki/Abellio_Rail_Mitteldeutschland#/media/Datei:Netzplan_Saale-Th%C3%BCringen-S%C3%BCdharz_V2024.2.png"
+            }
+        ]
+	},
+	{
+        "shortOperatorName": "afo",
+        "contributors": [
+            {
+                "github": "sahrawismus"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Lignes régulières",
+                "source": "https://www.alpbus-mobilites.fr/transport-regulier/lignes-regulieres"
+            }
+        ]
+    },
     {
         "shortOperatorName": "agilis",
         "contributors": [
@@ -97,8 +125,8 @@
         ],
         "sources": [
             {
-                "name": "Liniennetzkarte Regionalverkehr 2026",
-                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_16-11-2025_barrierefrei.pdf"
+                "name": "Liniennetzkarte Regionalverkehr 2027",
+                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_25-11-2026_barrierefrei.pdf"
             }
         ]
     },
@@ -513,7 +541,7 @@
         "sources": [
             {
                 "name": "Liniennetzplan bwegt",
-                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_02-07-2026_barrierefrei.pdf"
+                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_25-11-2026_barrierefrei.pdf"
             },
             {
                 "name": "Liniennetzplan Rheinland-Pfalz",
@@ -574,7 +602,7 @@
             },
             {
                 "name": "Liniennetzplan bwegt",
-                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_16-11-2025_barrierefrei.pdf"
+                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_25-11-2026_barrierefrei.pdf"
             },
             {
                 "name": "RSNP 2026",
@@ -652,6 +680,12 @@
             },
             {
                 "github": "SpielenmitLili"
+            },
+            {
+                "github": "moorjan"
+            },
+			{
+                "github": "hosekobold50"
             }
         ],
         "sources": [
@@ -670,6 +704,14 @@
             {
                 "name": "NASA Netzplan - Sachsen-Anhalt",
                 "source": "https://www.mein-takt.de/fileadmin/content/mein-takt/fahrplan/landesnetz/Liniennetzplan_Mein-Takt.pdf"
+            },
+			{
+                "name": "NASA Linienverzeichnis - Sachsen-Anhalt",
+                "source": "https://www.mein-takt.de/fileadmin/content/mein-takt/fahrplan/landesnetz/Linienverzeichnis_Mein-Takt.pdf"
+			},
+			{
+                "name": "Liniennetzplan Thürigen 2025",
+                "source": "https://assets.static-bahn.de/dam/jcr:cb3dfd17-0353-40e4-a743-68f46f24099e/Streckennetz_Thueringen2026.2025-12-22-15-45-22.pdf"
             }
         ]
     },
@@ -684,6 +726,20 @@
             {
                 "name": "Liniennetzplan Kurhessenbahn",
                 "source": "https://assets.static-bahn.de/dam/jcr:b737f134-1813-418d-87a9-20738d930f0b/245174-325972.2022-12-12-08-23-18.pdf"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "db-regionetz-oberweisbacher-berg-schwarzatalb",
+        "contributors": [
+            {
+                "github": "hosekobold50"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Liniennetzplan Thürigen 2025",
+                "source": "https://assets.static-bahn.de/dam/jcr:cb3dfd17-0353-40e4-a743-68f46f24099e/Streckennetz_Thueringen2026.2025-12-22-15-45-22.pdf"
             }
         ]
     },
@@ -1130,12 +1186,8 @@
         ],
         "sources": [
             {
-                "name": "Go-Ahead BW Netzplan",
-                "source": "https://www.go-ahead-bw.de/fileadmin/user_upload/content/unterwegs/liniennetz/GABW_Netz_A4_220315_pr.pdf"
-            },
-            {
-                "name": "Streckenfahrplan RE8/RB8 2025",
-                "source": "https://www.arverio-bw.de/fileadmin/user_upload/content/unterwegs/fahrplaene/ABW_24_StrFpl_RE8_RB8_2412-2506_web.pdf"
+                "name": "Liniennetz Arverio Baden-Württemberg ab 12.2026",
+                "source": "https://www.arverio-bw.de/fileadmin/user_upload/content/unterwegs/liniennetz/ABW_26_Liniennetz_Baden-Wuerttemberg_750x525_261015.pdf"
             }
         ]
     },
@@ -1461,6 +1513,20 @@
             }
         ]
     },
+	{
+        "shortOperatorName": "hsb",
+        "contributors": [
+            {
+                "github": "hosekobold50"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Liniennetzplan Thürigen 2025",
+                "source": "https://assets.static-bahn.de/dam/jcr:cb3dfd17-0353-40e4-a743-68f46f24099e/Streckennetz_Thueringen2026.2025-12-22-15-45-22.pdf"
+            }
+        ]
+    },
     {
         "shortOperatorName": "hsl",
         "contributors": [
@@ -1593,6 +1659,20 @@
             {
                 "name": "hvv XpressBus Plan",
                 "source": "https://www.hvv.de/de/plaene"
+            }
+        ]
+    },
+    {
+        "shortOperatorName": "jac",
+        "contributors": [
+            {
+                "github": "sahrawismus"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Ligne 274",
+                "source": "https://jacquet-autocars.com/ligne-274/"
             }
         ]
     },
@@ -2047,6 +2127,20 @@
             {
                 "name": "metronom Netzplan",
                 "source": "https://www.der-metronom.de/media/metronom/downloads/Streckennetz-me-enno-ohne-Fuss-A4-ab-01-2022.pdf"
+            }
+        ]
+    },
+    {
+        "shortOperatorName": "mgsa",
+        "contributors": [
+            {
+                "github": "sahrawismus"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Mouettes Genevoises Horaires 2025",
+                "source": "https://www.mouettesgenevoises.ch/mouettes-genevoises-horaires-2025/"
             }
         ]
     },
@@ -2975,6 +3069,20 @@
             }
         ]
     },
+	{
+		"shortOperatorName": "nasa-kvg-salzland",
+    	"contributors": [
+			{
+	      	  "github": "moorjan"
+			}
+		],
+		"sources": [
+			{
+				 "name": "KVG Salzland Liniennetzpläne (Salzlandkreis, Aschersleben, Bernburg, Schönebeck)",
+      	    	 "source": "https://www.kvg-salzland.de/liniennetzplaene/"
+			 }
+	   ]
+	},
     {
         "shortOperatorName": "nvm-wvv",
         "contributors": [
@@ -3804,6 +3912,20 @@
             }
         ]
     },
+	{
+        "shortOperatorName": "s-bahn-saar",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Liniennetzplan S-Bahn Saar",
+                "source": "https://saarvv.de/wp-content/uploads/2026/11/Liniennetzplan-S-Bahn-Saar-Dezember-2026.pdf"
+            }
+        ]
+    },
     {
         "shortOperatorName": "s-bahn-zentralschweiz-bls",
         "contributors": [
@@ -3914,6 +4036,18 @@
         }
     },
     {
+        "shortOperatorName": "sl",
+        "contributors": [
+            {
+                "github": "teogramm"
+            }
+        ],
+        "sources": {
+                "name": "Stockholm - Spårtrafikkarta",
+                "source": "https://images.ctfassets.net/9t2ujbulz1j7/KPuTvfWiEovOdFcO8q2kQ/b37312b61e82f24a52502a05b425ec4c/SL_Spartrafikkarta_250414.png"
+        }
+    },
+    {
         "shortOperatorName": "stadtlinie-limburg",
         "contributors": [
             {
@@ -3972,20 +4106,6 @@
         ]
     },
     {
-        "shortOperatorName": "svg-stuttgart",
-        "contributors": [
-            {
-                "github": "wittighausen"
-            }
-        ],
-        "sources": [
-            {
-                "name": "Liniennetzkarte Regionalverkehr 2026",
-                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_16-11-2025_barrierefrei.pdf"
-            }
-        ]
-    },
-    {
         "shortOperatorName": "svv-brb",
         "contributors": [
             {
@@ -4032,12 +4152,23 @@
         "contributors": [
             {
                 "github": "oneriricbotcelot"
+            },
+			{
+                "github": "wittighausen"
             }
         ],
         "sources": [
             {
                 "name": "Gesamtnetz Zollern-Alb und Ulmer Stern",
                 "source": "https://www.sweg.de/fileadmin//user_upload/pdf/liniennetzplaene/zollernalb/2021_11_22_SWEG_bwegt_GesamtNetz.pdf"
+            },
+			{
+                "name": "Liniennetzplan Hermann-Hesse-Bahn",
+                "source": "https://www.sweg.de/fileadmin//user_upload/pdf/liniennetzplaene/nordschwarzwald-heckengaeu/SWEG_Liniennetzplan_HHB-2.pdf"
+            },
+			{
+                "name": "Liniennetzplan bwegt",
+                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_25-11-2026_barrierefrei.pdf"
             }
         ]
     },
@@ -4152,6 +4283,20 @@
             }
         ]
     },
+		{
+        "shortOperatorName": "tpg",
+        "contributors": [
+            {
+                "github": "sahrawismus"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Plan tpg diurne 2026",
+                "source": "https://www.tpg.ch/sites/default/files/2026-09/Geneve%20TPG%20Plan%20Schematique%2020260817-1.pdf"
+            }
+        ]
+    },
     {
         "shortOperatorName": "trans-regio",
         "contributors": [
@@ -4188,12 +4333,26 @@
         ],
         "sources": [
             {
-                "name": "Liniennetzplan Stadtbahn Hannover (PDF) ab dem 10. Dezember 2023",
-                "source": "https://www.uestra.de/fileadmin/Material/Fahrgast/Linieplaene/GVH_Stadtbahn_2024.pdf"
+                "name": "Netzplan U 2027",
+                "source": "https://www.uestra.de/fileadmin/user_upload/PDF/Netzplaene/2027_Netzplaene/Netzplan_U_2027.pdf"
             },
             {
                 "name": "GVH Bus Hannover",
                 "source": "https://www.gvh.de/fileadmin/user_upload/PDF/2024-Linien-und-Netzplaene/gvh-linienplan-bus-hannover-2023-2024.pdf"
+            }
+        ]
+    },
+    {
+        "shortOperatorName": "vbb-bvg-bus",
+        "contributors": [
+            {
+                "github": "kajwich"
+            }
+        ],
+        "sources": [
+            {
+                "name": "BVG Bus- und Fährnetz",
+                "source": "https://www.bvg.de/dam/jcr:ee4647c3-ce1e-4b0a-9546-b1848b85ee7e/BVG_BusNetz_ABC_Web_202401.pdf"
             }
         ]
     },
@@ -4859,6 +5018,34 @@
         ]
     },
     {
+        "shortOperatorName": "vmt-gvb-tram",
+        "contributors": [
+            {
+                "github": "hosekobold50"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Netzplan Gera",
+                "source": "https://www.gvbgera.de/fileadmin/user_upload/Downloads/GVB/GVB-Liniennetzplan.pdf"
+            }
+        ]
+    },
+	    {
+        "shortOperatorName": "vmt-gvb-bus",
+        "contributors": [
+            {
+                "github": "hosekobold50"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Netzplan Gera",
+                "source": "https://www.gvbgera.de/fileadmin/user_upload/Downloads/GVB/GVB-Liniennetzplan.pdf"
+            }
+        ]
+	},
+    {
         "shortOperatorName": "vmt-jena-bus",
         "contributors": [
             {
@@ -4886,6 +5073,20 @@
             }
         ]
     },
+	{
+        "shortOperatorName": "vmt-rvg-bus",
+        "contributors": [
+            {
+                "github": "hosekobold50"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Netzplan rvg",
+                "source": "https://www.bus-greiz.de/files/176660CFDDA/Landkreis-Liniennetzplan.pdf"
+            }
+        ]
+	},
     {
         "shortOperatorName": "vmt-weimar",
         "contributors": [

@@ -1,4 +1,7 @@
 shortOperatorName,lineName,backgroundColor,textColor,borderColor,shape,wikidataQid,GTFSAgencyID,GTFSAgencyName
+afo,271,#fcc400,#000000,,hexagon,,611,Alpbus Fournier
+afo,272,#009d92,#ffffff,,hexagon,,611,Alpbus Fournier
+jac,274,#ec81a8,#ffffff,,hexagon,,804,Jacquet Autocars
 liemobil,11,#fdc300,#000000,,rectangle,,805,Verkehrsbetrieb LIECHTENSTEINmobil
 liemobil,12,#283583,#ffffff,,rectangle,,805,Verkehrsbetrieb LIECHTENSTEINmobil
 liemobil,12E,#6e6ba9,#ffffff,,rectangle,,805,Verkehrsbetrieb LIECHTENSTEINmobil
@@ -26,6 +29,10 @@ liemobil,N3,#80b333,#ffffff,,rectangle,,805,Verkehrsbetrieb LIECHTENSTEINmobil
 liemobil,N4,#666666,#ffffff,,rectangle,,805,Verkehrsbetrieb LIECHTENSTEINmobil
 liemobil,B,#e64d33,#ffffff,,rectangle,,805,Verkehrsbetrieb LIECHTENSTEINmobil
 liemobil,C,#666666,#ffffff,,rectangle,,805,Verkehrsbetrieb LIECHTENSTEINmobil
+mgsa,M1,#126abf,#ffffff,,rectangle,,199,Mouettes genevoises SA
+mgsa,M2,#e95d15,#ffffff,,rectangle,,199,Mouettes genevoises SA
+mgsa,M3,#00852a,#ffffff,,rectangle,,199,Mouettes genevoises SA
+mgsa,M4,#880723,#ffffff,,rectangle,,199,Mouettes genevoises SA
 mobiju-pag,1,#0064e9,#ffffff,,rectangle,,801,PostAuto AG
 mobiju-pag,2,#ef2c2c,#ffffff,,rectangle,,801,PostAuto AG
 mobiju-pag,6,#ff8021,#ffffff,,rectangle,,801,PostAuto AG
@@ -279,6 +286,87 @@ tnw-pag,142,#ffcc00,#000000,,rectangle,,801,PostAuto AG
 tnw-pag,143,#ffcc00,#000000,,rectangle,,801,PostAuto AG
 tnw-pag,144,#ffcc00,#000000,,rectangle,,801,PostAuto AG
 tnw-pag,149,#ffcc00,#000000,,rectangle,,801,PostAuto AG
+tpg,1,#5a1e82,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,2,#c8db5c,#000000,,pill,,881,Transports Publics Genevois
+tpg,3,#9b2874,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,5,#26b7ea,#000000,,pill,,881,Transports Publics Genevois
+tpg,6,#0088b9,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,7,#0cae4c,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,8,#7b4a29,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,9,#da2031,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,10,#007449,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,11,#82419e,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,12,#f9a51b,#000000,,pill,,881,Transports Publics Genevois
+tpg,14,#403a97,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,15,#8a5331,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,17,#26b7ea,#000000,,pill,,881,Transports Publics Genevois
+tpg,18,#b82f89,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,19,#9a6330,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,20,#0cae4c,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,21,#6e1846,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,22,#403a97,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,23,#b82f89,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,25,#9a6330,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,28,#82419e,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,29,#ed0280,#ffe3b5,,pill,,881,Transports Publics Genevois
+tpg,30,#00b5ac,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,31,#00b5ac,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,32,#7bcbbf,#000000,,pill,,881,Transports Publics Genevois
+tpg,33,#00b5ac,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,34,#7bcbbf,#000000,,pill,,881,Transports Publics Genevois
+tpg,35,#7bcbbf,#000000,,pill,,881,Transports Publics Genevois
+tpg,36,#005d63,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,37,#005d63,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,38,#005d63,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,39,#00b5ac,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,40,#7bcbbf,#000000,,pill,,881,Transports Publics Genevois
+tpg,41,#00b5ac,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,42,#00b5ac,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,43,#7bcbbf,#000000,,pill,,881,Transports Publics Genevois
+tpg,44,#00b5ac,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,45,#7bcbbf,#000000,,pill,,881,Transports Publics Genevois
+tpg,46,#00b5ac,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,47,#00b5ac,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,48,#7bcbbf,#000000,,pill,,881,Transports Publics Genevois
+tpg,50,#00b5ac,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,51,#00b5ac,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,52,#7bcbbf,#000000,,pill,,881,Transports Publics Genevois
+tpg,53,#7bcbbf,#000000,,pill,,881,Transports Publics Genevois
+tpg,54,#7bcbbf,#000000,,pill,,881,Transports Publics Genevois
+tpg,55,#005d63,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,57,#7bcbbf,#000000,,pill,,881,Transports Publics Genevois
+tpg,58,#00b5ac,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,59,#005d63,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,60,#f167a7,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,61,#f5adce,#000000,,pill,,881,Transports Publics Genevois
+tpg,62,#f167a7,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,64,#f167a7,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,66,#f5adce,#000000,,pill,,881,Transports Publics Genevois
+tpg,67,#f5adce,#000000,,pill,,881,Transports Publics Genevois
+tpg,68,#f167a7,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,69,#f5adce,#000000,,pill,,881,Transports Publics Genevois
+tpg,70,#00b5ac,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,71,#005d63,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,72,#7bcbbf,#000000,,pill,,881,Transports Publics Genevois
+tpg,73,#005d63,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,74,#7bcbbf,#000000,,pill,,881,Transports Publics Genevois
+tpg,75,#005d63,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,76,#005d63,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,78,#005d63,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,80,#f5adce,#000000,,pill,,881,Transports Publics Genevois
+tpg,82,#f167a7,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,83,#f167a7,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,84,#f5adce,#000000,,pill,,881,Transports Publics Genevois
+tpg,91,#005d63,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,92,#7bcbbf,#000000,,pill,,881,Transports Publics Genevois
+tpg,130,#231f20,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,135,#231f20,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,A1,#9578d3,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,A2,#006e3d,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,A3,#00a828,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,A4,#008cbe,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,A5,#ec619f,#ffffff,,pill,,881,Transports Publics Genevois
+tpg,A6,#e2001d,#ffffff,,pill,,881,Transports Publics Genevois
 transn,101,#312783,#ffffff,,pill,,153,Transports Publics Neuchâtelois SA (tn)
 transn,102,#4a96d2,#ffffff,,pill,,153,Transports Publics Neuchâtelois SA (tn)
 transn,106,#d682b5,#ffffff,,pill,,153,Transports Publics Neuchâtelois SA (tn)
