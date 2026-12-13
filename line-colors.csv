@@ -4682,24 +4682,24 @@ vmt-evag-tram,3,,8-rmteva-3,#67095f,#ffffff,,rectangle,,11742,Erfurter Verkehrsb
 vmt-evag-tram,4,,8-rmteva-4,#007ac3,#ffffff,,rectangle,,11742,Erfurter Verkehrsbetriebe AG
 vmt-evag-tram,5,,8-rmteva-5,#00883c,#ffffff,,rectangle,,11742,Erfurter Verkehrsbetriebe AG
 vmt-evag-tram,6,,8-rmteva-6,#78ac28,#ffffff,,rectangle,,11742,Erfurter Verkehrsbetriebe AG
-vmt-gvb-bus,10,,,#25328a,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,11,,,#65b2e4,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,12,,,#009bac,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,13,,,#009a93,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,14,,,#6ebd8a,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,15,,,#afca05,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,16,,,#a0a341,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,17,,,#0080c8,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,18,,,#76b828,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,19,,,#aad19a,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,20,,,#c7007e,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,23,,,#5c62aa,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,24,,,#d0a9d0,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,25,,,#009647,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,26,,,#62c3d0,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-tram,1,,,#f18700,#ffffff,,rectangle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-tram,2,,,#fbba00,#ffffff,,rectangle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-tram,3,,,#e30018,#ffffff,,rectangle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-bus,10,,,#25328a,#ffffff,,circle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-bus,11,,,#65b2e4,#ffffff,,circle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-bus,12,,,#009bac,#ffffff,,circle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-bus,13,,,#009a93,#ffffff,,circle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-bus,14,,,#6ebd8a,#ffffff,,circle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-bus,15,,,#afca05,#ffffff,,circle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-bus,16,,,#a0a341,#ffffff,,circle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-bus,17,,,#0080c8,#ffffff,,circle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-bus,18,,,#76b828,#ffffff,,circle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-bus,19,,,#aad19a,#ffffff,,circle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-bus,20,,,#c7007e,#ffffff,,circle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-bus,23,,,#5c62aa,#ffffff,,circle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-bus,24,,,#d0a9d0,#ffffff,,circle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-bus,25,,,#009647,#ffffff,,circle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-bus,26,,,#62c3d0,#ffffff,,circle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-tram,1,,,#f18700,#ffffff,,rectangle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-tram,2,,,#fbba00,#ffffff,,rectangle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-tram,3,,,#e30018,#ffffff,,rectangle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
 vmt-jena-bus,10,,5-rmtjnv-10,#77c3ee,#ffffff,,pill,,10283,Jenaer Nahverkehr GmbH
 vmt-jena-bus,11,,5-rmtjnv-11,#2f277e,#ffffff,,pill,,10283,Jenaer Nahverkehr GmbH
 vmt-jena-bus,12,,5-rmtjnv-12,#4295b9,#ffffff,,pill,,10283,Jenaer Nahverkehr GmbH
@@ -4721,30 +4721,30 @@ vmt-jena-tram,2,,8-rmtjnv-2,#f0ba46,#ffffff,,rectangle,,10283,Jenaer Nahverkehr 
 vmt-jena-tram,3,,,#765c1b,#ffffff,,rectangle,,10283,Jenaer Nahverkehr GmbH
 vmt-jena-tram,4,,8-rmtjnv-4,#c92d24,#ffffff,,rectangle,,10283,Jenaer Nahverkehr GmbH
 vmt-jena-tram,5,,8-rmtjnv-5,#633271,#ffffff,,rectangle,,10283,Jenaer Nahverkehr GmbH
-vmt-rvg-bus,200,,,#1b0d8a,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,201,,,#822a00,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,203,,,#f97424,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,204,,,#ad0009,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,205,,,#e7918a,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,208,,,#ead210,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,219,,,#822a00,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,220,,,#88b117,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,222,,,#c5009e,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,225,,,#c5009e,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,226,,,#ad0009,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,227,,,#ead210,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,229,,,#88b117,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,233,,,#f97424,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,251,,,#f97424,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
-vmt-weimar,1,,,#d42987,#ffffff,,circle,,10287,Stadtwirtschaft Weimar GmbH
-vmt-weimar,2,,,#5e111a,#ffffff,,circle,,10287,Stadtwirtschaft Weimar GmbH
-vmt-weimar,3,,,#00aba9,#ffffff,,circle,,10287,Stadtwirtschaft Weimar GmbH
-vmt-weimar,4,,,#009641,#ffffff,,circle,,10287,Stadtwirtschaft Weimar GmbH
-vmt-weimar,5,,,#5bc5f2,#ffffff,,circle,,10287,Stadtwirtschaft Weimar GmbH
-vmt-weimar,6,,,#fec917,#000000,,circle,,10287,Stadtwirtschaft Weimar GmbH
-vmt-weimar,7,,,#ba80b6,#ffffff,,circle,,10287,Stadtwirtschaft Weimar GmbH
-vmt-weimar,8,,,#4b3f92,#ffffff,,circle,,10287,Stadtwirtschaft Weimar GmbH
-vmt-weimar,9,,,#1086c5,#ffffff,,circle,,10287,Stadtwirtschaft Weimar GmbH
+vmt-rvg-bus,200,,,#1b0d8a,#ffffff,,circle,,10278,RVG Regionalverkehr Gera
+vmt-rvg-bus,201,,,#822a00,#ffffff,,circle,,10278,RVG Regionalverkehr Gera
+vmt-rvg-bus,203,,,#f97424,#ffffff,,circle,,10278,RVG Regionalverkehr Gera
+vmt-rvg-bus,204,,,#ad0009,#ffffff,,circle,,10278,RVG Regionalverkehr Gera
+vmt-rvg-bus,205,,,#e7918a,#ffffff,,circle,,10278,RVG Regionalverkehr Gera
+vmt-rvg-bus,208,,,#ead210,#ffffff,,circle,,10278,RVG Regionalverkehr Gera
+vmt-rvg-bus,219,,,#822a00,#ffffff,,circle,,10278,RVG Regionalverkehr Gera
+vmt-rvg-bus,220,,,#88b117,#ffffff,,circle,,10278,RVG Regionalverkehr Gera
+vmt-rvg-bus,222,,,#c5009e,#ffffff,,circle,,10278,RVG Regionalverkehr Gera
+vmt-rvg-bus,225,,,#c5009e,#ffffff,,circle,,10278,RVG Regionalverkehr Gera
+vmt-rvg-bus,226,,,#ad0009,#ffffff,,circle,,10278,RVG Regionalverkehr Gera
+vmt-rvg-bus,227,,,#ead210,#ffffff,,circle,,10278,RVG Regionalverkehr Gera
+vmt-rvg-bus,229,,,#88b117,#ffffff,,circle,,10278,RVG Regionalverkehr Gera
+vmt-rvg-bus,233,,,#f97424,#ffffff,,circle,,10278,RVG Regionalverkehr Gera
+vmt-rvg-bus,251,,,#f97424,#ffffff,,circle,,10278,RVG Regionalverkehr Gera
+vmt-weimar,1,,,#d42987,#ffffff,,circle,,15272,Stadtwirtschaft Weimar GmbH (SWG)
+vmt-weimar,2,,,#5e111a,#ffffff,,circle,,15272,Stadtwirtschaft Weimar GmbH (SWG)
+vmt-weimar,3,,,#00aba9,#ffffff,,circle,,15272,Stadtwirtschaft Weimar GmbH (SWG)
+vmt-weimar,4,,,#009641,#ffffff,,circle,,15272,Stadtwirtschaft Weimar GmbH (SWG)
+vmt-weimar,5,,,#5bc5f2,#ffffff,,circle,,15272,Stadtwirtschaft Weimar GmbH (SWG)
+vmt-weimar,6,,,#fec917,#000000,,circle,,15272,Stadtwirtschaft Weimar GmbH (SWG)
+vmt-weimar,7,,,#ba80b6,#ffffff,,circle,,15272,Stadtwirtschaft Weimar GmbH (SWG)
+vmt-weimar,8,,,#4b3f92,#ffffff,,circle,,15272,Stadtwirtschaft Weimar GmbH (SWG)
+vmt-weimar,9,,,#1086c5,#ffffff,,circle,,15272,Stadtwirtschaft Weimar GmbH (SWG)
 vos-osnabrueck,10,,5-webos1-10,#8c61a0,#ffffff,,rectangle,,7817,Verkehrsgemeinschaft Osnabrück
 vos-osnabrueck,12,,5-web-os-12,#2c247d,#ffffff,,rectangle,,7817,Verkehrsgemeinschaft Osnabrück
 vos-osnabrueck,13,,5-webvos-13,#469cde,#ffffff,,rectangle,,7817,Verkehrsgemeinschaft Osnabrück
