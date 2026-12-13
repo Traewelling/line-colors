@@ -7524,23 +7524,23 @@ vvs-ssb-nachtbus,N 7,,5-vvs033-n7,#ff2e1d,#ffffff,,rectangle,,7997,Nachtbus (SSB
 vvs-ssb-nachtbus,N 8,,5-vvs033-n8,#2c2e35,#ffffff,,rectangle,,7997,Nachtbus (SSB)
 vvs-ssb-nachtbus,N 9,,5-vvs033-n9,#bb298a,#ffffff,,rectangle,,7997,Nachtbus (SSB)
 vvs-ssb-nachtbus,N 10,,5-vvs033-n10,#ff8ea5,#06429a,,rectangle,,7997,Nachtbus (SSB)
-vvs-ssb-stadtbahn,10,,8-vvs021-10,#ffb530,#24629d,,rectangle,,7994,Zahnrad-/Seilbahn
-vvs-ssb-stadtbahn,20,,3-vvs021-20,#ffb530,#24629d,,rectangle,,7994,Zahnrad-/Seilbahn
-vvs-ssb-stadtbahn,U 1,,8-vvs020-u1,#d39d70,#000000,,rectangle,,7993,Stadtbahn
-vvs-ssb-stadtbahn,U 2,,8-vvs020-u2,#ff6a2f,#ffffff,,rectangle,,7993,Stadtbahn
-vvs-ssb-stadtbahn,U 3,,8-vvs020-u3,#925d39,#ffffff,,rectangle,,7993,Stadtbahn
-vvs-ssb-stadtbahn,U 4,,8-vvs020-u4,#6866b5,#ffffff,,rectangle,,7993,Stadtbahn
-vvs-ssb-stadtbahn,U 5,,8-vvs020-u5,#18c5f4,#000000,,rectangle,,7993,Stadtbahn
-vvs-ssb-stadtbahn,U 6,,8-vvs020-u6,#fb3199,#ffffff,,rectangle,,7993,Stadtbahn
-vvs-ssb-stadtbahn,U 7,,8-vvs020-u7,#2bbb8f,#ffffff,,rectangle,,7993,Stadtbahn
-vvs-ssb-stadtbahn,U 8,,8-vvs020-u8,#c8b97b,#000000,,rectangle,,7993,Stadtbahn
-vvs-ssb-stadtbahn,U 9,,8-vvs020-u9,#ffd036,#000000,,rectangle,,7993,Stadtbahn
-vvs-ssb-stadtbahn,U 11,,8-vvs020-u11,#9b9c9f,#ffffff,,rectangle,,7993,Stadtbahn
-vvs-ssb-stadtbahn,U 12,,8-vvs020-u12,#80c6ea,#000000,,rectangle,,7993,Stadtbahn
-vvs-ssb-stadtbahn,U 13,,8-vvs020-u13,#fea0ba,#000000,,rectangle,,7993,Stadtbahn
-vvs-ssb-stadtbahn,U 14,,8-vvs020-u14,#64c255,#000000,,rectangle,,7993,Stadtbahn
-vvs-ssb-stadtbahn,U 15,,8-vvs020-u15,#0155ae,#ffffff,,rectangle,,7993,Stadtbahn
-vvs-ssb-stadtbahn,U 19,,8-vvs020-u19,#ffb530,#000000,,rectangle,,7993,Stadtbahn
+vvs-ssb-stadtbahn,10,,8-vvs021-10,#ffb530,#24629d,,rectangle,Q143861,7994,Zahnrad-/Seilbahn
+vvs-ssb-stadtbahn,20,,3-vvs021-20,#ffb530,#24629d,,rectangle,Q897310,7994,Zahnrad-/Seilbahn
+vvs-ssb-stadtbahn,U 1,,8-vvs020-u1,#d39d70,#000000,,rectangle,Q106879557,7993,Stadtbahn
+vvs-ssb-stadtbahn,U 2,,8-vvs020-u2,#ff6a2f,#ffffff,,rectangle,Q106879558,7993,Stadtbahn
+vvs-ssb-stadtbahn,U 3,,8-vvs020-u3,#925d39,#ffffff,,rectangle,Q106879559,7993,Stadtbahn
+vvs-ssb-stadtbahn,U 4,,8-vvs020-u4,#6866b5,#ffffff,,rectangle,Q106879560,7993,Stadtbahn
+vvs-ssb-stadtbahn,U 5,,8-vvs020-u5,#18c5f4,#000000,,rectangle,Q106879561,7993,Stadtbahn
+vvs-ssb-stadtbahn,U 6,,8-vvs020-u6,#fb3199,#ffffff,,rectangle,Q106879562,7993,Stadtbahn
+vvs-ssb-stadtbahn,U 7,,8-vvs020-u7,#2bbb8f,#ffffff,,rectangle,Q106879563,7993,Stadtbahn
+vvs-ssb-stadtbahn,U 8,,8-vvs020-u8,#c8b97b,#000000,,rectangle,Q106879564,7993,Stadtbahn
+vvs-ssb-stadtbahn,U 9,,8-vvs020-u9,#ffd036,#000000,,rectangle,Q106879565,7993,Stadtbahn
+vvs-ssb-stadtbahn,U 11,,8-vvs020-u11,#9b9c9f,#ffffff,,rectangle,Q106879566,7993,Stadtbahn
+vvs-ssb-stadtbahn,U 12,,8-vvs020-u12,#80c6ea,#000000,,rectangle,Q106879567,7993,Stadtbahn
+vvs-ssb-stadtbahn,U 13,,8-vvs020-u13,#fea0ba,#000000,,rectangle,Q70718526,7993,Stadtbahn
+vvs-ssb-stadtbahn,U 14,,8-vvs020-u14,#64c255,#000000,,rectangle,Q70723042,7993,Stadtbahn
+vvs-ssb-stadtbahn,U 15,,8-vvs020-u15,#0155ae,#ffffff,,rectangle,Q106879570,7993,Stadtbahn
+vvs-ssb-stadtbahn,U 19,,8-vvs020-u19,#ffb530,#000000,,rectangle,Q106879572,7993,Stadtbahn
 vvs-staebler,665,,,#e3000a,#ffffff,,rectangle,,7996,Privatunternehmer-Bus (VVS)
 vvs-staebler,X74,,,#e3000a,#ffffff,,rectangle,,7996,Privatunternehmer-Bus (VVS)
 vvs-sve,101,,,#ef4d9b,#ffffff,,rectangle,,7996,Privatunternehmer-Bus (VVS)
