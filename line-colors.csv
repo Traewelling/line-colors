@@ -27,18 +27,18 @@ agilis,RE 50,,,#804080,#ffffff,,rectangle,Q137420105,10940,agilis-Schnellzug
 alex-dlb,RE 23,alex-die-landerbahn-gmbh-dlb,re23,#ffffff,#006666,#006666,rectangle,Q130542294,10837,alex - Die Länderbahn GmbH DLB
 alex-dlb,RE 25,alex-die-landerbahn-gmbh-dlb,re25,#006666,#ffffff,,rectangle,Q130542295,10837,alex - Die Länderbahn GmbH DLB
 ams,S7,abellio-rail-mitteldeutschland-gmbh,4-ams-7,#0a579b,#ffffff,,pill,Q63217583,11961,Abellio Rail Mitteldeutschland GmbH
-arverio-bw,RE 1,arverio-baden-wurttemberg,re-1,#babc25,#ffffff,,rectangle,Q64504218,15251,Arverio Baden-Württemberg GmbH
-arverio-bw,RB 8,arverio-baden-wurttemberg,rb-8,#b37285,#ffffff,,rectangle,Q131583892,15251,Arverio Baden-Württemberg GmbH
-arverio-bw,RE 8,arverio-baden-wurttemberg,re-8,#b37285,#ffffff,,rectangle,Q64512248,15251,Arverio Baden-Württemberg GmbH
-arverio-bw,MEX 12,,,#e58432,#ffffff,,rectangle,Q131584405,15251,Arverio Baden-Württemberg GmbH
-arverio-bw,MEX 13,arverio-baden-wurttemberg,mex-13,#007cbc,#ffffff,,rectangle,Q130542338,15251,Arverio Baden-Württemberg GmbH
-arverio-bw,MEX 16,arverio-baden-wurttemberg,mex-16,#005d97,#ffffff,,rectangle,Q130542339,15251,Arverio Baden-Württemberg GmbH
-arverio-bw,MEX 18,,,#006d5e,#ffffff,,rectangle,Q131584398,15251,Arverio Baden-Württemberg GmbH
-arverio-bw,RE 18,,,#006d5e,#ffffff,,rectangle,Q131583931,15251,Arverio Baden-Württemberg GmbH
-arverio-bw,MEX 19,,,#a5a9ac,#ffffff,,rectangle,Q141933514,15251,Arverio Baden-Württemberg GmbH
-arverio-bw,MEX 90,,,#d61057,#ffffff,,rectangle,Q141933530,15251,Arverio Baden-Württemberg GmbH
-arverio-bw,RE 90,arverio-baden-wurttemberg,re-90,#d61057,#ffffff,,rectangle,Q64512220,15251,Arverio Baden-Württemberg GmbH
-arverio-bw,RB 97,,,#c562a6,#ffffff,,rectangle,Q141933584,15251,Arverio Baden-Württemberg GmbH
+arverio-bw,RE 1,arverio-baden-wurttemberg,re-1,#95c11f,#ffffff,,rectangle,Q64504218,15251,Arverio Baden-Württemberg GmbH
+arverio-bw,RB 8,arverio-baden-wurttemberg,rb-8,#b15a9e,#ffffff,,rectangle,Q131583892,15251,Arverio Baden-Württemberg GmbH
+arverio-bw,RE 8,arverio-baden-wurttemberg,re-8,#b15a9e,#ffffff,,rectangle,Q64512248,15251,Arverio Baden-Württemberg GmbH
+arverio-bw,MEX 12,,,#ed6e19,#ffffff,,rectangle,Q131584405,15251,Arverio Baden-Württemberg GmbH
+arverio-bw,MEX 13,arverio-baden-wurttemberg,mex-13,#009fe3,#ffffff,,rectangle,Q130542338,15251,Arverio Baden-Württemberg GmbH
+arverio-bw,MEX 16,arverio-baden-wurttemberg,mex-16,#0069b4,#ffffff,,rectangle,Q130542339,15251,Arverio Baden-Württemberg GmbH
+arverio-bw,MEX 18,,,#006d5e,#008c3c,,rectangle,Q131584398,15251,Arverio Baden-Württemberg GmbH
+arverio-bw,RE 18,,,#006d5e,#008c3c,,rectangle,Q131583931,15251,Arverio Baden-Württemberg GmbH
+arverio-bw,MEX 19,,,#999999,#ffffff,,rectangle,Q141933514,15251,Arverio Baden-Württemberg GmbH
+arverio-bw,MEX 90,,,#e5007d,#ffffff,,rectangle,Q141933530,15251,Arverio Baden-Württemberg GmbH
+arverio-bw,RE 90,arverio-baden-wurttemberg,re-90,#e5007d,#ffffff,,rectangle,Q64512220,15251,Arverio Baden-Württemberg GmbH
+arverio-bw,RB 97,,,#b15a9e,#ffffff,,rectangle,Q141933584,15251,Arverio Baden-Württemberg GmbH
 arverio-by,RB86,arverio-bayern,rb-86,#77aed2,#ffffff,,rectangle,Q130789113,15250,Arverio Bayern GmbH
 arverio-by,RB87,arverio-bayern,rb-87,#77aed2,#ffffff,,rectangle,Q130789121,15250,Arverio Bayern GmbH
 arverio-by,RB89,arverio-bayern,rb-89,#006da7,#ffffff,,rectangle,Q130789128,15250,Arverio Bayern GmbH
@@ -323,7 +323,7 @@ db-regio-ag-baden-wurttemberg,RE 7,db-regio-ag-baden-wurttemberg,re-7,#ed6e19,#f
 db-regio-ag-baden-wurttemberg,RB 8,,,#b05a9e,#ffffff,,rectangle,Q131583892,10443,DB Regio AG Baden-Württemberg
 db-regio-ag-baden-wurttemberg,RE 10a,,,#9f5a2c,#ffffff,,rectangle,Q131584412,10443,DB Regio AG Baden-Württemberg
 db-regio-ag-baden-wurttemberg,RE 10b,,,#9f5a2c,#ffffff,,rectangle,Q131584450,10443,DB Regio AG Baden-Württemberg
-db-regio-ag-baden-wurttemberg,MEX 12,,,#f27320,#ffffff,,rectangle,Q131584405,10443,DB Regio AG Baden-Württemberg
+db-regio-ag-baden-wurttemberg,MEX 12,,,#ed6e19,#ffffff,,rectangle,Q131584405,10443,DB Regio AG Baden-Württemberg
 db-regio-ag-baden-wurttemberg,RE 14a,,,#f39794,#000000,,rectangle,,10443,DB Regio AG Baden-Württemberg
 db-regio-ag-baden-wurttemberg,RB 14a,,,#f39794,#000000,,rectangle,,10443,DB Regio AG Baden-Württemberg
 db-regio-ag-baden-wurttemberg,RE 14b,,,#02aa9e,#ffffff,,rectangle,,10443,DB Regio AG Baden-Württemberg

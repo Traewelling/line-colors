@@ -1182,12 +1182,19 @@
             },
             {
                 "github": "wittighausen"
+            },
+            {
+                "github": "Nagiphaaa"
             }
         ],
         "sources": [
             {
-                "name": "Liniennetz Arverio Baden-Württemberg ab 12.2026",
-                "source": "https://www.arverio-bw.de/fileadmin/user_upload/content/unterwegs/liniennetz/ABW_26_Liniennetz_Baden-Wuerttemberg_750x525_261015.pdf"
+                "name": "Arverio Baden-Württemberg Liniennetz",
+                "source": "https://www.arverio-bw.de/unterwegs-mit-arverio/fahrplaene"
+            },
+            {
+                "name": "bwegt Liniennetzkarte Regionalverkehr ab 13.12.2026",
+                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_25-11-2026_barrierefrei.pdf"
             }
         ]
     },
