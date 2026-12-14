@@ -6896,13 +6896,13 @@ vvo-bus,5,,,#7bc243,#ffffff,,circle,,8198,VGH Busverkehr
 vvo-bus,21,,,#ec1d35,#ffffff,,circle,,8197,RBO-Busverkehr
 vvo-bus,22,,,#00acdd,#ffffff,,circle,,8197,RBO-Busverkehr
 vvo-bus,23,,,#5a9230,#ffffff,,circle,,8197,RBO-Busverkehr
-vvo-db-regio,U 28,db-regio-ag-sudost,rb-u28,#014d6f,#ffffff,,pill,,10437,DB Regio AG Südost
-vvo-db-regio,RB 33,db-regio-ag-sudost,rb-33,#ec7797,#ffffff,,rectangle,,10437,DB Regio AG Südost
-vvo-db-regio,RB 71,db-regio-ag-sudost,rb-71,#ad006f,#ffffff,,rectangle,,10437,DB Regio AG Südost
-vvo-db-regio,RB 72,db-regio-ag-sudost,rb-72,#9c321b,#ffffff,,rectangle,,10437,DB Regio AG Südost
-vvo-db-regio,RE 19,db-regio-ag-sudost,re-19,#00895d,#ffffff,,rectangle,,10437,DB Regio AG Südost
-vvo-db-regio,RE 20,db-regio-ag-sudost,re-20,#575756,#ffffff,,rectangle,,10437,DB Regio AG Südost
-vvo-db-regio,RE 50,db-regio-ag-sudost,re-50,#b60d1c,#ffffff,,rectangle,,10437,DB Regio AG Südost
+vvo-db-regio,U 28,db-regio-ag-sudost,rb-u28,#014d6f,#ffffff,,pill,Q114599936,10437,DB Regio AG Südost
+vvo-db-regio,RB 33,db-regio-ag-sudost,rb-33,#ec7797,#ffffff,,rectangle,Q106375812,10437,DB Regio AG Südost
+vvo-db-regio,RB 71,db-regio-ag-sudost,rb-71,#ad006f,#ffffff,,rectangle,Q114600554,10437,DB Regio AG Südost
+vvo-db-regio,RB 72,db-regio-ag-sudost,rb-72,#9c321b,#ffffff,,rectangle,Q68029452,10437,DB Regio AG Südost
+vvo-db-regio,RE 19,db-regio-ag-sudost,re-19,#00895d,#ffffff,,rectangle,Q134523896,10437,DB Regio AG Südost
+vvo-db-regio,RE 20,db-regio-ag-sudost,re-20,#575756,#ffffff,,rectangle,Q134523092,10437,DB Regio AG Südost
+vvo-db-regio,RE 50,db-regio-ag-sudost,re-50,#b60d1c,#ffffff,,rectangle,Q134496584,10437,DB Regio AG Südost
 vvo-db-sbd,S 1,db-regio-ag-sudost,4-800469-1,#4f9551,#ffffff,,pill,Q56378877,10437,DB Regio AG Südost
 vvo-db-sbd,S 2,db-regio-ag-sudost,4-800469-2,#f58220,#ffffff,,pill,Q56378880,10437,DB Regio AG Südost
 vvo-db-sbd,S 3,db-regio-ag-sudost,4-800469-3,#00b3ef,#ffffff,,pill,Q56378881,10437,DB Regio AG Südost
@@ -6923,7 +6923,7 @@ vvo-tram,10,,8-voe011-10,#f9b000,#ffffff,,rectangle-rounded-corner,Q93767517,819
 vvo-tram,11,,8-voe011-11,#c2ddaf,#000000,,rectangle-rounded-corner,Q91034464,8190,DVB-Straßenbahn
 vvo-tram,12,,8-voe011-12,#006b42,#ffffff,,rectangle-rounded-corner,Q93767629,8190,DVB-Straßenbahn
 vvo-tram,13,,8-voe011-13,#fdc300,#000000,,rectangle-rounded-corner,Q93767971,8190,DVB-Straßenbahn
-vvo-tram,41,,8-voe011-41,#a7338a,#000000,,rectangle-rounded-corner,,,DVB-Straßenbahn
+vvo-tram,41,,8-voe011-41,#a7338a,#000000,,rectangle-rounded-corner,,8190,DVB-Straßenbahn
 vvo-tram,20,,8-voe011-20,#000000,#ffffff,,rectangle-rounded-corner,,8190,DVB-Straßenbahn
 vvs-buergerbus,BB01,,,#65ccff,#000000,,rectangle,,7999,Privatunternehmer-Bus (nicht VVS)
 vvs-buergerbus,BB02,,,#ff0000,#000000,,rectangle,,7999,Privatunternehmer-Bus (nicht VVS)
@@ -6966,13 +6966,13 @@ vvs-dannenmann,337,,,#e3000a,#ffffff,,rectangle,,7996,Privatunternehmer-Bus (VVS
 vvs-dannenmann,337A,,,#e3000a,#ffffff,,rectangle,,7996,Privatunternehmer-Bus (VVS)
 vvs-dannenmann,338,,,#e3000a,#ffffff,,rectangle,,7996,Privatunternehmer-Bus (VVS)
 vvs-dannenmann,339,,,#e3000a,#ffffff,,rectangle,,7996,Privatunternehmer-Bus (VVS)
-vvs-db-sbs,RB11,db-regio-ag-s-bahn-stuttgart,rb-11,#02aa9e,#ffffff,,rectangle,,15337,DB Regio AG S-Bahn Stuttgart
-vvs-db-sbs,RB64,db-regio-ag-s-bahn-stuttgart,rb-64,#b6931d,#ffffff,,rectangle,,14827,DB-Zug  (nicht VVS)1
+vvs-db-sbs,RB11,db-regio-ag-s-bahn-stuttgart,rb-11,#02aa9e,#ffffff,,rectangle,Q64504606,15337,DB Regio AG S-Bahn Stuttgart
+vvs-db-sbs,RB64,db-regio-ag-s-bahn-stuttgart,rb-64,#b6931d,#ffffff,,rectangle,Q142214877,14827,DB-Zug  (nicht VVS)1
 vvs-db-sbs,S1,db-regio-ag-s-bahn-stuttgart,4-800643-1,#59af41,#ffffff,,rectangle,Q18946157,15337,DB Regio AG S-Bahn Stuttgart
 vvs-db-sbs,S2,db-regio-ag-s-bahn-stuttgart,4-800643-2,#ee1c28,#ffffff,,rectangle,Q66537943,15337,DB Regio AG S-Bahn Stuttgart
 vvs-db-sbs,S3,db-regio-ag-s-bahn-stuttgart,4-800643-3,#f36e31,#ffffff,,rectangle,Q67504621,15337,DB Regio AG S-Bahn Stuttgart
-vvs-db-sbs,S4,db-regio-ag-s-bahn-stuttgart,4-800643-4,#0166b3,#ffffff,,rectangle,,15337,DB Regio AG S-Bahn Stuttgart
-vvs-db-sbs,S5,db-regio-ag-s-bahn-stuttgart,4-800643-5,#00acdd,#ffffff,,rectangle,,15337,DB Regio AG S-Bahn Stuttgart
+vvs-db-sbs,S4,db-regio-ag-s-bahn-stuttgart,4-800643-4,#0166b3,#ffffff,,rectangle,Q67504669,15337,DB Regio AG S-Bahn Stuttgart
+vvs-db-sbs,S5,db-regio-ag-s-bahn-stuttgart,4-800643-5,#00acdd,#ffffff,,rectangle,Q18926034,15337,DB Regio AG S-Bahn Stuttgart
 vvs-db-sbs,S6,db-regio-ag-s-bahn-stuttgart,4-800643-6,#844c00,#ffffff,,rectangle,Q67501804,15337,DB Regio AG S-Bahn Stuttgart
 vvs-db-sbs,S11,db-regio-ag-s-bahn-stuttgart,4-800643-11,#59af41,#ffffff,,rectangle,Q107020232,15337,DB Regio AG S-Bahn Stuttgart
 vvs-db-sbs,S60,db-regio-ag-s-bahn-stuttgart,4-800643-60,#8a8d06,#ffffff,,rectangle,Q63952011,15337,DB Regio AG S-Bahn Stuttgart
@@ -7582,10 +7582,10 @@ vvs-wbg,535,,5-vvs031-535,#c597b7,#000000,,rectangle,,7996,Privatunternehmer-Bus
 vvs-wbg,536,,5-vvs031-536,#f3a4b9,#000000,,rectangle,,7996,Privatunternehmer-Bus (VVS)
 vvs-wbg,536A,,5-vvs031-536a,#f3a4b9,#000000,,rectangle,,7996,Privatunternehmer-Bus (VVS)
 vvs-wbg,562,,,#e3000a,#ffffff,,rectangle,,7996,Privatunternehmer-Bus (VVS)
-vvs-weg,RB 46,wurttembergische-eisenbahn-gesellschaft-mbh,weg-rb46,#561c6f,#ffffff,,rectangle,,7992,NE-Zug (VVS)
-vvs-weg,RB 47,wurttembergische-eisenbahn-gesellschaft-mbh,weg-rb47,#b0599e,#ffffff,,rectangle,,7992,NE-Zug (VVS)
-vvs-weg,RB 61,wurttembergische-eisenbahn-gesellschaft-mbh,weg-rb61,#561c6f,#ffffff,,rectangle,,7992,NE-Zug (VVS)
-vvs-weg,RB 65,wurttembergische-eisenbahn-gesellschaft-mbh,weg-rb65,#b0599e,#ffffff,,rectangle,,7992,NE-Zug (VVS)
+vvs-weg,RB 46,wurttembergische-eisenbahn-gesellschaft-mbh,weg-rb46,#561c6f,#ffffff,,rectangle,Q112801049,7992,NE-Zug (VVS)
+vvs-weg,RB 47,wurttembergische-eisenbahn-gesellschaft-mbh,weg-rb47,#b0599e,#ffffff,,rectangle,Q130633287,7992,NE-Zug (VVS)
+vvs-weg,RB 61,wurttembergische-eisenbahn-gesellschaft-mbh,weg-rb61,#561c6f,#ffffff,,rectangle,Q142573794,7992,NE-Zug (VVS)
+vvs-weg,RB 65,wurttembergische-eisenbahn-gesellschaft-mbh,weg-rb65,#b0599e,#ffffff,,rectangle,Q142573905,7992,NE-Zug (VVS)
 vvs-woehr,634,,,#e3000a,#ffffff,,rectangle,,7996,Privatunternehmer-Bus (VVS)
 vvs-woehr,634A,,,#e3000a,#ffffff,,rectangle,,7996,Privatunternehmer-Bus (VVS)
 vvs-woehr,636,,,#e3000a,#ffffff,,rectangle,,7996,Privatunternehmer-Bus (VVS)
