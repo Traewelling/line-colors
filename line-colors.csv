@@ -1,12 +1,12 @@
 shortOperatorName,lineName,hafasOperatorCode,hafasLineId,backgroundColor,textColor,borderColor,shape,wikidataQid,delfiAgencyID,delfiAgencyName
-abellio-md,RE8,abellio-md,,#ffd700,#ffffff,,rectangle-rounded-corner,,11961,Abellio Rail Mitteldeutschland GmbH
-abellio-md,RE9,abellio-md,,#f39200,#ffffff,,rectangle-rounded-corner,,11961,Abellio Rail Mitteldeutschland GmbH
-abellio-md,RE15,abellio-md,,#eb0016,#ffffff,,rectangle-rounded-corner,,11961,Abellio Rail Mitteldeutschland GmbH
-abellio-md,RE16,abellio-md,,#814896,#ffffff,,rectangle-rounded-corner,,11961,Abellio Rail Mitteldeutschland GmbH
-abellio-md,RB20,abellio-md,,#1354c0,#ffffff,,rectangle-rounded-corner,,11961,Abellio Rail Mitteldeutschland GmbH
-abellio-md,RB25,abellio-md,,#2f9fd1,#ffffff,,rectangle-rounded-corner,,11961,Abellio Rail Mitteldeutschland GmbH
-abellio-md,RB57,abellio-md,,#009f99,#ffffff,,rectangle-rounded-corner,,11961,Abellio Rail Mitteldeutschland GmbH
-abellio-md,RB59,abellio-md,,#62a615,#ffffff,,rectangle-rounded-corner,,11961,Abellio Rail Mitteldeutschland GmbH
+abellio-md,RE8,abellio-md,,#ffd700,#ffffff,,rectangle-rounded-corner,Q137646411,11961,Abellio Rail Mitteldeutschland GmbH
+abellio-md,RE9,abellio-md,,#f39200,#ffffff,,rectangle-rounded-corner,Q123184561,11961,Abellio Rail Mitteldeutschland GmbH
+abellio-md,RE15,abellio-md,,#eb0016,#ffffff,,rectangle-rounded-corner,Q137261970,11961,Abellio Rail Mitteldeutschland GmbH
+abellio-md,RE16,abellio-md,,#814896,#ffffff,,rectangle-rounded-corner,Q137646404,11961,Abellio Rail Mitteldeutschland GmbH
+abellio-md,RB20,abellio-md,,#1354c0,#ffffff,,rectangle-rounded-corner,Q64021620,11961,Abellio Rail Mitteldeutschland GmbH
+abellio-md,RB25,abellio-md,,#2f9fd1,#ffffff,,rectangle-rounded-corner,Q135185893,11961,Abellio Rail Mitteldeutschland GmbH
+abellio-md,RB57,abellio-md,,#009f99,#ffffff,,rectangle-rounded-corner,Q137646399,11961,Abellio Rail Mitteldeutschland GmbH
+abellio-md,RB59,abellio-md,,#62a615,#ffffff,,rectangle-rounded-corner,Q137646400,11961,Abellio Rail Mitteldeutschland GmbH
 agilis,RB 15,agilis,ag-rb15,#24b27d,#ffffff,,rectangle,Q130542089,10838,agilis
 agilis,RB 17,agilis,ag-rb17,#90bf26,#ffffff,,rectangle,Q130542097,10838,agilis
 agilis,RB 18,agilis,ag-rb18,#ff9999,#ffffff,,rectangle,Q104149638,10838,agilis
@@ -101,9 +101,9 @@ avv-rba,797,,,#c3635c,#ffffff,,circle,,13327,RBA Dillingen
 avv-sbk,798,,,#004e9e,#ffffff,,circle,,14407,Koenigsbrunn Stadtbus
 avv-zzz,395,,,#008a70,#ffffff,,circle,,14555,Wittelsbacher Land 01
 avv-zzz,694,,,#6267a2,#ffffff,,circle,,14328,Stauden 02 (ab j24)
-bayerische-zugspitzbahn,RB 64,bayerische-zugspitzbahn,bzb-rb64,#6cc3d9,#ffffff,,rectangle,,10971,Bayerische Zugspitzbahn
-bentheimer-eisenbahn,RB56,,,#1b83c5,#ffffff,,rectangle-rounded-corner,,10847,Bentheimer Eisenbahn
-bob,RB91,,,#afca0b,#ffffff,,rectangle,,10867,Bodensee-Oberschwaben-Bahn
+bayerische-zugspitzbahn,RB 64,bayerische-zugspitzbahn,bzb-rb64,#6cc3d9,#ffffff,,rectangle,Q644587,10971,Bayerische Zugspitzbahn
+bentheimer-eisenbahn,RB56,,,#1b83c5,#ffffff,,rectangle-rounded-corner,Q64500343,10847,Bentheimer Eisenbahn
+bob,RB91,,,#afca0b,#ffffff,,rectangle,Q142175704,10867,Bodensee-Oberschwaben-Bahn
 bodo-buchmann,1 Blau,,,#009ee3,#ffffff,,rectangle,,7546,Buchmann
 bodo-buchmann,2 Rot,,,#cd1619,#ffffff,,rectangle,,7546,Buchmann
 bodo-buchmann,3 Gruen,,,#3fa435,#ffffff,,rectangle,,7546,Buchmann
