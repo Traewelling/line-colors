@@ -27,18 +27,18 @@ agilis,RE 50,,,#804080,#ffffff,,rectangle,Q137420105,10940,agilis-Schnellzug
 alex-dlb,RE 23,alex-die-landerbahn-gmbh-dlb,re23,#ffffff,#006666,#006666,rectangle,Q130542294,10837,alex - Die Länderbahn GmbH DLB
 alex-dlb,RE 25,alex-die-landerbahn-gmbh-dlb,re25,#006666,#ffffff,,rectangle,Q130542295,10837,alex - Die Länderbahn GmbH DLB
 ams,S7,abellio-rail-mitteldeutschland-gmbh,4-ams-7,#0a579b,#ffffff,,pill,Q63217583,11961,Abellio Rail Mitteldeutschland GmbH
-arverio-bw,RE 1,arverio-baden-wurttemberg,re-1,#babc25,#ffffff,,rectangle,Q64504218,15251,Arverio Baden-Württemberg GmbH
-arverio-bw,RB 8,arverio-baden-wurttemberg,rb-8,#b37285,#ffffff,,rectangle,Q131583892,15251,Arverio Baden-Württemberg GmbH
-arverio-bw,RE 8,arverio-baden-wurttemberg,re-8,#b37285,#ffffff,,rectangle,Q64512248,15251,Arverio Baden-Württemberg GmbH
-arverio-bw,MEX 12,,,#e58432,#ffffff,,rectangle,Q131584405,15251,Arverio Baden-Württemberg GmbH
-arverio-bw,MEX 13,arverio-baden-wurttemberg,mex-13,#007cbc,#ffffff,,rectangle,Q130542338,15251,Arverio Baden-Württemberg GmbH
-arverio-bw,MEX 16,arverio-baden-wurttemberg,mex-16,#005d97,#ffffff,,rectangle,Q130542339,15251,Arverio Baden-Württemberg GmbH
-arverio-bw,MEX 18,,,#006d5e,#ffffff,,rectangle,Q131584398,15251,Arverio Baden-Württemberg GmbH
-arverio-bw,RE 18,,,#006d5e,#ffffff,,rectangle,Q131583931,15251,Arverio Baden-Württemberg GmbH
-arverio-bw,MEX 19,,,#a5a9ac,#ffffff,,rectangle,Q141933514,15251,Arverio Baden-Württemberg GmbH
-arverio-bw,MEX 90,,,#d61057,#ffffff,,rectangle,Q141933530,15251,Arverio Baden-Württemberg GmbH
-arverio-bw,RE 90,arverio-baden-wurttemberg,re-90,#d61057,#ffffff,,rectangle,Q64512220,15251,Arverio Baden-Württemberg GmbH
-arverio-bw,RB 97,,,#c562a6,#ffffff,,rectangle,Q141933584,15251,Arverio Baden-Württemberg GmbH
+arverio-bw,RE 1,arverio-baden-wurttemberg,re-1,#95c11f,#ffffff,,rectangle,Q64504218,15251,Arverio Baden-Württemberg GmbH
+arverio-bw,RB 8,arverio-baden-wurttemberg,rb-8,#b15a9e,#ffffff,,rectangle,Q131583892,15251,Arverio Baden-Württemberg GmbH
+arverio-bw,RE 8,arverio-baden-wurttemberg,re-8,#b15a9e,#ffffff,,rectangle,Q64512248,15251,Arverio Baden-Württemberg GmbH
+arverio-bw,MEX 12,,,#ed6e19,#ffffff,,rectangle,Q131584405,15251,Arverio Baden-Württemberg GmbH
+arverio-bw,MEX 13,arverio-baden-wurttemberg,mex-13,#009fe3,#ffffff,,rectangle,Q130542338,15251,Arverio Baden-Württemberg GmbH
+arverio-bw,MEX 16,arverio-baden-wurttemberg,mex-16,#0069b4,#ffffff,,rectangle,Q130542339,15251,Arverio Baden-Württemberg GmbH
+arverio-bw,MEX 18,,,#008c3c,#ffffff,,rectangle,Q131584398,15251,Arverio Baden-Württemberg GmbH
+arverio-bw,RE 18,,,#008c3c,#ffffff,,rectangle,Q131583931,15251,Arverio Baden-Württemberg GmbH
+arverio-bw,MEX 19,,,#999999,#ffffff,,rectangle,Q141933514,15251,Arverio Baden-Württemberg GmbH
+arverio-bw,MEX 90,,,#e5007d,#ffffff,,rectangle,Q141933530,15251,Arverio Baden-Württemberg GmbH
+arverio-bw,RE 90,arverio-baden-wurttemberg,re-90,#e5007d,#ffffff,,rectangle,Q64512220,15251,Arverio Baden-Württemberg GmbH
+arverio-bw,RB 97,,,#b15a9e,#ffffff,,rectangle,Q141933584,15251,Arverio Baden-Württemberg GmbH
 arverio-by,RB86,arverio-bayern,rb-86,#77aed2,#ffffff,,rectangle,Q130789113,15250,Arverio Bayern GmbH
 arverio-by,RB87,arverio-bayern,rb-87,#77aed2,#ffffff,,rectangle,Q130789121,15250,Arverio Bayern GmbH
 arverio-by,RB89,arverio-bayern,rb-89,#006da7,#ffffff,,rectangle,Q130789128,15250,Arverio Bayern GmbH
@@ -323,7 +323,7 @@ db-regio-ag-baden-wurttemberg,RE 7,db-regio-ag-baden-wurttemberg,re-7,#ed6e19,#f
 db-regio-ag-baden-wurttemberg,RB 8,,,#b05a9e,#ffffff,,rectangle,Q131583892,10443,DB Regio AG Baden-Württemberg
 db-regio-ag-baden-wurttemberg,RE 10a,,,#9f5a2c,#ffffff,,rectangle,Q131584412,10443,DB Regio AG Baden-Württemberg
 db-regio-ag-baden-wurttemberg,RE 10b,,,#9f5a2c,#ffffff,,rectangle,Q131584450,10443,DB Regio AG Baden-Württemberg
-db-regio-ag-baden-wurttemberg,MEX 12,,,#f27320,#ffffff,,rectangle,Q131584405,10443,DB Regio AG Baden-Württemberg
+db-regio-ag-baden-wurttemberg,MEX 12,,,#ed6e19,#ffffff,,rectangle,Q131584405,10443,DB Regio AG Baden-Württemberg
 db-regio-ag-baden-wurttemberg,RE 14a,,,#f39794,#000000,,rectangle,,10443,DB Regio AG Baden-Württemberg
 db-regio-ag-baden-wurttemberg,RB 14a,,,#f39794,#000000,,rectangle,,10443,DB Regio AG Baden-Württemberg
 db-regio-ag-baden-wurttemberg,RE 14b,,,#02aa9e,#ffffff,,rectangle,,10443,DB Regio AG Baden-Württemberg
@@ -4684,24 +4684,24 @@ vmt-evag-tram,3,,8-rmteva-3,#67095f,#ffffff,,rectangle,,11742,Erfurter Verkehrsb
 vmt-evag-tram,4,,8-rmteva-4,#007ac3,#ffffff,,rectangle,,11742,Erfurter Verkehrsbetriebe AG
 vmt-evag-tram,5,,8-rmteva-5,#00883c,#ffffff,,rectangle,,11742,Erfurter Verkehrsbetriebe AG
 vmt-evag-tram,6,,8-rmteva-6,#78ac28,#ffffff,,rectangle,,11742,Erfurter Verkehrsbetriebe AG
-vmt-gvb-bus,10,,,#25328a,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,11,,,#65b2e4,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,12,,,#009bac,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,13,,,#009a93,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,14,,,#6ebd8a,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,15,,,#afca05,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,16,,,#a0a341,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,17,,,#0080c8,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,18,,,#76b828,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,19,,,#aad19a,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,20,,,#c7007e,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,23,,,#5c62aa,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,24,,,#d0a9d0,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,25,,,#009647,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-bus,26,,,#62c3d0,#ffffff,,circle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-tram,1,,,#f18700,#ffffff,,rectangle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-tram,2,,,#fbba00,#ffffff,,rectangle,,10272,Verkehrs- und Betriebsgesellschaft Gera
-vmt-gvb-tram,3,,,#e30018,#ffffff,,rectangle,,10272,Verkehrs- und Betriebsgesellschaft Gera
+vmt-gvb-bus,10,,,#25328a,#ffffff,,circle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-bus,11,,,#65b2e4,#ffffff,,circle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-bus,12,,,#009bac,#ffffff,,circle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-bus,13,,,#009a93,#ffffff,,circle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-bus,14,,,#6ebd8a,#ffffff,,circle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-bus,15,,,#afca05,#ffffff,,circle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-bus,16,,,#a0a341,#ffffff,,circle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-bus,17,,,#0080c8,#ffffff,,circle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-bus,18,,,#76b828,#ffffff,,circle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-bus,19,,,#aad19a,#ffffff,,circle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-bus,20,,,#c7007e,#ffffff,,circle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-bus,23,,,#5c62aa,#ffffff,,circle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-bus,24,,,#d0a9d0,#ffffff,,circle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-bus,25,,,#009647,#ffffff,,circle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-bus,26,,,#62c3d0,#ffffff,,circle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-tram,1,,,#f18700,#ffffff,,rectangle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-tram,2,,,#fbba00,#ffffff,,rectangle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
+vmt-gvb-tram,3,,,#e30018,#ffffff,,rectangle,,10272,GVB Verkehrs- und Betriebsgesellschaft Gera mbH
 vmt-jena-bus,10,,5-rmtjnv-10,#77c3ee,#ffffff,,pill,,10283,Jenaer Nahverkehr GmbH
 vmt-jena-bus,11,,5-rmtjnv-11,#2f277e,#ffffff,,pill,,10283,Jenaer Nahverkehr GmbH
 vmt-jena-bus,12,,5-rmtjnv-12,#4295b9,#ffffff,,pill,,10283,Jenaer Nahverkehr GmbH
@@ -4723,30 +4723,30 @@ vmt-jena-tram,2,,8-rmtjnv-2,#f0ba46,#ffffff,,rectangle,,10283,Jenaer Nahverkehr 
 vmt-jena-tram,3,,,#765c1b,#ffffff,,rectangle,,10283,Jenaer Nahverkehr GmbH
 vmt-jena-tram,4,,8-rmtjnv-4,#c92d24,#ffffff,,rectangle,,10283,Jenaer Nahverkehr GmbH
 vmt-jena-tram,5,,8-rmtjnv-5,#633271,#ffffff,,rectangle,,10283,Jenaer Nahverkehr GmbH
-vmt-rvg-bus,200,,,#1b0d8a,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,201,,,#822a00,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,203,,,#f97424,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,204,,,#ad0009,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,205,,,#e7918a,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,208,,,#ead210,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,219,,,#822a00,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,220,,,#88b117,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,222,,,#c5009e,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,225,,,#c5009e,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,226,,,#ad0009,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,227,,,#ead210,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,229,,,#88b117,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,233,,,#f97424,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
-vmt-rvg-bus,251,,,#f97424,#ffffff,,circle,,10278,RVG Regionalverkehr Gera/Land
-vmt-weimar,1,,,#d42987,#ffffff,,circle,,10287,Stadtwirtschaft Weimar GmbH
-vmt-weimar,2,,,#5e111a,#ffffff,,circle,,10287,Stadtwirtschaft Weimar GmbH
-vmt-weimar,3,,,#00aba9,#ffffff,,circle,,10287,Stadtwirtschaft Weimar GmbH
-vmt-weimar,4,,,#009641,#ffffff,,circle,,10287,Stadtwirtschaft Weimar GmbH
-vmt-weimar,5,,,#5bc5f2,#ffffff,,circle,,10287,Stadtwirtschaft Weimar GmbH
-vmt-weimar,6,,,#fec917,#000000,,circle,,10287,Stadtwirtschaft Weimar GmbH
-vmt-weimar,7,,,#ba80b6,#ffffff,,circle,,10287,Stadtwirtschaft Weimar GmbH
-vmt-weimar,8,,,#4b3f92,#ffffff,,circle,,10287,Stadtwirtschaft Weimar GmbH
-vmt-weimar,9,,,#1086c5,#ffffff,,circle,,10287,Stadtwirtschaft Weimar GmbH
+vmt-rvg-bus,200,,,#1b0d8a,#ffffff,,circle,,10278,RVG Regionalverkehr Gera
+vmt-rvg-bus,201,,,#822a00,#ffffff,,circle,,10278,RVG Regionalverkehr Gera
+vmt-rvg-bus,203,,,#f97424,#ffffff,,circle,,10278,RVG Regionalverkehr Gera
+vmt-rvg-bus,204,,,#ad0009,#ffffff,,circle,,10278,RVG Regionalverkehr Gera
+vmt-rvg-bus,205,,,#e7918a,#ffffff,,circle,,10278,RVG Regionalverkehr Gera
+vmt-rvg-bus,208,,,#ead210,#ffffff,,circle,,10278,RVG Regionalverkehr Gera
+vmt-rvg-bus,219,,,#822a00,#ffffff,,circle,,10278,RVG Regionalverkehr Gera
+vmt-rvg-bus,220,,,#88b117,#ffffff,,circle,,10278,RVG Regionalverkehr Gera
+vmt-rvg-bus,222,,,#c5009e,#ffffff,,circle,,10278,RVG Regionalverkehr Gera
+vmt-rvg-bus,225,,,#c5009e,#ffffff,,circle,,10278,RVG Regionalverkehr Gera
+vmt-rvg-bus,226,,,#ad0009,#ffffff,,circle,,10278,RVG Regionalverkehr Gera
+vmt-rvg-bus,227,,,#ead210,#ffffff,,circle,,10278,RVG Regionalverkehr Gera
+vmt-rvg-bus,229,,,#88b117,#ffffff,,circle,,10278,RVG Regionalverkehr Gera
+vmt-rvg-bus,233,,,#f97424,#ffffff,,circle,,10278,RVG Regionalverkehr Gera
+vmt-rvg-bus,251,,,#f97424,#ffffff,,circle,,10278,RVG Regionalverkehr Gera
+vmt-weimar,1,,,#d42987,#ffffff,,circle,,15272,Stadtwirtschaft Weimar GmbH (SWG)
+vmt-weimar,2,,,#5e111a,#ffffff,,circle,,15272,Stadtwirtschaft Weimar GmbH (SWG)
+vmt-weimar,3,,,#00aba9,#ffffff,,circle,,15272,Stadtwirtschaft Weimar GmbH (SWG)
+vmt-weimar,4,,,#009641,#ffffff,,circle,,15272,Stadtwirtschaft Weimar GmbH (SWG)
+vmt-weimar,5,,,#5bc5f2,#ffffff,,circle,,15272,Stadtwirtschaft Weimar GmbH (SWG)
+vmt-weimar,6,,,#fec917,#000000,,circle,,15272,Stadtwirtschaft Weimar GmbH (SWG)
+vmt-weimar,7,,,#ba80b6,#ffffff,,circle,,15272,Stadtwirtschaft Weimar GmbH (SWG)
+vmt-weimar,8,,,#4b3f92,#ffffff,,circle,,15272,Stadtwirtschaft Weimar GmbH (SWG)
+vmt-weimar,9,,,#1086c5,#ffffff,,circle,,15272,Stadtwirtschaft Weimar GmbH (SWG)
 vos-osnabrueck,10,,5-webos1-10,#8c61a0,#ffffff,,rectangle,,7817,Verkehrsgemeinschaft Osnabrück
 vos-osnabrueck,12,,5-web-os-12,#2c247d,#ffffff,,rectangle,,7817,Verkehrsgemeinschaft Osnabrück
 vos-osnabrueck,13,,5-webvos-13,#469cde,#ffffff,,rectangle,,7817,Verkehrsgemeinschaft Osnabrück
