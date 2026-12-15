@@ -6956,13 +6956,13 @@ vvs-dannenmann,250,,,#e3000a,#ffffff,,rectangle,Q142214909,7996,Privatunternehme
 vvs-dannenmann,331,,,#e3000a,#ffffff,,rectangle,Q142553135,7996,Privatunternehmer-Bus (VVS)
 vvs-dannenmann,332,,,#e3000a,#ffffff,,rectangle,Q142553452,7996,Privatunternehmer-Bus (VVS)
 vvs-dannenmann,333,,,#e3000a,#ffffff,,rectangle,Q142555127,7996,Privatunternehmer-Bus (VVS)
-vvs-dannenmann,334,,,#e3000a,#ffffff,,rectangle,,7996,Privatunternehmer-Bus (VVS)
-vvs-dannenmann,335,,,#e3000a,#ffffff,,rectangle,,7996,Privatunternehmer-Bus (VVS)
-vvs-dannenmann,336,,,#e3000a,#ffffff,,rectangle,,7996,Privatunternehmer-Bus (VVS)
-vvs-dannenmann,337,,,#e3000a,#ffffff,,rectangle,,7996,Privatunternehmer-Bus (VVS)
-vvs-dannenmann,337A,,,#e3000a,#ffffff,,rectangle,,7996,Privatunternehmer-Bus (VVS)
-vvs-dannenmann,338,,,#e3000a,#ffffff,,rectangle,,7996,Privatunternehmer-Bus (VVS)
-vvs-dannenmann,339,,,#e3000a,#ffffff,,rectangle,,7996,Privatunternehmer-Bus (VVS)
+vvs-dannenmann,334,,,#e3000a,#ffffff,,rectangle,Q142608771,7996,Privatunternehmer-Bus (VVS)
+vvs-dannenmann,335,,,#e3000a,#ffffff,,rectangle,Q142609084,7996,Privatunternehmer-Bus (VVS)
+vvs-dannenmann,336,,,#e3000a,#ffffff,,rectangle,Q142609098,7996,Privatunternehmer-Bus (VVS)
+vvs-dannenmann,337,,,#e3000a,#ffffff,,rectangle,Q142609122,7996,Privatunternehmer-Bus (VVS)
+vvs-dannenmann,337A,,,#e3000a,#ffffff,,rectangle,Q142609138,7996,Privatunternehmer-Bus (VVS)
+vvs-dannenmann,338,,,#e3000a,#ffffff,,rectangle,Q142609154,7996,Privatunternehmer-Bus (VVS)
+vvs-dannenmann,339,,,#e3000a,#ffffff,,rectangle,Q142609163,7996,Privatunternehmer-Bus (VVS)
 vvs-db-sbs,RB11,db-regio-ag-s-bahn-stuttgart,rb-11,#02aa9e,#ffffff,,rectangle,Q64504606,15337,DB Regio AG S-Bahn Stuttgart
 vvs-db-sbs,RB64,db-regio-ag-s-bahn-stuttgart,rb-64,#b6931d,#ffffff,,rectangle,Q142214877,14827,DB-Zug  (nicht VVS)1
 vvs-db-sbs,S1,db-regio-ag-s-bahn-stuttgart,4-800643-1,#59af41,#ffffff,,rectangle,Q18946157,15337,DB Regio AG S-Bahn Stuttgart
