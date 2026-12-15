@@ -418,12 +418,12 @@ db-regio-bayern,RE 75,db-regio-ag-bayern,re-75,#e50000,#ffffff,,rectangle,,10446
 db-regio-bayern,RE 76,db-regio-ag-bayern,re-76,#006629,#ffffff,,rectangle,,10446,DB Regio AG Bayern
 db-regio-bayern,RE 79,db-regio-ag-bayern,re-79,#800080,#ffffff,,rectangle,,10446,DB Regio AG Bayern
 db-regio-mitte,RE1,,,#be1b40,#ffffff,,rectangle-rounded-corner,Q112773387,10445,SÜWEX
-db-regio-mitte,RE2,,,#e3a023,#ffffff,,rectangle-rounded-corner,,10445,SÜWEX
+db-regio-mitte,RE2,,,#e3a023,#ffffff,,rectangle-rounded-corner,Q131633033,10445,SÜWEX
 db-regio-mitte,RE4,,,#970c7e,#ffffff,,rectangle-rounded-corner,Q112996721,10445,SÜWEX
-db-regio-mitte,RE6,,,#64afbf,#ffffff,,rectangle-rounded-corner,,13422,DB Regio AG Mitte
+db-regio-mitte,RE6,,,#64afbf,#ffffff,,rectangle-rounded-corner,Q142601713,13422,DB Regio AG Mitte
 db-regio-mitte,RE11,,,#895da7,#ffffff,,rectangle-rounded-corner,,10445,SÜWEX
 db-regio-mitte,RE14,,,#970c7e,#ffffff,,rectangle-rounded-corner,Q112996572,10445,SÜWEX
-db-regio-mitte,RE15,,,#7c52a1,#ffffff,,rectangle-rounded-corner,,13422,DB Regio AG Mitte
+db-regio-mitte,RE15A,,,#7c52a1,#ffffff,,rectangle-rounded-corner,,13422,DB Regio AG Mitte
 db-regio-mitte,RE16,,,#7c52a1,#ffffff,,rectangle-rounded-corner,,10449,DB Regio AG Mitte Region Südwest
 db-regio-mitte,RE17,,,#8c943e,#ffffff,,rectangle-rounded-corner,,13422,DB Regio AG Mitte
 db-regio-mitte,RE18,,,#5e50a1,#ffffff,,rectangle-rounded-corner,,10449,DB Regio AG Mitte Region Südwest
