@@ -3140,6 +3140,20 @@
             }
         ]
     },
+ {
+        "shortOperatorName": "nvv-kassel-bus",
+        "contributors": [
+            {
+                "github": "Elias-vid"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Liniennetz KasselPlus",
+                "source": "https://www.nvv.de/fileadmin/nvv/data/2._Fahrtinfo/4._Liniennetz/Liniennetz_KasselPlus_Topographisch.pdf"
+            }
+        ]
+    },    
     {
         "shortOperatorName": "nvv-rt",
         "contributors": [
@@ -7515,6 +7529,20 @@
             {
                 "name": "Netzplan Esslingen",
                 "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/Bus/Netzplan-esslingen.pdf"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "vvs-svl",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Bus-Liniennetz Landkreis Göppingen",
+                "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/Bus/Netzplan-G%C3%B6ppingen.pdf"
             }
         ]
     },
