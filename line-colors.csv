@@ -3066,6 +3066,13 @@ nvv-kassel-tram,8,,,#00a4df,#ffffff,,rectangle,,9142,KVG Tram
 nvv-rt,RT1,,,#e30513,#ffffff,,rectangle,,9142,KVG Tram
 nvv-rt,RT4,,,#e30513,#ffffff,,rectangle,,9142,KVG Tram
 nvv-rt,RT5,,,#e30513,#ffffff,,rectangle,,9142,KVG Tram
+nvv-kassel-bus,30,,,#F79E19,#ffffff,,rectangle,,9142,ARGE SFB
+nvv-kassel-bus,31,,,#EE6D84,#ffffff,,rectangle,,9142,ARGE SFB
+nvv-kassel-bus,32,,,#007DC5,#ffffff,,rectangle,,9142,ARGE SFB
+nvv-kassel-bus,33,,,#7371B5,#ffffff,,rectangle,,9142,ARGE SFB
+nvv-kassel-bus,35,,,#B56D10,#ffffff,,rectangle,,9142,Käberich Omnibusbetrieb
+nvv-kassel-bus,37,,,#942410,#ffffff,,rectangle,,9142,Käberich Omnibusbetrieb
+nvv-kassel-bus,38,,,#EE008C,#ffffff,,rectangle,,9142,Käberich Omnibusbetrieb
 oberpfalzbahn-dlb,RB 23,oberpfalzbahn-die-landerbahn-gmbh-dlb,rb23,#6cc3d9,#ffffff,,rectangle,,10923,oberpfalzbahn - Die Länderbahn GmbH DLB
 oberpfalzbahn-dlb,RB 27,oberpfalzbahn-die-landerbahn-gmbh-dlb,rb27,#ffb200,#ffffff,,rectangle,,10923,oberpfalzbahn - Die Länderbahn GmbH DLB
 oberpfalzbahn-dlb,RB 28,oberpfalzbahn-die-landerbahn-gmbh-dlb,rb28,#90bf26,#ffffff,,rectangle,,10923,oberpfalzbahn - Die Länderbahn GmbH DLB
