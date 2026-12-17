@@ -109,7 +109,7 @@ function details(line) {
             h("dt", {}, key),
             h("dd", {class: MONOSPACE_KEYS.includes(key) ? "monospace" : ""},
                 COLOR_KEYS.includes(key) ? [h("span", {class: "color-preview", style: {backgroundColor: value}}), " "] : null,
-                value),
+                key === "wikidataQid" && value ? [h("a", {href: `https://www.wikidata.org/wiki/${value}`, target: "_blank"}, value)] : value),
         ]));
 }
 
