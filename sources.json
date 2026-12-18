@@ -3140,6 +3140,20 @@
             }
         ]
     },
+ {
+        "shortOperatorName": "nvv-kassel-bus",
+        "contributors": [
+            {
+                "github": "Elias-vid"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Liniennetz KasselPlus",
+                "source": "https://www.nvv.de/fileadmin/nvv/data/2._Fahrtinfo/4._Liniennetz/Liniennetz_KasselPlus_Topographisch.pdf"
+            }
+        ]
+    },    
     {
         "shortOperatorName": "nvv-rt",
         "contributors": [
