@@ -3577,11 +3577,6 @@ rmv-mm-bus,90,,5-rmvmmb-90,#8d004c,#ffffff,,rectangle,,14207,Mainzer Mobilität
 rmv-mm-bus,91,,5-rmvmmb-91,#914f00,#ffffff,,rectangle,,14207,Mainzer Mobilität
 rmv-mm-bus,92,,5-rmvmmb-92,#006d8f,#ffffff,,rectangle,,14207,Mainzer Mobilität
 rmv-mm-bus,93,,5-rmvmmb-93,#5b7813,#ffffff,,rectangle,,14207,Mainzer Mobilität
-rmv-mm-tram,50,,8-rmvmmt-50,#000000,#ffffff,,rectangle,,14207,Mainzer Mobilität
-rmv-mm-tram,51,,8-rmvmmt-51,#4a4a49,#ffffff,,rectangle,,14207,Mainzer Mobilität
-rmv-mm-tram,52,,8-rmvmmt-52,#7c7b7b,#ffffff,,rectangle,,14207,Mainzer Mobilität
-rmv-mm-tram,53,,8-rmvmmt-53,#646363,#ffffff,,rectangle,,14207,Mainzer Mobilität
-rmv-mm-tram,59,,8-rmvmmt-59,#929292,#ffffff,,rectangle,,14207,Mainzer Mobilität
 rmv-mitbus,1,,,#c81d25,#ffffff,,rectangle-rounded-corner,,15242,MITBUS Gießen
 rmv-mitbus,2,,,#026a3e,#ffffff,,rectangle-rounded-corner,,15242,MITBUS Gießen
 rmv-mitbus,3,,,#0081c6,#ffffff,,rectangle-rounded-corner,,15242,MITBUS Gießen
@@ -3599,6 +3594,11 @@ rmv-mitbus,801,,,#808080,#ffffff,,rectangle-rounded-corner,,15242,MITBUS Gießen
 rmv-mitbus,802,,,#808080,#ffffff,,rectangle-rounded-corner,,15242,MITBUS Gießen
 rmv-mitbus,N Saturn,,,#c81d25,#ffffff,,rectangle-rounded-corner,,15242,MITBUS Gießen
 rmv-mitbus,N Venus,,,#0081c6,#ffffff,,rectangle-rounded-corner,,15242,MITBUS Gießen
+rmv-mm-tram,50,,8-rmvmmt-50,#000000,#ffffff,,rectangle,,14207,Mainzer Mobilität
+rmv-mm-tram,51,,8-rmvmmt-51,#4a4a49,#ffffff,,rectangle,,14207,Mainzer Mobilität
+rmv-mm-tram,52,,8-rmvmmt-52,#7c7b7b,#ffffff,,rectangle,,14207,Mainzer Mobilität
+rmv-mm-tram,53,,8-rmvmmt-53,#646363,#ffffff,,rectangle,,14207,Mainzer Mobilität
+rmv-mm-tram,59,,8-rmvmmt-59,#929292,#ffffff,,rectangle,,14207,Mainzer Mobilität
 rmv-vgf-tram,11,,8-rmv254-11,#fec10c,#ffffff,,pill,,8639,Stadtwerke Verkehrsgesellschaft Frankfurt
 rmv-vgf-tram,12,,8-rmv254-12,#c64a1a,#ffffff,,pill,,8639,Stadtwerke Verkehrsgesellschaft Frankfurt
 rmv-vgf-tram,14,,8-rmv254-14,#f05a22,#ffffff,,pill,,8639,Stadtwerke Verkehrsgesellschaft Frankfurt
