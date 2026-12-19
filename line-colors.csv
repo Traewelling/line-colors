@@ -3582,6 +3582,21 @@ rmv-mm-tram,51,,8-rmvmmt-51,#4a4a49,#ffffff,,rectangle,,14207,Mainzer Mobilität
 rmv-mm-tram,52,,8-rmvmmt-52,#7c7b7b,#ffffff,,rectangle,,14207,Mainzer Mobilität
 rmv-mm-tram,53,,8-rmvmmt-53,#646363,#ffffff,,rectangle,,14207,Mainzer Mobilität
 rmv-mm-tram,59,,8-rmvmmt-59,#929292,#ffffff,,rectangle,,14207,Mainzer Mobilität
+rmv-mitbus,1,,,#c81d25,#ffffff,,rectangle-rounded-corner,,,stadtwerke gießen ag (mit.bus)
+rmv-mitbus,2,,,#2b8a3e,#ffffff,,rectangle-rounded-corner,,,stadtwerke gießen ag (mit.bus)
+rmv-mitbus,3,,,#2b3a8c,#ffffff,,rectangle-rounded-corner,,,stadtwerke gießen ag (mit.bus)
+rmv-mitbus,5,,,#c81d25,#ffffff,,rectangle-rounded-corner,,,stadtwerke gießen ag (mit.bus)
+rmv-mitbus,7,,,#1f8a5b,#ffffff,,rectangle-rounded-corner,,,stadtwerke gießen ag (mit.bus)
+rmv-mitbus,9,,,#843b8c,#ffffff,,rectangle-rounded-corner,,,stadtwerke gießen ag (mit.bus)
+rmv-mitbus,10,,,#e6a800,#000000,,rectangle-rounded-corner,,,stadtwerke gießen ag (mit.bus)
+rmv-mitbus,12,,,#c98a1e,#000000,,rectangle-rounded-corner,,,stadtwerke gießen ag (mit.bus)
+rmv-mitbus,13,,,#7c4a21,#ffffff,,rectangle-rounded-corner,,,stadtwerke gießen ag (mit.bus)
+rmv-mitbus,14,,,#d9b814,#000000,,rectangle-rounded-corner,,,stadtwerke gießen ag (mit.bus)
+rmv-mitbus,15,,,#1496c9,#000000,,rectangle-rounded-corner,,,stadtwerke gießen ag (mit.bus)
+rmv-mitbus,17,,,#0f6b5a,#ffffff,,rectangle-rounded-corner,,,stadtwerke gießen ag (mit.bus)
+rmv-mitbus,18,,,#495057,#ffffff,,rectangle-rounded-corner,,,stadtwerke gießen ag (mit.bus)
+rmv-mitbus,801,,,#008c9e,#000000,,rectangle-rounded-corner,,,stadtwerke gießen ag (mit.bus)
+rmv-mitbus,802,,,#e87700,#000000,,rectangle-rounded-corner,,,stadtwerke gießen ag (mit.bus)
 rmv-vgf-tram,11,,8-rmv254-11,#fec10c,#ffffff,,pill,,8639,Stadtwerke Verkehrsgesellschaft Frankfurt
 rmv-vgf-tram,12,,8-rmv254-12,#c64a1a,#ffffff,,pill,,8639,Stadtwerke Verkehrsgesellschaft Frankfurt
 rmv-vgf-tram,14,,8-rmv254-14,#f05a22,#ffffff,,pill,,8639,Stadtwerke Verkehrsgesellschaft Frankfurt
