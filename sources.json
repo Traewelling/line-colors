@@ -4466,6 +4466,20 @@
         ]
     },
     {
+        "shortOperatorName": "vbb-regiobus-pm-bus",
+        "contributors": [
+            {
+                "github": "juliansd00-bit"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Liniennetz Teltow, Kleinmachnow, Stahnsdorf (VBB)",
+                "source": "https://vbb.de/fileadmin/user_upload/VBB/Dokumente/Liniennetze/liniennetz-teltow.pdf"
+            }
+        ]
+    },
+    {
         "shortOperatorName": "vbb-vip-bus",
         "contributors": [
             {
