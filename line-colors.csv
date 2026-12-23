@@ -4305,7 +4305,19 @@ vbb-db-sbahn,S75,s-bahn-berlin,4-08-75,#764d9a,#ffffff,,pill,,1,S-Bahn Berlin Gm
 vbb-db-sbahn,S8,s-bahn-berlin,4-08-8,#4fa433,#ffffff,,pill,,1,S-Bahn Berlin GmbH
 vbb-db-sbahn,S85,s-bahn-berlin,4-08-85,#4fa433,#ffffff,,pill,,1,S-Bahn Berlin GmbH
 vbb-db-sbahn,S9,s-bahn-berlin,4-08-9,#951732,#ffffff,,pill,,1,S-Bahn Berlin GmbH
+vbb-regiobus-pm-bus,541,,,#542791,#ffffff,,pill,,9620,regiobus Potsdam Mittelmark GmbH
+vbb-regiobus-pm-bus,554,,,#94244d,#ffffff,,pill,,9620,regiobus Potsdam Mittelmark GmbH
+vbb-regiobus-pm-bus,560,,,#742e7b,#ffffff,,pill,,9620,regiobus Potsdam Mittelmark GmbH
+vbb-regiobus-pm-bus,561,,,#66aa22,#ffffff,,pill,,9620,regiobus Potsdam Mittelmark GmbH
+vbb-regiobus-pm-bus,562,,,#cd9c53,#ffffff,,pill,,9620,regiobus Potsdam Mittelmark GmbH
+vbb-regiobus-pm-bus,563,,,#e75113,#ffffff,,pill,,9620,regiobus Potsdam Mittelmark GmbH
+vbb-regiobus-pm-bus,570,,,#0066ad,#ffffff,,pill,,9620,regiobus Potsdam Mittelmark GmbH
+vbb-regiobus-pm-bus,572,,,#cb6418,#ffffff,,pill,,9620,regiobus Potsdam Mittelmark GmbH
+vbb-regiobus-pm-bus,580,,,#dd4dae,#ffffff,,pill,,9620,regiobus Potsdam Mittelmark GmbH
+vbb-regiobus-pm-bus,588,,,#007734,#ffffff,,pill,,9620,regiobus Potsdam Mittelmark GmbH
 vbb-regiobus-pm-bus,601,,,#5c2d91,#ffffff,,pill,,9620,regiobus Potsdam Mittelmark GmbH
+vbb-regiobus-pm-bus,607,,,#108449,#ffffff,,pill,,9620,regiobus Potsdam Mittelmark GmbH
+vbb-regiobus-pm-bus,608,,,#3a9fdf,#ffffff,,pill,,9620,regiobus Potsdam Mittelmark GmbH
 vbb-regiobus-pm-bus,620,,,#ed1c24,#ffffff,,pill,,9620,regiobus Potsdam Mittelmark GmbH
 vbb-regiobus-pm-bus,621,,,#ed1c24,#ffffff,,pill,,9620,regiobus Potsdam Mittelmark GmbH
 vbb-regiobus-pm-bus,622,,,#f68712,#ffffff,,pill,,9620,regiobus Potsdam Mittelmark GmbH
@@ -4314,7 +4326,20 @@ vbb-regiobus-pm-bus,626,,,#f1471d,#ffffff,,pill,,9620,regiobus Potsdam Mittelmar
 vbb-regiobus-pm-bus,627,,,#8b5753,#ffffff,,pill,,9620,regiobus Potsdam Mittelmark GmbH
 vbb-regiobus-pm-bus,628,,,#a0148e,#ffffff,,pill,,9620,regiobus Potsdam Mittelmark GmbH
 vbb-regiobus-pm-bus,629,,,#00adef,#ffffff,,pill,,9620,regiobus Potsdam Mittelmark GmbH
+vbb-regiobus-pm-bus,630,,,#f57c14,#ffffff,,pill,,9620,regiobus Potsdam Mittelmark GmbH
+vbb-regiobus-pm-bus,631,,,#ed1c24,#ffffff,,pill,,9620,regiobus Potsdam Mittelmark GmbH
+vbb-regiobus-pm-bus,632,,,#3a9fdf,#ffffff,,pill,,9620,regiobus Potsdam Mittelmark GmbH
+vbb-regiobus-pm-bus,633,,,#166ab8,#ffffff,,pill,,9620,regiobus Potsdam Mittelmark GmbH
+vbb-regiobus-pm-bus,634,,,#c48d43,#ffffff,,pill,,9620,regiobus Potsdam Mittelmark GmbH
+vbb-regiobus-pm-bus,635,,,#7760b0,#ffffff,,pill,,9620,regiobus Potsdam Mittelmark GmbH
+vbb-regiobus-pm-bus,641,,,#55b831,#ffffff,,pill,,9620,regiobus Potsdam Mittelmark GmbH
+vbb-regiobus-pm-bus,643,,,#94244d,#ffffff,,pill,,9620,regiobus Potsdam Mittelmark GmbH
+vbb-regiobus-pm-bus,645,,,#108449,#ffffff,,pill,,9620,regiobus Potsdam Mittelmark GmbH
+vbb-regiobus-pm-bus,646,,,#c48d43,#ffffff,,pill,,9620,regiobus Potsdam Mittelmark GmbH
+vbb-regiobus-pm-bus,N13,,,#4f4c4d,#ffffff,,pill,,9620,regiobus Potsdam Mittelmark GmbH
+vbb-regiobus-pm-bus,E30,,,#fcd205,#000000,,pill,,9620,regiobus Potsdam Mittelmark GmbH
 vbb-regiobus-pm-bus,X1,,,#dd4dae,#ffffff,,pill,,9620,regiobus Potsdam Mittelmark GmbH
+vbb-regiobus-pm-bus,X43,,,#f36717,#ffffff,,pill,,9620,regiobus Potsdam Mittelmark GmbH
 vbb-vip-bus,603,,5-vbbvib-603,#fca13d,#ffffff,,pill,,8606,Verkehrsbetrieb Potsdam GmbH
 vbb-vip-bus,605,,5-vbbvib-605,#c1732a,#ffffff,,pill,,8606,Verkehrsbetrieb Potsdam GmbH
 vbb-vip-bus,609,,5-vbbvib-609,#907d32,#ffffff,,pill,,8606,Verkehrsbetrieb Potsdam GmbH
