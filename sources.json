@@ -4476,6 +4476,14 @@
             {
                 "name": "Liniennetz Teltow, Kleinmachnow, Stahnsdorf (VBB)",
                 "source": "https://vbb.de/fileadmin/user_upload/VBB/Dokumente/Liniennetze/liniennetz-teltow.pdf"
+            },
+            {
+                "name": "Liniennetz Buckautal-Fläming",
+                "source": "https://www.regiobus-pm.de/fileadmin/02_Fahrplaene/PDF/Liniennetzplaene/Liniennetz_Buckautal-Flaeming.pdf"
+            },
+            {
+                "name": "Potsdam Nachtliniennetz (ViP/SWP)",
+                "source": "https://www.swp-potsdam.de/content/verkehr/pdf_7/fahrplanwechsel_13_12_2026/potsdam_nacht_261213_261016.pdf"
             }
         ]
     },
