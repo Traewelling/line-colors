@@ -7200,8 +7200,8 @@
                 "source": "https://www.lvl-jaeger.de/fileadmin/LVL-Material/06_Tarife/Netzplan-Ludwigsburg_2023.svg"
             },
             {
-                "name": "Fahrplan-Merker 2026",
-                "source": "https://www.waiblingen.de/ceasy/resource/?id=29535&download=1"
+                "name": "Liniennetz Waiblingen 1/2027",
+                "source": "https://www.waiblingen.de/ceasy/resource/?id=34048&download=1"
             },
 			{
                 "name": "Verkehrslinienplan Verbundraum",
@@ -7367,10 +7367,6 @@
             }
         ],
         "sources": [
-            {
-                "name": "Fahrplan-Merker 2026",
-                "source": "https://www.waiblingen.de/ceasy/resource/?id=29535&download=1"
-            },
 			{
                 "name": "Verkehrslinienplan Verbundraum",
                 "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/Verkehrslinienpl%C3%A4ne/VLP17_Verbundraum.pdf"
@@ -7454,8 +7450,8 @@
                 "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/Bus/Netzplan-esslingen.pdf"
             },
             {
-                "name": "Fahrplan-Merker 2026",
-                "source": "https://www.waiblingen.de/ceasy/resource/?id=29535&download=1"
+                "name": "Liniennetz Waiblingen 1/2027",
+                "source": "https://www.waiblingen.de/ceasy/resource/?id=34048&download=1"
             },
 			{
                 "name": "Verkehrslinienplan Verbundraum",
