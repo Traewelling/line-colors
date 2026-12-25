@@ -39,8 +39,9 @@ The `line-colors.csv` contains several columns:
     - `trapezoid` A trapezoid shape with a broad top and a narrow bottom side
 - `wikidataQid`: Wikidata QID for the line (if available, can be empty)
 - `delfiAgencyID`/`GTFSAgencyID`: Agency ID (for example train operating company) that is used in the (DELFI) GTFS feed
+  - You can find the delfi/GTFSAgencyID in the corresponding GTFS files. These are linked at the beginning of this section.
 - `delfiAgencyName`/`GTFSAgencyName`: Agency name that is used in the (DELFI) GTFS feed
-  - You can find the delfi/GTFSAgencyID/AgencyName in the corresponding GTFS files. These are linked at the beginning of this section.
+  - You can find the delfi/GTFSAgencyName in the corresponding GTFS files. These are linked at the beginning of this section.
 
 ## Projects using this data
 
