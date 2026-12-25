@@ -5818,6 +5818,9 @@
             },
             {
                 "github": "luna-cant-code"
+            },
+			{
+                "github": "wittighausen"
             }
         ],
         "sources": [
@@ -5828,6 +5831,10 @@
             {
                 "name": "Liniennetzplan Heidelberg regulär - Gültig ab 07. April 2024",
                 "source": "https://www.rnv-online.de/media/rnv-online.de/Fahrtinfo/Liniennetzplaene/regulaer/Liniennetzplan_HD_regulaer_ab_07._April_2024.pdf"
+            },
+			{
+                "name": "Linienfarben rnv (Autor: Marcel Tornow, Quelle: rnv-online.de, Lizenz: Creative Commons)",
+                "source": "https://www.opendata-oepnv.de/ht/de/organisation/verkehrsunternehmen/rnv/openrnv/datensaetze?id=1405&tx_vrrkit_view[dataset_name]=linienfarben-rnv&tx_vrrkit_view[action]=details&tx_vrrkit_view[controller]=View"
             }
         ]
     },
@@ -5839,12 +5846,19 @@
             },
             {
                 "github": "luna-cant-code"
+            },
+			{
+                "github": "wittighausen"
             }
         ],
         "sources": [
             {
                 "name": "Liniennetz regulär Schiene RNV",
                 "source": "https://www.rnv-online.de/media/rnv-online.de/Fahrtinfo/Liniennetzplaene/regulaer/Liniennetzplan_Schiene.pdf"
+            },
+			{
+                "name": "Linienfarben rnv (Autor: Marcel Tornow, Quelle: rnv-online.de, Lizenz: Creative Commons)",
+                "source": "https://www.opendata-oepnv.de/ht/de/organisation/verkehrsunternehmen/rnv/openrnv/datensaetze?id=1405&tx_vrrkit_view[dataset_name]=linienfarben-rnv&tx_vrrkit_view[action]=details&tx_vrrkit_view[controller]=View"
             }
         ]
     },
