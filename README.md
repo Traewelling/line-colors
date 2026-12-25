@@ -7,12 +7,15 @@ If your feed does not yet have its own .csv file and you would like to contribut
 ## Structure
 
 First, you need to determine which file to use:
-- `line-colors.csv` is used for the `DELFI` feed (Germany) and the `VBN` feed (Verkehrsverbund Bremen-Niedersachsen)
-- `line-colors-AT.csv` is used for the `data.mobilitaetsverbuende.at` feed (Austria)
-- `line-colors-CH.csv` is used for the `opentransportdata.swiss` feed (Switzerland)
-- `line-colors-LU.csv` is used for the `data.public.lu` feed (Luxembourg)
-- `line-colors-SE.csv` is used for the `resrobot.se` feed (Sweden)
-- `line-colors-FI.csv` is used for the `fi-hsl` feed (Finland)
+- `line-colors.csv` is used for the following feeds:
+  - [`DELFI`](https://www.opendata-oepnv.de/ht/de/datensaetze/sharing?tx_vrrkit_view%5Bsharing%5D=eyJkYXRhc2V0IjoiZGV1dHNjaGxhbmR3ZWl0ZS1zb2xsZmFocnBsYW5kYXRlbi1ndGZzIn0) feed (Germany)
+  - [`VBN`](https://www.connect-info.net/opendata/gtfs/connect-nds-lowlevel/eyqasqtsse) feed (Verkehrsverbund Bremen-Niedersachsen)
+  - [`VBB`](https://unternehmen.vbb.de/gtfs) feed (Verkehrsverbund Berlin-Brandenburg)
+- `line-colors-AT.csv` is used for the [`data.mobilitaetsverbuende.at`](https://data.mobilitaetsverbuende.at/de/data-sets) feed (Austria)
+- `line-colors-CH.csv` is used for the [`opentransportdata.swiss`](https://data.opentransportdata.swiss/de/dataset/timetable-2027-gtfs2020/permalink) feed (Switzerland)
+- `line-colors-LU.csv` is used for the [`data.public.lu`](https://data.public.lu/en/datasets/horaires-et-arrets-des-transport-publics-gtfs/) feed (Luxembourg)
+- `line-colors-SE.csv` is used for the [`resrobot.se`](https://api.resrobot.se/gtfs/sweden.zip) feed (Sweden)
+- `line-colors-FI.csv` is used for the [`fi-hsl`](https://infopalvelut.storage.hsldev.com/gtfs/hsl.zip) feed (Finland)
 - `line-colors-VBN.csv` is not in use anymore, please use `line-colors.csv` instead
 
 The `line-colors.csv` contains several columns:
@@ -36,15 +39,15 @@ The `line-colors.csv` contains several columns:
     - `trapezoid` A trapezoid shape with a broad top and a narrow bottom side
 - `wikidataQid`: Wikidata QID for the line (if available, can be empty)
 - `delfiAgencyID`/`GTFSAgencyID`: Agency ID (for example train operating company) that is used in the (DELFI) GTFS feed
- You can find the delfiAgencyID in [DELFI's GTFS dataset](https://www.opendata-oepnv.de/ht/de/datensaetze/sharing?tx_vrrkit_view%5Bsharing%5D=eyJkYXRhc2V0IjoiZGV1dHNjaGxhbmR3ZWl0ZS1zb2xsZmFocnBsYW5kYXRlbi1ndGZzIn0)), otherwise it's the agency name and ID stated in your network's GTFS file
 - `delfiAgencyName`/`GTFSAgencyName`: Agency name that is used in the (DELFI) GTFS feed
+  - You can find the delfi/GTFSAgencyID/AgencyName in the corresponding GTFS files. These are linked at the beginning of this section.
 
 ## Projects using this data
 
 - [Transitous](https://github.com/public-transport/transitous) | community-run provider-neutral international public
   transport routing service
-- [Träwelling](https://github.com/Traewelling/traewelling) | check-in service to log your public transit journeys (
-  indirect use via Transitous)
+- [Träwelling](https://github.com/Traewelling/traewelling) | check-in service to log your public transit journeys
+  (indirect use via Transitous)
 - [Träwelldroid](https://github.com/Traewelldroid/traewelldroid) | Android app for Träwelling (indirect use via
   Träwelling and Transitous)
 
@@ -84,7 +87,7 @@ Please keep the PR's small. If possible, create a small PR for each operator. <b
 
 ## Examples
 
-### Die Länderbahn GmbH DLB, RE72
+### Die Länderbahn GmbH DLB, RE23
 
 <img src="examples/alex-dlb-re23.png" alt="RE 23" width="100">
 <br>
