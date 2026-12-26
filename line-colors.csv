@@ -3617,7 +3617,7 @@ rmv-sw-nauheim,FB-12,,,#ffffff,#005cab,,rectangle,,8696,Stadtwerke Bad Nauheim
 rmv-sw-nauheim,FB-14,,,#ffffff,#a78b6b,,rectangle,,8696,Stadtwerke Bad Nauheim
 rmv-sw-nauheim,FB-15,,,#ffffff,#9e76b4,,rectangle,,8696,Stadtwerke Bad Nauheim
 rmv-transdev,365,,,#ffffff,#f7abad,,rectangle,,8672,Transdev Rhein-Main
-rmv-transsev,551,,,#ffffff,#ed1c24,,rectangle,,8672,Transdev Rhein-Main
+rmv-transdev,551,,,#ffffff,#ed1c24,,rectangle,,8672,Transdev Rhein-Main
 rmv-vgf-tram,11,,8-rmv254-11,#fec10c,#ffffff,,pill,,8639,Stadtwerke Verkehrsgesellschaft Frankfurt
 rmv-vgf-tram,12,,8-rmv254-12,#c64a1a,#ffffff,,pill,,8639,Stadtwerke Verkehrsgesellschaft Frankfurt
 rmv-vgf-tram,14,,8-rmv254-14,#f05a22,#ffffff,,pill,,8639,Stadtwerke Verkehrsgesellschaft Frankfurt
