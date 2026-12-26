@@ -3500,6 +3500,16 @@ rmv-express-bus,X89,,5-rmv408-x89,#e7007a,#ffffff,,rectangle-rounded-corner,,870
 rmv-express-bus,X93,,5-rmv408-x93,#e7007a,#ffffff,,rectangle-rounded-corner,,8760,Stroh Busverkehr GmbH
 rmv-express-bus,X94,,5-rmv408-x94,#e7007a,#ffffff,,rectangle-rounded-corner,,8760,Stroh Busverkehr GmbH
 rmv-express-bus,X95,,5-rmv408-x95,#e7007a,#ffffff,,rectangle-rounded-corner,,8760,Stroh Busverkehr GmbH
+rmv-gimmler,5,,,#2e7d32,#ffffff,,rectangle,,,Wetzlarer Verkehrsbetriebe und Reisebüro GmbH
+rmv-gimmler,10,,,#ef6c00,#ffffff,,rectangle,,,Wetzlarer Verkehrsbetriebe und Reisebüro GmbH
+rmv-gimmler,11,,,#d32f2f,#ffffff,,rectangle,,,Wetzlarer Verkehrsbetriebe und Reisebüro GmbH
+rmv-gimmler,12,,,#1565c0,#ffffff,,rectangle,,,Wetzlarer Verkehrsbetriebe und Reisebüro GmbH
+rmv-gimmler,13,,,#283593,#ffffff,,rectangle,,,Wetzlarer Verkehrsbetriebe und Reisebüro GmbH
+rmv-gimmler,14,,,#6a1b9a,#ffffff,,rectangle,,,Wetzlarer Verkehrsbetriebe und Reisebüro GmbH
+rmv-gimmler,15,,,#00acc1,#000000,,rectangle,,,Wetzlarer Verkehrsbetriebe und Reisebüro GmbH
+rmv-gimmler,16,,,#8d6e63,#ffffff,,rectangle,,,Wetzlarer Verkehrsbetriebe und Reisebüro GmbH
+rmv-gimmler,17,,,#d81b60,#ffffff,,rectangle,,,Wetzlarer Verkehrsbetriebe und Reisebüro GmbH
+rmv-gimmler,18,,,#ad1457,#ffffff,,rectangle,,,Wetzlarer Verkehrsbetriebe und Reisebüro GmbH
 rmv-heag-bus,A,,5-rmvheb-a,#a97b50,#ffffff,,rectangle-rounded-corner,,8641,HEAG Mobilo
 rmv-heag-bus,AH,,5-rmvheb-ah,#603711,#ffffff,,rectangle-rounded-corner,,8641,HEAG Mobilo
 rmv-heag-bus,AIR,,5-rmvheb-air,#3f9199,#ffffff,,rectangle-rounded-corner,,8641,HEAG Mobilo
