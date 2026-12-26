@@ -3418,6 +3418,10 @@ regiobus-hannover,N62,,5-webrbg-n62,#08345d,#ffffff,,pill,,12076,RegioBus Hannov
 regiobus-hannover,N63,,5-webrbg-n63,#08345d,#ffffff,,pill,,12076,RegioBus Hannover GmbH
 regiobus-hannover,N70,,5-webrbg-n70,#08345d,#ffffff,,pill,,12076,RegioBus Hannover GmbH
 regiobus-hannover,N94,,5-webrbg-n94,#08345d,#ffffff,,pill,,12076,RegioBus Hannover GmbH
+rmv-alv,390,,,#ffffff,#e2d455,,rectangle,,8674,ALV Vogelsberg
+rmv-alv,394,,,#ffffff,#8dd8f8,,rectangle,,8674,ALV Vogelsberg
+rmv-alv,396,,,#ffffff,#a54786,,rectangle,,8674,ALV Vogelsberg
+rmv-db-bus,563,,,#ffffff,#ffcb04,,rectangle,,9287,DB Regio Bus Mitte
 rmv-db-sbahn,S1,db-regio-ag-s-bahn-rhein-main,4-800528-1,#009edd,#ffffff,,pill,,12201,DB Regio AG S-Bahn Rhein-Main
 rmv-db-sbahn,S2,db-regio-ag-s-bahn-rhein-main,4-800528-2,#ff2e17,#ffffff,,pill,,12201,DB Regio AG S-Bahn Rhein-Main
 rmv-db-sbahn,S3,db-regio-ag-s-bahn-rhein-main,4-800528-3,#00b098,#ffffff,,pill,,12201,DB Regio AG S-Bahn Rhein-Main
@@ -3427,6 +3431,7 @@ rmv-db-sbahn,S6,db-regio-ag-s-bahn-rhein-main,4-800528-6,#ff7322,#ffffff,,pill,,
 rmv-db-sbahn,S7,db-regio-ag-s-bahn-rhein-main,4-800528-7,#214d36,#ffffff,,pill,,12201,DB Regio AG S-Bahn Rhein-Main
 rmv-db-sbahn,S8,db-regio-ag-s-bahn-rhein-main,4-800528-8,#88c946,#ffffff,,pill,,12201,DB Regio AG S-Bahn Rhein-Main
 rmv-db-sbahn,S9,db-regio-ag-s-bahn-rhein-main,4-800528-9,#872996,#ffffff,,pill,,12201,DB Regio AG S-Bahn Rhein-Main
+rmv-erletz,371,,,#ffffff,#ed2029,,rectangle,,8753,Erletz
 rmv-eswe-bus,1,,5-rmv001-1,#ee7203,#ffffff,,rectangle,,8749,ESWE Verkehrsgesellschaft mbH
 rmv-eswe-bus,3,,5-rmv001-3,#8b5593,#ffffff,,rectangle,,8749,ESWE Verkehrsgesellschaft mbH
 rmv-eswe-bus,4,,5-rmv001-4,#2fac66,#ffffff,,rectangle,,8749,ESWE Verkehrsgesellschaft mbH
@@ -3459,7 +3464,6 @@ rmv-eswe-bus,48,,5-rmv001-48,#477ec0,#ffffff,,rectangle,,8749,ESWE Verkehrsgesel
 rmv-eswe-bus,49,,5-rmv001-49,#8ec89a,#000000,,rectangle,,8749,ESWE Verkehrsgesellschaft mbH
 rmv-eswe-bus,74,,5-rmv001-74,#e6007d,#ffffff,,rectangle,,8749,ESWE Verkehrsgesellschaft mbH
 rmv-eswe-bus,N2,,5-rmv001-n2,#005da9,#ffffff,,rectangle,,8749,ESWE Verkehrsgesellschaft mbH
-rmv-eswe-bus,N3,,5-rmv001-n3,#b80e80,#ffffff,,rectangle,,8749,ESWE Verkehrsgesellschaft mbH
 rmv-eswe-bus,N3,,5-rmv001-n3,#b80e80,#ffffff,,rectangle,,8749,ESWE Verkehrsgesellschaft mbH
 rmv-eswe-bus,N4,,5-rmv001-n4,#6fbc85,#ffffff,,rectangle,,8749,ESWE Verkehrsgesellschaft mbH
 rmv-eswe-bus,N5,,5-rmv001-n5,#009641,#ffffff,,rectangle,,8749,ESWE Verkehrsgesellschaft mbH
@@ -3500,31 +3504,37 @@ rmv-express-bus,X89,,5-rmv408-x89,#e7007a,#ffffff,,rectangle-rounded-corner,,870
 rmv-express-bus,X93,,5-rmv408-x93,#e7007a,#ffffff,,rectangle-rounded-corner,,8760,Stroh Busverkehr GmbH
 rmv-express-bus,X94,,5-rmv408-x94,#e7007a,#ffffff,,rectangle-rounded-corner,,8760,Stroh Busverkehr GmbH
 rmv-express-bus,X95,,5-rmv408-x95,#e7007a,#ffffff,,rectangle-rounded-corner,,8760,Stroh Busverkehr GmbH
-rmv-heag-bus,A,,5-rmvheb-a,#a97b50,#ffffff,,rectangle-rounded-corner,,8641,HEAG Mobilo
-rmv-heag-bus,AH,,5-rmvheb-ah,#603711,#ffffff,,rectangle-rounded-corner,,8641,HEAG Mobilo
-rmv-heag-bus,AIR,,5-rmvheb-air,#3f9199,#ffffff,,rectangle-rounded-corner,,8641,HEAG Mobilo
-rmv-heag-bus,BE1,,5-rmv289-be1,#2e3092,#ffffff,,rectangle-rounded-corner,,8641,HEAG Mobilo
-rmv-heag-bus,DG,,,#a87c51,#ffffff,,rectangle-rounded-corner,,8641,HEAG Mobilo
-rmv-heag-bus,EB,,5-rmv289-eb,#8bc63e,#ffffff,,rectangle-rounded-corner,,8641,HEAG Mobilo
-rmv-heag-bus,F,,5-rmvheb-f,#be1d2c,#ffffff,,rectangle-rounded-corner,,8641,HEAG Mobilo
-rmv-heag-bus,FM,,5-rmvheb-fm,#be1d2c,#ffffff,,rectangle-rounded-corner,,8641,HEAG Mobilo
-rmv-heag-bus,G,,5-rmvheb-g,#fbb03f,#ffffff,,rectangle-rounded-corner,,8641,HEAG Mobilo
-rmv-heag-bus,H,,5-rmvheb-h,#652d91,#ffffff,,rectangle-rounded-corner,,8641,HEAG Mobilo
-rmv-heag-bus,K,,5-rmvheb-k,#1074bc,#ffffff,,rectangle-rounded-corner,,8641,HEAG Mobilo
-rmv-heag-bus,L,,5-rmvheb-l,#e984b6,#ffffff,,rectangle-rounded-corner,,8641,HEAG Mobilo
-rmv-heag-bus,M1,,,#952d77,#ffffff,,rectangle-rounded-corner,,8641,HEAG Mobilo
-rmv-heag-bus,M2,,,#952d77,#ffffff,,rectangle-rounded-corner,,8641,HEAG Mobilo
-rmv-heag-bus,M3,,,#952d77,#ffffff,,rectangle-rounded-corner,,8641,HEAG Mobilo
-rmv-heag-bus,N,,5-rmvheb-n,#9f1960,#ffffff,,rectangle-rounded-corner,,8641,HEAG Mobilo
-rmv-heag-bus,O,,5-rmvheb-o,#9f1960,#ffffff,,rectangle-rounded-corner,,8641,HEAG Mobilo
-rmv-heag-bus,P,,5-rmv289-p,#f7931d,#ffffff,,rectangle-rounded-corner,,8641,HEAG Mobilo
-rmv-heag-bus,PE,,5-rmv289-pe,#f7931d,#ffffff,,rectangle-rounded-corner,,8641,HEAG Mobilo
-rmv-heag-bus,R,,5-rmvheb-r,#3ab54a,#ffffff,,rectangle-rounded-corner,,8641,HEAG Mobilo
-rmv-heag-bus,WE1,,5-rmv289-we1,#63708c,#ffffff,,rectangle-rounded-corner,,8641,HEAG Mobilo
-rmv-heag-bus,WE2,,5-rmv289-we2,#63708c,#ffffff,,rectangle-rounded-corner,,8641,HEAG Mobilo
-rmv-heag-bus,WE3,,5-rmv289-we3,#f15929,#ffffff,,rectangle-rounded-corner,,8641,HEAG Mobilo
-rmv-heag-bus,WE4,,5-rmv289-we4,#f15929,#ffffff,,rectangle-rounded-corner,,8641,HEAG Mobilo
-rmv-heag-bus,WX,,5-rmvheb-wx,#fbb03f,#ffffff,,rectangle-rounded-corner,,8641,HEAG Mobilo
+rmv-friedagass,362,,,#ffffff,#8fc742,,rectangle,,8739,Frieda Gass
+rmv-friedagass,363,,,#ffffff,#005cab,,rectangle,,8739,Frieda Gass
+rmv-friedagass,374,,,#ffffff,#2e3092,,rectangle,,8739,Frieda Gass
+rmv-friedagass,391,,,#ffffff,#2e3092,,rectangle,,8739,Frieda Gass
+rmv-friedagass,393,,,#ffffff,#89191c,,rectangle,,8739,Frieda Gass
+rmv-friedagass,591,,,#ffffff,#388e5d,,rectangle,,8739,Frieda Gass
+rmv-heag-bus,A,,5-rmvheb-a,#a97b50,#ffffff,,rectangle-rounded-corner,,8660,HEAG mobiBus GmbH + Co. KG
+rmv-heag-bus,AH,,5-rmvheb-ah,#603711,#ffffff,,rectangle-rounded-corner,,8660,HEAG mobiBus GmbH + Co. KG
+rmv-heag-bus,AIR,,5-rmvheb-air,#3f9199,#ffffff,,rectangle-rounded-corner,,8660,HEAG mobiBus GmbH + Co. KG
+rmv-heag-bus,BE1,,5-rmv289-be1,#2e3092,#ffffff,,rectangle-rounded-corner,,8660,HEAG mobiBus GmbH + Co. KG
+rmv-heag-bus,DG,,,#a87c51,#ffffff,,rectangle-rounded-corner,,8660,HEAG mobiBus GmbH + Co. KG
+rmv-heag-bus,EB,,5-rmv289-eb,#8bc63e,#ffffff,,rectangle-rounded-corner,,8660,HEAG mobiBus GmbH + Co. KG
+rmv-heag-bus,F,,5-rmvheb-f,#be1d2c,#ffffff,,rectangle-rounded-corner,,8660,HEAG mobiBus GmbH + Co. KG
+rmv-heag-bus,FM,,5-rmvheb-fm,#be1d2c,#ffffff,,rectangle-rounded-corner,,8660,HEAG mobiBus GmbH + Co. KG
+rmv-heag-bus,G,,5-rmvheb-g,#fbb03f,#ffffff,,rectangle-rounded-corner,,8660,HEAG mobiBus GmbH + Co. KG
+rmv-heag-bus,H,,5-rmvheb-h,#652d91,#ffffff,,rectangle-rounded-corner,,8660,HEAG mobiBus GmbH + Co. KG
+rmv-heag-bus,K,,5-rmvheb-k,#1074bc,#ffffff,,rectangle-rounded-corner,,8660,HEAG mobiBus GmbH + Co. KG
+rmv-heag-bus,L,,5-rmvheb-l,#e984b6,#ffffff,,rectangle-rounded-corner,,8660,HEAG mobiBus GmbH + Co. KG
+rmv-heag-bus,M1,,,#952d77,#ffffff,,rectangle-rounded-corner,,8660,HEAG mobiBus GmbH + Co. KG
+rmv-heag-bus,M2,,,#952d77,#ffffff,,rectangle-rounded-corner,,8660,HEAG mobiBus GmbH + Co. KG
+rmv-heag-bus,M3,,,#952d77,#ffffff,,rectangle-rounded-corner,,8660,HEAG mobiBus GmbH + Co. KG
+rmv-heag-bus,N,,5-rmvheb-n,#9f1960,#ffffff,,rectangle-rounded-corner,,8660,HEAG mobiBus GmbH + Co. KG
+rmv-heag-bus,O,,5-rmvheb-o,#9f1960,#ffffff,,rectangle-rounded-corner,,8660,HEAG mobiBus GmbH + Co. KG
+rmv-heag-bus,P,,5-rmv289-p,#f7931d,#ffffff,,rectangle-rounded-corner,,8660,HEAG mobiBus GmbH + Co. KG
+rmv-heag-bus,PE,,5-rmv289-pe,#f7931d,#ffffff,,rectangle-rounded-corner,,8660,HEAG mobiBus GmbH + Co. KG
+rmv-heag-bus,R,,5-rmvheb-r,#3ab54a,#ffffff,,rectangle-rounded-corner,,8660,HEAG mobiBus GmbH + Co. KG
+rmv-heag-bus,WE1,,5-rmv289-we1,#63708c,#ffffff,,rectangle-rounded-corner,,8660,HEAG mobiBus GmbH + Co. KG
+rmv-heag-bus,WE2,,5-rmv289-we2,#63708c,#ffffff,,rectangle-rounded-corner,,8660,HEAG mobiBus GmbH + Co. KG
+rmv-heag-bus,WE3,,5-rmv289-we3,#f15929,#ffffff,,rectangle-rounded-corner,,8660,HEAG mobiBus GmbH + Co. KG
+rmv-heag-bus,WE4,,5-rmv289-we4,#f15929,#ffffff,,rectangle-rounded-corner,,8660,HEAG mobiBus GmbH + Co. KG
+rmv-heag-bus,WX,,5-rmvheb-wx,#fbb03f,#ffffff,,rectangle-rounded-corner,,8660,HEAG mobiBus GmbH + Co. KG
 rmv-heag-tram,1,,8-rmvhtr-1,#f77893,#ffffff,,pill,,8641,HEAG Mobilo
 rmv-heag-tram,2,,8-rmvhtr-2,#00ab4f,#ffffff,,pill,,8641,HEAG Mobilo
 rmv-heag-tram,3,,8-rmvhtr-3,#ffbe3c,#ffffff,,pill,,8641,HEAG Mobilo
@@ -3560,6 +3570,7 @@ rmv-mitbus,14,,,#009164,#ffffff,,rectangle-rounded-corner,,15242,MITBUS Gießen
 rmv-mitbus,15,,,#1fa56b,#ffffff,,rectangle-rounded-corner,,15242,MITBUS Gießen
 rmv-mitbus,17,,,#0f9b5a,#ffffff,,rectangle-rounded-corner,,15242,MITBUS Gießen
 rmv-mitbus,18,,,#655097,#ffffff,,rectangle-rounded-corner,,15242,MITBUS Gießen
+rmv-mitbus,800,,,#ffffff,#f05b72,,rectangle,,15242,MITBUS Gießen
 rmv-mitbus,801,,,#808080,#ffffff,,rectangle-rounded-corner,,15242,MITBUS Gießen
 rmv-mitbus,802,,,#808080,#ffffff,,rectangle-rounded-corner,,15242,MITBUS Gießen
 rmv-mitbus,N Saturn,,,#c81d25,#ffffff,,rectangle-rounded-corner,,15242,MITBUS Gießen
@@ -3599,6 +3610,12 @@ rmv-mm-tram,51,,8-rmvmmt-51,#4a4a49,#ffffff,,rectangle,,14207,Mainzer Mobilität
 rmv-mm-tram,52,,8-rmvmmt-52,#7c7b7b,#ffffff,,rectangle,,14207,Mainzer Mobilität
 rmv-mm-tram,53,,8-rmvmmt-53,#646363,#ffffff,,rectangle,,14207,Mainzer Mobilität
 rmv-mm-tram,59,,8-rmvmmt-59,#929292,#ffffff,,rectangle,,14207,Mainzer Mobilität
+rmv-sw-nauheim,FB-11,,,#ffffff,#c7c4e2,,rectangle,,8696,Stadtwerke Bad Nauheim
+rmv-sw-nauheim,FB-12,,,#ffffff,#005cab,,rectangle,,8696,Stadtwerke Bad Nauheim
+rmv-sw-nauheim,FB-14,,,#ffffff,#a78b6b,,rectangle,,8696,Stadtwerke Bad Nauheim
+rmv-sw-nauheim,FB-15,,,#ffffff,#9e76b4,,rectangle,,8696,Stadtwerke Bad Nauheim
+rmv-transdev,365,,,#ffffff,#f7abad,,rectangle,,8672,Transdev Rhein-Main
+rmv-transsev,551,,,#ffffff,#ed1c24,,rectangle,,8672,Transdev Rhein-Main
 rmv-vgf-tram,11,,8-rmv254-11,#fec10c,#ffffff,,pill,,8639,Stadtwerke Verkehrsgesellschaft Frankfurt
 rmv-vgf-tram,12,,8-rmv254-12,#c64a1a,#ffffff,,pill,,8639,Stadtwerke Verkehrsgesellschaft Frankfurt
 rmv-vgf-tram,14,,8-rmv254-14,#f05a22,#ffffff,,pill,,8639,Stadtwerke Verkehrsgesellschaft Frankfurt
@@ -3617,6 +3634,126 @@ rmv-vgf-ubahn,U6,,7-rmv255-6,#0082ca,#ffffff,,pill,,8639,Stadtwerke Verkehrsgese
 rmv-vgf-ubahn,U7,,7-rmv255-7,#f19e2d,#ffffff,,pill,,8639,Stadtwerke Verkehrsgesellschaft Frankfurt
 rmv-vgf-ubahn,U8,,7-rmv255-8,#ca7fbe,#ffffff,,pill,,8639,Stadtwerke Verkehrsgesellschaft Frankfurt
 rmv-vgf-ubahn,U9,,7-rmv255-9,#ffd939,#2c2e35,#2c2e35,pill,,8639,Stadtwerke Verkehrsgesellschaft Frankfurt
+rmv-vgg-giessen,372,,,#ffffff,#5f588a,,rectangle,,8756,Verkehrsgesellschaft Gießen mbH
+rmv-vgg-giessen,373,,,#ffffff,#000000,,rectangle,,8756,Verkehrsgesellschaft Gießen mbH
+rmv-vgg-giessen,375,,,#ffffff,#f05b72,,rectangle,,8756,Verkehrsgesellschaft Gießen mbH
+rmv-vgg-giessen,376,,,#ffffff,#54a275,,rectangle,,8756,Verkehrsgesellschaft Gießen mbH
+rmv-vgg-giessen,377,,,#ffffff,#0072bc,,rectangle,,8756,Verkehrsgesellschaft Gießen mbH
+rmv-vgo,FB-1,,,#ffffff,#ed1c24,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-2,,,#ffffff,#0095da,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-3,,,#ffffff,#a36350,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-3E,,,#ffffff,#a36350,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-20,,,#ffffff,#f6adcd,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-21,,,#ffffff,#67516a,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-22,,,#ffffff,#c3d934,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-23,,,#ffffff,#ffcb04,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-24,,,#ffffff,#ed1c24,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-25,,,#ffffff,#55c5d0,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-26,,,#ffffff,#3b8476,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-32,,,#ffffff,#ffcb04,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-33,,,#ffffff,#9bd3ae,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-34,,,#ffffff,#a36350,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-35,,,#ffffff,#00aeef,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-36,,,#ffffff,#ec008c,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-40,,,#ffffff,#f5821f,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-41,,,#ffffff,#00aeef,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-42,,,#ffffff,#9e76b4,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-43,,,#ffffff,#388e5e,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-44,,,#ffffff,#8fc742,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-45,,,#ffffff,#9bd3ae,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-48,,,#ffffff,#a54786,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-49,,,#ffffff,#46a5af,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-51,,,#ffffff,#d063a5,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-52,,,#ffffff,#f5821f,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-53,,,#ffffff,#3e969e,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-54,,,#ffffff,#2e3092,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-55,,,#ffffff,#f6adcd,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-56,,,#ffffff,#ffcb04,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-57,,,#ffffff,#00a650,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-58,,,#ffffff,#9bd3ae,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-70,,,#ffffff,#939598,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-71,,,#ffffff,#8dd8f8,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-72,,,#ffffff,#00a650,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-73,,,#ffffff,#9b95c9,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-74,,,#ffffff,#a54786,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-75,,,#ffffff,#adbc72,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-76,,,#ffffff,#a36350,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-80,,,#ffffff,#f5821f,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-81,,,#ffffff,#46a5af,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-82,,,#ffffff,#ffcb04,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-83,,,#ffffff,#8dd8f8,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-84,,,#ffffff,#ed1c24,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-85,,,#ffffff,#0095da,,rectangle,,8766,VGO Friedberg
+rmv-vgo,FB-86,,,#ffffff,#388e5d,,rectangle,,8766,VGO Friedberg
+rmv-vgo,GI-21,,,#ffffff,#079659,,rectangle,,8689,VGO Gießen
+rmv-vgo,GI-22,,,#ffffff,#a6ce38,,rectangle,,8689,VGO Gießen
+rmv-vgo,GI-25,,,#ffffff,#ce8a13,,rectangle,,8689,VGO Gießen
+rmv-vgo,GI-26,,,#ffffff,#89191c,,rectangle,,8689,VGO Gießen
+rmv-vgo,GI-27,,,#ffffff,#b3aa6e,,rectangle,,8689,VGO Gießen
+rmv-vgo,GI-28,,,#ffffff,#d063a5,,rectangle,,8689,VGO Gießen
+rmv-vgo,GI-32,,,#ffffff,#ee93be,,rectangle,,8689,VGO Gießen
+rmv-vgo,GI-35,,,#ffffff,#ed1c24,,rectangle,,8689,VGO Gießen
+rmv-vgo,GI-37,,,#ffffff,#f5821f,,rectangle,,8689,VGO Gießen
+rmv-vgo,GI-38,,,#ffffff,#a3238e,,rectangle,,13456,Stadt Pohlheim
+rmv-vgo,GI-41,,,#ffffff,#2f2d8b,,rectangle,,8689,VGO Gießen
+rmv-vgo,GI-42,,,#ffffff,#f59229,,rectangle,,8689,VGO Gießen
+rmv-vgo,GI-43,,,#ffffff,#00aeef,,rectangle,,8689,VGO Gießen
+rmv-vgo,GI-44,,,#ffffff,#ba2763,,rectangle,,8689,VGO Gießen
+rmv-vgo,GI-51,,,#ffffff,#942977,,rectangle,,8689,VGO Gießen
+rmv-vgo,GI-52,,,#ffffff,#36bebb,,rectangle,,8689,VGO Gießen
+rmv-vgo,GI-55,,,#ffffff,#00a650,,rectangle,,8689,VGO Gießen
+rmv-vgo,GI-60,,,#ffffff,#c3d934,,rectangle,,8689,VGO Gießen
+rmv-vgo,GI-61,,,#ffffff,#ed1c24,,rectangle,,8689,VGO Gießen
+rmv-vgo,GI-62,,,#ffffff,#c657a0,,rectangle,,8689,VGO Gießen
+rmv-vgo,GI-63,,,#ffffff,#89191c,,rectangle,,8689,VGO Gießen
+rmv-vgo,GI-64,,,#ffffff,#55c5d0,,rectangle,,8689,VGO Gießen
+rmv-vgo,GI-73,,,#ffffff,#231f20,,rectangle,,8689,VGO Gießen
+rmv-vgo,GI-74,,,#ffffff,#f05b72,,rectangle,,8689,VGO Gießen
+rmv-vgo,GI-75,,,#ffffff,#00a650,,rectangle,,8689,VGO Gießen
+rmv-vgo,GI-77,,,#ffffff,#104ba0,,rectangle,,8689,VGO Gießen
+rmv-vgo,GI-78,,,#ffffff,#a6228e,,rectangle,,8689,VGO Gießen
+rmv-vgo,GI-79,,,#ffffff,#f5821f,,rectangle,,8689,VGO Gießen
+rmv-vgo,VB-11,,,#ffffff,#d93a2b,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-12,,,#ffffff,#2e3092,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-13,,,#ffffff,#388e5d,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-15,,,#ffffff,#3e969e,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-16,,,#ffffff,#f5821f,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-21,,,#ffffff,#00a650,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-22,,,#ffffff,#3e969e,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-24,,,#ffffff,#d063a5,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-26,,,#ffffff,#7570b3,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-28,,,#ffffff,#a1ad69,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-38,,,#ffffff,#231f20,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-45,,,#ffffff,#2e3092,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-46,,,#ffffff,#404041,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-47,,,#ffffff,#ed1c24,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-48,,,#ffffff,#ca6d39,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-50,,,#ffffff,#ed1c24,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-51,,,#ffffff,#7570b3,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-52,,,#ffffff,#3e969e,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-53,,,#ffffff,#388e5d,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-54,,,#ffffff,#8dd8f8,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-55,,,#ffffff,#f5821f,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-57,,,#ffffff,#ed1c24,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-60,,,#ffffff,#0095da,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-61,,,#ffffff,#cb90ab,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-65,,,#ffffff,#a25642,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-71,,,#ffffff,#f5821f,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-72,,,#ffffff,#d37f9a,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-75,,,#ffffff,#ed1c24,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-76,,,#ffffff,#00a650,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-77,,,#ffffff,#2e3092,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-78,,,#ffffff,#8dd8f8,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-79,,,#ffffff,#cb90ab,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-90,,,#ffffff,#a3238e,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-91,,,#ffffff,#8dd8f8,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-92,,,#ffffff,#ffcb04,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-93,,,#ffffff,#a3238e,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-94,,,#ffffff,#96915b,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-95,,,#ffffff,#d37f9a,,rectangle,,8748,VGO Alsfeld
+rmv-vgo,VB-96,,,#ffffff,#3b8476,,rectangle,,8748,VGO Alsfeld
+rmv-wefra,378,,,#ffffff,#85c4d0,,rectangle,,9257,WEFRA-Bus GbR
+rmv-wefra,379,,,#ffffff,#85c4d0,,rectangle,,9257,WEFRA-Bus GbR
 roehnenergie-bus,AST 1,roehnenergie-bus,,#47b375,#ffffff,,pill,,8738,RhönEnergie Bus GmbH
 roehnenergie-bus,AST 2,roehnenergie-bus,,#47b375,#ffffff,,pill,,8738,RhönEnergie Bus GmbH
 roehnenergie-bus,AST 3,roehnenergie-bus,,#47b375,#ffffff,,pill,,8738,RhönEnergie Bus GmbH
