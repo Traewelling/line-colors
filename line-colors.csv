@@ -3547,6 +3547,28 @@ rmv-hsb-bus,10,,5-rmv399-10,#ffffff,#000000,#015aaa,rectangle-rounded-corner,,86
 rmv-hsb-bus,11,,5-rmv399-11,#ffffff,#000000,#77b6e4,rectangle-rounded-corner,,8675,Hanauer Straßenbahn GmbH
 rmv-hsb-bus,12,,5-rmv399-12,#ffffff,#000000,#f390b3,rectangle-rounded-corner,,8675,Hanauer Straßenbahn GmbH
 rmv-hsb-bus,20,,5-rmv399-20,#ffffff,#000000,#b00d1d,rectangle-rounded-corner,,8675,Hanauer Straßenbahn GmbH
+rmv-marburg,1,,,#c62828,#ffffff,,rectangle,,,Stadtwerke Marburg GmbH
+rmv-marburg,2,,,#1565c0,#ffffff,,rectangle,,,Stadtwerke Marburg GmbH
+rmv-marburg,3,,,#2e7d32,#ffffff,,rectangle,,,Stadtwerke Marburg GmbH
+rmv-marburg,4,,,#ef6c00,#ffffff,,rectangle,,,Stadtwerke Marburg GmbH
+rmv-marburg,5,,,#6a1b9a,#ffffff,,rectangle,,,Stadtwerke Marburg GmbH
+rmv-marburg,6,,,#00838f,#ffffff,,rectangle,,,Stadtwerke Marburg GmbH
+rmv-marburg,7,,,#ad1457,#ffffff,,rectangle,,,Stadtwerke Marburg GmbH
+rmv-marburg,8,,,#546e7a,#ffffff,,rectangle,,,Stadtwerke Marburg GmbH
+rmv-marburg,9,,,#8e24aa,#ffffff,,rectangle,,,Stadtwerke Marburg GmbH
+rmv-marburg,10,,,#0288d1,#ffffff,,rectangle,,,Stadtwerke Marburg GmbH
+rmv-marburg,11,,,#43a047,#ffffff,,rectangle,,,Stadtwerke Marburg GmbH
+rmv-marburg,12,,,#fbc02d,#000000,,rectangle,,,Stadtwerke Marburg GmbH
+rmv-marburg,13,,,#3949ab,#ffffff,,rectangle,,,Stadtwerke Marburg GmbH
+rmv-marburg,14,,,#5d4037,#ffffff,,rectangle,,,Stadtwerke Marburg GmbH
+rmv-marburg,15,,,#00897b,#ffffff,,rectangle,,,Stadtwerke Marburg GmbH
+rmv-marburg,16,,,#d84315,#ffffff,,rectangle,,,Stadtwerke Marburg GmbH
+rmv-marburg,17,,,#00695c,#ffffff,,rectangle,,,Stadtwerke Marburg GmbH
+rmv-marburg,18,,,#607d8b,#ffffff,,rectangle,,,Stadtwerke Marburg GmbH
+rmv-marburg,19,,,#7b1fa2,#ffffff,,rectangle,,,Stadtwerke Marburg GmbH
+rmv-marburg,20,,,#e64a19,#ffffff,,rectangle,,,Stadtwerke Marburg GmbH
+rmv-marburg,22,,,#283593,#ffffff,,rectangle,,,Stadtwerke Marburg GmbH
+rmv-marburg,27,,,#c2185b,#ffffff,,rectangle,,,Stadtwerke Marburg GmbH
 rmv-mitbus,1,,,#c81d25,#ffffff,,rectangle-rounded-corner,,15242,MITBUS Gießen
 rmv-mitbus,2,,,#026a3e,#ffffff,,rectangle-rounded-corner,,15242,MITBUS Gießen
 rmv-mitbus,3,,,#0081c6,#ffffff,,rectangle-rounded-corner,,15242,MITBUS Gießen
