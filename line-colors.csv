@@ -875,7 +875,6 @@ hans,RE27,hanseatische-eisenbahn-gmbh,re27,#399fdf,#ffffff,,rectangle,,10927,Han
 hlb,RB21,hlb-hessenbahn-gmbh,hlb-rb21,#007ec5,#ffffff,,rectangle-rounded-corner,,11046,Hessische Landesbahn GmbH
 hlb,RB29,hlb-hessenbahn-gmbh,hlb-rb29,#c77db4,#ffffff,,rectangle-rounded-corner,,11046,Hessische Landesbahn GmbH
 hlb,RB37,hlb-hessenbahn-gmbh,hlb-rb37,#970c7e,#ffffff,,rectangle-rounded-corner,,11046,Hessische Landesbahn GmbH
-hlb,RE40,hlb-hessenbahn-gmbh,hlb-re40,#e30513,#ffffff,,pill,,11046,Hessische Landesbahn GmbH
 hlb,RB40,hlb-hessenbahn-gmbh,hlb-rb40,#970c7e,#ffffff,,rectangle-rounded-corner,,11046,Hessische Landesbahn GmbH
 hlb,RB41,hlb-hessenbahn-gmbh,hlb-rb41,#970c7e,#ffffff,,rectangle-rounded-corner,,11046,Hessische Landesbahn GmbH
 hlb,RB42,hlb-hessenbahn-gmbh,hlb-rb42,#951b81,#ffffff,,pill,,11046,Hessische Landesbahn GmbH
@@ -890,8 +889,9 @@ hlb,RB61,hlb-hessenbahn-gmbh,hlb-rb61,#2175bb,#ffffff,,rectangle-rounded-corner,
 hlb,RB75,hlb-hessenbahn-gmbh,hlb-rb75,#2175bb,#ffffff,,rectangle-rounded-corner,,11046,Hessische Landesbahn GmbH
 hlb,RB90,hlb-hessenbahn-gmbh,hlb-rb90,#90268f,#ffffff,,rectangle-rounded-corner,,11046,Hessische Landesbahn GmbH
 hlb,RE9,hlb-hessenbahn-gmbh,hlb-re9,#e3a02e,#ffffff,,rectangle-rounded-corner,,11046,Hessische Landesbahn GmbH
-hlb,RE59,hlb-hessenbahn-gmbh,hlb-re59,#970c7e,#ffffff,,rectangle-rounded-corner,,11046,Hessische Landesbahn GmbH
 hlb,RE24,hlb-hessenbahn-gmbh,hlb-re24,#007ec5,#ffffff,,rectangle-rounded-corner,,11046,Hessische Landesbahn GmbH
+hlb,RE40,hlb-hessenbahn-gmbh,hlb-re40,#e30513,#ffffff,,pill,,11046,Hessische Landesbahn GmbH
+hlb,RE59,hlb-hessenbahn-gmbh,hlb-re59,#970c7e,#ffffff,,rectangle-rounded-corner,,11046,Hessische Landesbahn GmbH
 hlb,RE98,hlb-hessenbahn-gmbh,hlb-re98,#e3a02e,#ffffff,,rectangle-rounded-corner,,11046,Hessische Landesbahn GmbH
 hlb,RE99,hlb-hessenbahn-gmbh,hlb-re99,#e3a02e,#ffffff,,rectangle-rounded-corner,,11046,Hessische Landesbahn GmbH
 hnv-db-bus,602,,,#ffffff,#d5b15f,,rectangle,,13517,Bus (Region)
