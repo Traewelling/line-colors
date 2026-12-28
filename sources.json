@@ -3647,6 +3647,34 @@
             "source": "https://assets.eu.ctfassets.net/h76myjvzsgnd/5KPMxhHde0uzbKKefpS2kI/cd736ab1ceef48ec33198c24088d371f/Linienplan_RhB.pdf"
         }
     },
+	{
+        "shortOperatorName": "rmv-alv",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Gesamtnetzplan Landkreis Gießen / Vogelsbergkreis / Wetteraukreis",
+                "source": "https://www.rmv.de/c/fileadmin/lno/vgo/Liniennetzplaene/VGO_GesamtLNP.pdf"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "rmv-db-bus",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Gesamtnetzplan Landkreis Gießen / Vogelsbergkreis / Wetteraukreis",
+                "source": "https://www.rmv.de/c/fileadmin/lno/vgo/Liniennetzplaene/VGO_GesamtLNP.pdf"
+            }
+        ]
+    },
     {
         "shortOperatorName": "rmv-db-sbahn",
         "contributors": [
@@ -3658,6 +3686,20 @@
             {
                 "name": "RMV-Schnellbahnplan",
                 "source": "https://www.rmv.de/c/fileadmin/documents/PDFs/_RMV_DE/Linien_und_Netze/Liniennetzplaene/RMV-Schnellbahnplan.pdf"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "rmv-erletz",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Gesamtnetzplan Landkreis Gießen / Vogelsbergkreis / Wetteraukreis",
+                "source": "https://www.rmv.de/c/fileadmin/lno/vgo/Liniennetzplaene/VGO_GesamtLNP.pdf"
             }
         ]
     },
@@ -3676,6 +3718,20 @@
             {
                 "name": "ESWE Netzplan Nacht",
                 "source": "https://eswe-wiesbaden.nahverkehrsdaten.com/download/ESWE_SLNP-Nacht_2023.pdf"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "rmv-friedagass",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Gesamtnetzplan Landkreis Gießen / Vogelsbergkreis / Wetteraukreis",
+                "source": "https://www.rmv.de/c/fileadmin/lno/vgo/Liniennetzplaene/VGO_GesamtLNP.pdf"
             }
         ]
     },
@@ -3726,12 +3782,19 @@
         "contributors": [
             {
                 "github": "jbrown2402-create"
+            },
+			{
+                "github": "wittighausen"
             }
         ],
         "sources": [
             {
                 "name": "MIT.BUS Liniennetzplan",
                 "source": "https://www.stadtwerke-giessen.de/fileadmin/user_upload/Bilder_und_PDF_s/Nahverkehr/Downloads/Liniennetzplan_und_Umgebungsplan/2026-12-13_MIT.BUS_Liniennetzplan_2027_A4.pdf"
+            },
+			{
+                "name": "Gesamtnetzplan Landkreis Gießen / Vogelsbergkreis / Wetteraukreis",
+                "source": "https://www.rmv.de/c/fileadmin/lno/vgo/Liniennetzplaene/VGO_GesamtLNP.pdf"
             }
         ]
     }, 
@@ -3763,6 +3826,34 @@
             }
 		]
 	},
+	{
+        "shortOperatorName": "rmv-sw-nauheim",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Gesamtnetzplan Landkreis Gießen / Vogelsbergkreis / Wetteraukreis",
+                "source": "https://www.rmv.de/c/fileadmin/lno/vgo/Liniennetzplaene/VGO_GesamtLNP.pdf"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "rmv-transdev",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Gesamtnetzplan Landkreis Gießen / Vogelsbergkreis / Wetteraukreis",
+                "source": "https://www.rmv.de/c/fileadmin/lno/vgo/Liniennetzplaene/VGO_GesamtLNP.pdf"
+            }
+        ]
+    },
     {
         "shortOperatorName": "rmv-vgf-tram",
         "contributors": [
@@ -3788,6 +3879,48 @@
             {
                 "name": "RMV-Schnellbahnplan",
                 "source": "https://www.rmv.de/c/fileadmin/documents/PDFs/_RMV_DE/Linien_und_Netze/Liniennetzplaene/RMV-Schnellbahnplan.pdf"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "rmv-vgg-giessen",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Gesamtnetzplan Landkreis Gießen / Vogelsbergkreis / Wetteraukreis",
+                "source": "https://www.rmv.de/c/fileadmin/lno/vgo/Liniennetzplaene/VGO_GesamtLNP.pdf"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "rmv-vgo",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Gesamtnetzplan Landkreis Gießen / Vogelsbergkreis / Wetteraukreis",
+                "source": "https://www.rmv.de/c/fileadmin/lno/vgo/Liniennetzplaene/VGO_GesamtLNP.pdf"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "rmv-wefra",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Gesamtnetzplan Landkreis Gießen / Vogelsbergkreis / Wetteraukreis",
+                "source": "https://www.rmv.de/c/fileadmin/lno/vgo/Liniennetzplaene/VGO_GesamtLNP.pdf"
             }
         ]
     },
