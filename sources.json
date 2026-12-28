@@ -3791,6 +3791,20 @@
             }
         ]
     },
+	{
+    "shortOperatorName": "rmv-vldw",
+    "contributors": [
+      {
+        "github": "jbrown2402-create"
+      }
+    ],
+    "sources": [
+      {
+        "name": "RMV VLDW",
+        "source": "https://www.rmv.de/c/de/start/vldw"
+      }
+    ]
+  },
     {
         "shortOperatorName": "regio-s-bahn-donau-iller",
         "contributors": [
