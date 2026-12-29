@@ -1,18 +1,18 @@
 shortOperatorName,lineName,backgroundColor,textColor,borderColor,shape,wikidataQid,GTFSAgencyID,GTFSAgencyName
-uestra,1,#ffffff,#2c2e35,#ff2e3e,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
-uestra,2,#ffffff,#2c2e35,#ff2e3e,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
-uestra,3,#ffffff,#2c2e35,#0073c0,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
-uestra,4,#ffffff,#2c2e35,#ffac2e,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
-uestra,5,#ffffff,#2c2e35,#ffac2e,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
-uestra,6,#ffffff,#2c2e35,#ffac2e,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
-uestra,7,#ffffff,#2c2e35,#0073c0,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
-uestra,8,#ffffff,#2c2e35,#ff2e3e,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
-uestra,9,#ffffff,#2c2e35,#0073c0,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
-uestra,10,#ffffff,#2c2e35,#6dc248,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
-uestra,11,#ffffff,#2c2e35,#ffac2e,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
-uestra,12,#ffffff,#2c2e35,#6dc248,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
-uestra,13,#ffffff,#2c2e35,#0073c0,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
-uestra,17,#ffffff,#2c2e35,#6dc248,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
+uestra,1,#e01d23,#fdfeff,,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
+uestra,2,#e01d23,#fdfeff,,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
+uestra,3,#63cdf6,#073562,,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
+uestra,4,#fecb28,#073562,,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
+uestra,5,#fecb28,#073562,,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
+uestra,6,#fecb28,#073562,,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
+uestra,7,#63cdf6,#073562,,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
+uestra,8,#e01d23,#fdfeff,,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
+uestra,9,#63cdf6,#073562,,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
+uestra,10,#a2ce59,#073562,,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
+uestra,11,#fecb28,#073562,,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
+uestra,12,#a2ce59,#073562,,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
+uestra,13,#63cdf6,#073562,,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
+uestra,17,#a2ce59,#073562,,rectangle,,554,üstra Hannoversche Verkehrsbetriebe AG
 uestra,100,#ffffff,#2c2e35,#fb3199,pill,,554,üstra Hannoversche Verkehrsbetriebe AG
 uestra,120,#ffffff,#2c2e35,#ff9027,pill,,554,üstra Hannoversche Verkehrsbetriebe AG
 uestra,121,#ffffff,#2c2e35,#95cc45,pill,,554,üstra Hannoversche Verkehrsbetriebe AG
@@ -243,6 +243,9 @@ vrb-kvg,873,#ffffff,#f9a61b,,rectangle,,546,Kraftverkehrsgesellschaft mbH Brauns
 vrb-kvg,874,#ffffff,#eb106e,,rectangle,,546,Kraftverkehrsgesellschaft mbH Braunschweig
 vrb-kvg,875,#ffffff,#9d005e,,rectangle,,546,Kraftverkehrsgesellschaft mbH Braunschweig
 vrb-kvg,879,#ffffff,#ec1f25,,rectangle,,546,Kraftverkehrsgesellschaft mbH Braunschweig
+vrb-rbs,730,#66ccff,#ffffff,,rectangle,,3025,Reisebüro Schmidt
+vrb-rbs,731,#ff0000,#ffffff,,rectangle,,3025,Reisebüro Schmidt
+vrb-rbs,740,#00cc00,#ffffff,,rectangle,,3025,Reisebüro Schmidt
 vrb-sbgs,801,#f6941f,#ffffff,#ffffff,circle,,548,Stadtbus Goslar GmbH
 vrb-sbgs,802,#a13f98,#ffffff,#ffffff,circle,,548,Stadtbus Goslar GmbH
 vrb-sbgs,803,#05a0dc,#ffffff,#ffffff,circle,,548,Stadtbus Goslar GmbH

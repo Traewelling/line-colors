@@ -1,4 +1,32 @@
 [
+	{
+        "shortOperatorName": "abellio-md",
+        "contributors": [
+            {
+                "github": "hosekobold50"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Abellio Liniennetzplan 2024",
+                "source": "https://de.wikipedia.org/wiki/Abellio_Rail_Mitteldeutschland#/media/Datei:Netzplan_Saale-Th%C3%BCringen-S%C3%BCdharz_V2024.2.png"
+            }
+        ]
+	},
+	{
+        "shortOperatorName": "afo",
+        "contributors": [
+            {
+                "github": "sahrawismus"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Lignes régulières",
+                "source": "https://www.alpbus-mobilites.fr/transport-regulier/lignes-regulieres"
+            }
+        ]
+    },
     {
         "shortOperatorName": "agilis",
         "contributors": [
@@ -75,6 +103,20 @@
         ]
     },
     {
+        "shortOperatorName": "bentheimer-eisenbahn",
+        "contributors": [
+            {
+                "github": "KiloBravoBFE"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Bentheimer Eisenbahn Liniennetz",
+                "source": "https://www.be-mobil.de/wp-content/uploads/2021/12/be_liniennetz_72dpi.jpg"
+            }
+        ]
+    },
+    {
         "shortOperatorName": "bob",
         "contributors": [
             {
@@ -83,8 +125,8 @@
         ],
         "sources": [
             {
-                "name": "Liniennetzkarte Regionalverkehr 2026",
-                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_16-11-2025_barrierefrei.pdf"
+                "name": "Liniennetzkarte Regionalverkehr 2027",
+                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_25-11-2026_barrierefrei.pdf"
             }
         ]
     },
@@ -409,6 +451,20 @@
         ]
     },
     {
+        "shortOperatorName": "cantus",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "cantus Fahrpläne, Tarifauskunft und Beförderungsbedingungen (Gut zu wissen)",
+                "source": "https://www.cantus-bahn.de/fahrgastinformation/fahrplaene-und-tarife#c45"
+            }
+        ]
+    },
+    {
         "shortOperatorName": "ceske-drahy",
         "contributors": [
             {
@@ -485,7 +541,7 @@
         "sources": [
             {
                 "name": "Liniennetzplan bwegt",
-                "source": "https://www.bwegt.de/fileadmin/assets/www.bwegt.de/0000_v2/c_PDFs/Karten/bwegt_Liniennetzplan_Regionalverkehr_BW_08.12.2023_barrierefrei.pdf"
+                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_25-11-2026_barrierefrei.pdf"
             },
             {
                 "name": "Liniennetzplan Rheinland-Pfalz",
@@ -546,7 +602,7 @@
             },
             {
                 "name": "Liniennetzplan bwegt",
-                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_16-11-2025_barrierefrei.pdf"
+                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_25-11-2026_barrierefrei.pdf"
             },
             {
                 "name": "RSNP 2026",
@@ -563,6 +619,20 @@
 			{
                 "name": "Liniennetzplan Rheinland-Pfalz gültig ab 14.12.2025",
                 "source": "https://www.zoepnv-sued.de/fileadmin/user_upload/Liniennetzplan_Rheinland-Pfalz_gueltig-ab-14-12-2025neu.pdf"
+            }
+        ]
+    },
+    {
+        "shortOperatorName": "db-regio-nord",
+        "contributors": [
+            {
+                "github": "KiloBravoBFE"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Liniennetzplan Nahverkehr Niedersachsen",
+                "source": "https://assets.static-bahn.de/dam/jcr:a0122e4f-6a7f-44aa-9f03-a822614c1408/streckenfahrplan-lnvg_niedersachsen_2025.2026-05-15-08-29-54.pdf"
             }
         ]
     },
@@ -610,6 +680,12 @@
             },
             {
                 "github": "SpielenmitLili"
+            },
+            {
+                "github": "moorjan"
+            },
+			{
+                "github": "hosekobold50"
             }
         ],
         "sources": [
@@ -628,6 +704,42 @@
             {
                 "name": "NASA Netzplan - Sachsen-Anhalt",
                 "source": "https://www.mein-takt.de/fileadmin/content/mein-takt/fahrplan/landesnetz/Liniennetzplan_Mein-Takt.pdf"
+            },
+			{
+                "name": "NASA Linienverzeichnis - Sachsen-Anhalt",
+                "source": "https://www.mein-takt.de/fileadmin/content/mein-takt/fahrplan/landesnetz/Linienverzeichnis_Mein-Takt.pdf"
+			},
+			{
+                "name": "Liniennetzplan Thürigen 2025",
+                "source": "https://assets.static-bahn.de/dam/jcr:cb3dfd17-0353-40e4-a743-68f46f24099e/Streckennetz_Thueringen2026.2025-12-22-15-45-22.pdf"
+            }
+        ]
+    },
+    {
+        "shortOperatorName": "db-regionetz-kurhessenbahn",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Liniennetzplan Kurhessenbahn",
+                "source": "https://assets.static-bahn.de/dam/jcr:b737f134-1813-418d-87a9-20738d930f0b/245174-325972.2022-12-12-08-23-18.pdf"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "db-regionetz-oberweisbacher-berg-schwarzatalb",
+        "contributors": [
+            {
+                "github": "hosekobold50"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Liniennetzplan Thürigen 2025",
+                "source": "https://assets.static-bahn.de/dam/jcr:cb3dfd17-0353-40e4-a743-68f46f24099e/Streckennetz_Thueringen2026.2025-12-22-15-45-22.pdf"
             }
         ]
     },
@@ -662,20 +774,6 @@
             {
                 "name": "Barrierefrei WFB-Streckenkarte 2022",
                 "source": "https://assets.static-bahn.de/dam/jcr:b2f152ae-ba8a-4454-9466-e4c713472de8/Barrierefrei-WFB-Streckenkarte_2022.pdf"
-            }
-        ]
-    },
-    {
-        "shortOperatorName": "db-sev-hamburg-berlin",
-        "contributors": [
-            {
-                "github": "wittighausen"
-            }
-        ],
-        "sources": [
-            {
-                "name": "Liniennetzplan Hamburg-Berlin Gesamtübersicht",
-                "source": "https://generalsanierung.db-ersatzverkehr.de/resource/blob/13364514/83211fdc304bf764638f4b26791529e4/Liniennetzplan-Hamburg-Berlin-Gesamtuebersicht-data.pdf"
             }
         ]
     },
@@ -1029,6 +1127,20 @@
         ]
     },
     {
+        "shortOperatorName": "enno",
+        "contributors": [
+            {
+                "github": "KiloBravoBFE"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Liniennetzplan Nahverkehr Niedersachsen",
+                "source": "https://assets.static-bahn.de/dam/jcr:a0122e4f-6a7f-44aa-9f03-a822614c1408/streckenfahrplan-lnvg_niedersachsen_2025.2026-05-15-08-29-54.pdf"
+            }
+        ]
+    },
+    {
         "shortOperatorName": "erfurter-bahn",
         "contributors": [
             {
@@ -1049,6 +1161,20 @@
         ]
     },
     {
+        "shortOperatorName": "erixx",
+        "contributors": [
+            {
+                "github": "KiloBravoBFE"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Liniennetzplan Nahverkehr Niedersachsen",
+                "source": "https://assets.static-bahn.de/dam/jcr:a0122e4f-6a7f-44aa-9f03-a822614c1408/streckenfahrplan-lnvg_niedersachsen_2025.2026-05-15-08-29-54.pdf"
+            }
+        ]
+    },
+    {
         "shortOperatorName": "arverio-bw",
         "contributors": [
             {
@@ -1056,16 +1182,19 @@
             },
             {
                 "github": "wittighausen"
+            },
+            {
+                "github": "Nagiphaaa"
             }
         ],
         "sources": [
             {
-                "name": "Go-Ahead BW Netzplan",
-                "source": "https://www.go-ahead-bw.de/fileadmin/user_upload/content/unterwegs/liniennetz/GABW_Netz_A4_220315_pr.pdf"
+                "name": "Arverio Baden-Württemberg Liniennetz",
+                "source": "https://www.arverio-bw.de/unterwegs-mit-arverio/fahrplaene"
             },
             {
-                "name": "Streckenfahrplan RE8/RB8 2025",
-                "source": "https://www.arverio-bw.de/fileadmin/user_upload/content/unterwegs/fahrplaene/ABW_24_StrFpl_RE8_RB8_2412-2506_web.pdf"
+                "name": "bwegt Liniennetzkarte Regionalverkehr ab 13.12.2026",
+                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_25-11-2026_barrierefrei.pdf"
             }
         ]
     },
@@ -1391,6 +1520,38 @@
             }
         ]
     },
+	{
+        "shortOperatorName": "hsb",
+        "contributors": [
+            {
+                "github": "hosekobold50"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Liniennetzplan Thürigen 2025",
+                "source": "https://assets.static-bahn.de/dam/jcr:cb3dfd17-0353-40e4-a743-68f46f24099e/Streckennetz_Thueringen2026.2025-12-22-15-45-22.pdf"
+            }
+        ]
+    },
+    {
+        "shortOperatorName": "hsl",
+        "contributors": [
+            {
+                "github": "hunam"
+            }
+        ],
+        "sources": [
+            {
+                "name": "HSL Reittiopas theme (Digitransit)",
+                "source": "https://github.com/HSLdevcom/digitransit-ui/blob/v3/sass/themes/hsl/_theme.scss"
+            },
+            {
+                "name": "HSL GTFS routes",
+                "source": "https://infopalvelut.storage.hsldev.com/gtfs/hsl.zip"
+            }
+        ]
+    },
     {
         "shortOperatorName": "hvv-akn",
         "contributors": [
@@ -1509,16 +1670,16 @@
         ]
     },
     {
-        "shortOperatorName": "infrago-gs-ha-w-k",
+        "shortOperatorName": "jac",
         "contributors": [
             {
-                "github": "luna-cant-code"
+                "github": "sahrawismus"
             }
         ],
         "sources": [
             {
-                "name": "Liniennetz Generalsanierung Hagen-Wuppertal-Köln",
-                "source": "https://generalsanierung.db-ersatzverkehr.de/ersatzverkehr/Generalsanierungen/Hagen-Wuppertal-Koeln"
+                "name": "Ligne 274",
+                "source": "https://jacquet-autocars.com/ligne-274/"
             }
         ]
     },
@@ -1875,6 +2036,56 @@
         ]
     },
     {
+        "shortOperatorName": "lux-rgtr",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Das nationale Busnetz 2026 RGTR",
+                "source": "https://rgtr.lu/wp-content/uploads/2026/02/DE-RGTRCARD-MAR26.pdf"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "lux-tice",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Das nationale Busnetz 2026 RGTR",
+                "source": "https://rgtr.lu/wp-content/uploads/2026/02/DE-RGTRCARD-MAR26.pdf"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "lux-vdl",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+			{
+                "name": "Réseau des autobus municipaux / Städtisches Busnetz Luxembourg",
+                "source": "https://www.vdl.lu/sites/default/files/media/document/Plan%20Sch%C3%A9matique%202026-02-26_Avril%202026_FINAL.pdf"
+            },
+			{
+                "name": "City Night Bus Luxembourg",
+                "source": "https://www.vdl.lu/sites/default/files/media/ni/document/Plan%20Sch%C3%A9matique%20CNL%202024-12-02.pdf"
+            },
+            {
+                "name": "37 Bouillon - Schueberfouer / Chapelle",
+                "source": "https://www.vdl.lu/sites/default/files/styles/max_width_1400/public/media/image/2025-08/undefined.png?itok=92yUjF6g"
+            }
+        ]
+    },
+    {
         "shortOperatorName": "mdv-lvb",
         "contributors": [
             {
@@ -1923,6 +2134,20 @@
             {
                 "name": "metronom Netzplan",
                 "source": "https://www.der-metronom.de/media/metronom/downloads/Streckennetz-me-enno-ohne-Fuss-A4-ab-01-2022.pdf"
+            }
+        ]
+    },
+    {
+        "shortOperatorName": "mgsa",
+        "contributors": [
+            {
+                "github": "sahrawismus"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Mouettes Genevoises Horaires 2025",
+                "source": "https://www.mouettesgenevoises.ch/mouettes-genevoises-horaires-2025/"
             }
         ]
     },
@@ -2206,6 +2431,10 @@
                 "name": "MVV Netzplan Gesamtnetz 2026",
                 "source": "https://www.mvv-muenchen.de/fileadmin/mediapool/03-Plaene_Bahnhoefe/Netzplaene/Downloads_2026/2026_layout_MVV_Regio_0GESAMT.pdf"
             },
+			{
+				"name": "MVV Netzplan Gesamtnetz 2027",
+				"source": "https://www.mvv-muenchen.de/fileadmin/mediapool/downloads/plaene/netzplaene/2027/2027_layout_MVV_Regio_A0_GESAMT_SCREEN.pdf"
+			},
             {
                 "name": "MVV-ExpressBus Linien",
                 "source": "https://www.mvv-muenchen.de/fileadmin/mediapool/05-Service/ExpressBus_Ring/ExpressBus_Ring_01_2024_Bahn_01.svg"
@@ -2851,6 +3080,20 @@
             }
         ]
     },
+	{
+		"shortOperatorName": "nasa-kvg-salzland",
+    	"contributors": [
+			{
+	      	  "github": "moorjan"
+			}
+		],
+		"sources": [
+			{
+				 "name": "KVG Salzland Liniennetzpläne (Salzlandkreis, Aschersleben, Bernburg, Schönebeck)",
+      	    	 "source": "https://www.kvg-salzland.de/liniennetzplaene/"
+			 }
+	   ]
+	},
     {
         "shortOperatorName": "nvm-wvv",
         "contributors": [
@@ -2897,6 +3140,20 @@
             }
         ]
     },
+ {
+        "shortOperatorName": "nvv-kassel-bus",
+        "contributors": [
+            {
+                "github": "Elias-vid"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Liniennetz KasselPlus",
+                "source": "https://www.nvv.de/fileadmin/nvv/data/2._Fahrtinfo/4._Liniennetz/Liniennetz_KasselPlus_Topographisch.pdf"
+            }
+        ]
+    },    
     {
         "shortOperatorName": "nvv-rt",
         "contributors": [
@@ -2908,6 +3165,20 @@
             {
                 "name": "Liniennetz KasselPlus",
                 "source": "https://www.kvg.de/fileadmin/kvg/Dokumente/Plaene/Netzplaene/2025/Liniennetz_KasselPlus_Schematisch.pdf"
+            }
+        ]
+    },
+    {
+        "shortOperatorName": "roehnenergie-bus",
+        "source": [
+            {
+                "name": "LiniennetzplanFulda",
+                "source": "https://www.regiodisplay.de/images/pdf/Liniennetzplan_Fulda.pdf"
+            }
+        ],
+        "contributors": [
+            {
+                "github": "DRSchlaubi"
             }
         ]
     },
@@ -3238,20 +3509,6 @@
         ]
     },
     {
-        "shortOperatorName": "ostalb-mobil-ovk-betz",
-        "contributors": [
-            {
-                "github": "oneiricbotcelot"
-            }
-        ],
-        "sources": [
-            {
-                "name": "Liniennetzplan OAM",
-                "source": "https://www.ostalbmobil.de/wp-content/uploads/2023/12/Liniennetzplan_OAM_2023_12_10.pdf"
-            }
-        ]
-    },
-    {
         "shortOperatorName": "ostalb-mobil-ovk-dannenmann",
         "contributors": [
             {
@@ -3390,6 +3647,34 @@
             "source": "https://assets.eu.ctfassets.net/h76myjvzsgnd/5KPMxhHde0uzbKKefpS2kI/cd736ab1ceef48ec33198c24088d371f/Linienplan_RhB.pdf"
         }
     },
+	{
+        "shortOperatorName": "rmv-alv",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Gesamtnetzplan Landkreis Gießen / Vogelsbergkreis / Wetteraukreis",
+                "source": "https://www.rmv.de/c/fileadmin/lno/vgo/Liniennetzplaene/VGO_GesamtLNP.pdf"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "rmv-db-bus",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Gesamtnetzplan Landkreis Gießen / Vogelsbergkreis / Wetteraukreis",
+                "source": "https://www.rmv.de/c/fileadmin/lno/vgo/Liniennetzplaene/VGO_GesamtLNP.pdf"
+            }
+        ]
+    },
     {
         "shortOperatorName": "rmv-db-sbahn",
         "contributors": [
@@ -3401,6 +3686,20 @@
             {
                 "name": "RMV-Schnellbahnplan",
                 "source": "https://www.rmv.de/c/fileadmin/documents/PDFs/_RMV_DE/Linien_und_Netze/Liniennetzplaene/RMV-Schnellbahnplan.pdf"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "rmv-erletz",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Gesamtnetzplan Landkreis Gießen / Vogelsbergkreis / Wetteraukreis",
+                "source": "https://www.rmv.de/c/fileadmin/lno/vgo/Liniennetzplaene/VGO_GesamtLNP.pdf"
             }
         ]
     },
@@ -3419,6 +3718,20 @@
             {
                 "name": "ESWE Netzplan Nacht",
                 "source": "https://eswe-wiesbaden.nahverkehrsdaten.com/download/ESWE_SLNP-Nacht_2023.pdf"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "rmv-friedagass",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Gesamtnetzplan Landkreis Gießen / Vogelsbergkreis / Wetteraukreis",
+                "source": "https://www.rmv.de/c/fileadmin/lno/vgo/Liniennetzplaene/VGO_GesamtLNP.pdf"
             }
         ]
     },
@@ -3463,7 +3776,28 @@
                 "source": "https://www.hsb.de/mam/static/dateien/liniennetzplan.pdf"
             }
         ]
-    },
+    }, 
+    {
+        "shortOperatorName": "rmv-mitbus",
+        "contributors": [
+            {
+                "github": "jbrown2402-create"
+            },
+			{
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "MIT.BUS Liniennetzplan",
+                "source": "https://www.stadtwerke-giessen.de/fileadmin/user_upload/Bilder_und_PDF_s/Nahverkehr/Downloads/Liniennetzplan_und_Umgebungsplan/2026-12-13_MIT.BUS_Liniennetzplan_2027_A4.pdf"
+            },
+			{
+                "name": "Gesamtnetzplan Landkreis Gießen / Vogelsbergkreis / Wetteraukreis",
+                "source": "https://www.rmv.de/c/fileadmin/lno/vgo/Liniennetzplaene/VGO_GesamtLNP.pdf"
+            }
+        ]
+    }, 
     {
         "shortOperatorName": "rmv-mm-bus",
         "contributors": [
@@ -3477,7 +3811,7 @@
                 "source": "https://www.mainzer-mobilitaet.de/-/media/project/mainzer-stadtwerke/websites/mainzer-mobilitaet/fahrplaene/liniennetzplaene/web_mvg_mainz_slnp_tag_a3.pdf"
             }
         ]
-    },
+	},
     {
         "shortOperatorName": "rmv-mm-tram",
         "contributors": [
@@ -3489,6 +3823,34 @@
             {
                 "name": "Linienplan Mainzer Mobilität",
                 "source": "https://www.mainzer-mobilitaet.de/-/media/project/mainzer-stadtwerke/websites/mainzer-mobilitaet/fahrplaene/liniennetzplaene/web_mvg_mainz_slnp_tag_a3.pdf"
+            }
+		]
+	},
+	{
+        "shortOperatorName": "rmv-sw-nauheim",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Gesamtnetzplan Landkreis Gießen / Vogelsbergkreis / Wetteraukreis",
+                "source": "https://www.rmv.de/c/fileadmin/lno/vgo/Liniennetzplaene/VGO_GesamtLNP.pdf"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "rmv-transdev",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Gesamtnetzplan Landkreis Gießen / Vogelsbergkreis / Wetteraukreis",
+                "source": "https://www.rmv.de/c/fileadmin/lno/vgo/Liniennetzplaene/VGO_GesamtLNP.pdf"
             }
         ]
     },
@@ -3517,6 +3879,48 @@
             {
                 "name": "RMV-Schnellbahnplan",
                 "source": "https://www.rmv.de/c/fileadmin/documents/PDFs/_RMV_DE/Linien_und_Netze/Liniennetzplaene/RMV-Schnellbahnplan.pdf"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "rmv-vgg-giessen",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Gesamtnetzplan Landkreis Gießen / Vogelsbergkreis / Wetteraukreis",
+                "source": "https://www.rmv.de/c/fileadmin/lno/vgo/Liniennetzplaene/VGO_GesamtLNP.pdf"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "rmv-vgo",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Gesamtnetzplan Landkreis Gießen / Vogelsbergkreis / Wetteraukreis",
+                "source": "https://www.rmv.de/c/fileadmin/lno/vgo/Liniennetzplaene/VGO_GesamtLNP.pdf"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "rmv-wefra",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Gesamtnetzplan Landkreis Gießen / Vogelsbergkreis / Wetteraukreis",
+                "source": "https://www.rmv.de/c/fileadmin/lno/vgo/Liniennetzplaene/VGO_GesamtLNP.pdf"
             }
         ]
     },
@@ -3680,6 +4084,20 @@
             }
         ]
     },
+	{
+        "shortOperatorName": "s-bahn-saar",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Liniennetzplan S-Bahn Saar",
+                "source": "https://saarvv.de/wp-content/uploads/2026/11/Liniennetzplan-S-Bahn-Saar-Dezember-2026.pdf"
+            }
+        ]
+    },
     {
         "shortOperatorName": "s-bahn-zentralschweiz-bls",
         "contributors": [
@@ -3790,6 +4208,18 @@
         }
     },
     {
+        "shortOperatorName": "sl",
+        "contributors": [
+            {
+                "github": "teogramm"
+            }
+        ],
+        "sources": {
+                "name": "Stockholm - Spårtrafikkarta",
+                "source": "https://images.ctfassets.net/9t2ujbulz1j7/KPuTvfWiEovOdFcO8q2kQ/b37312b61e82f24a52502a05b425ec4c/SL_Spartrafikkarta_250414.png"
+        }
+    },
+    {
         "shortOperatorName": "stadtlinie-limburg",
         "contributors": [
             {
@@ -3848,20 +4278,6 @@
         ]
     },
     {
-        "shortOperatorName": "svg-stuttgart",
-        "contributors": [
-            {
-                "github": "wittighausen"
-            }
-        ],
-        "sources": [
-            {
-                "name": "Liniennetzkarte Regionalverkehr 2026",
-                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_16-11-2025_barrierefrei.pdf"
-            }
-        ]
-    },
-    {
         "shortOperatorName": "svv-brb",
         "contributors": [
             {
@@ -3908,41 +4324,23 @@
         "contributors": [
             {
                 "github": "oneriricbotcelot"
+            },
+			{
+                "github": "wittighausen"
             }
         ],
         "sources": [
             {
                 "name": "Gesamtnetz Zollern-Alb und Ulmer Stern",
                 "source": "https://www.sweg.de/fileadmin//user_upload/pdf/liniennetzplaene/zollernalb/2021_11_22_SWEG_bwegt_GesamtNetz.pdf"
-            }
-        ]
-    },
-    {
-        "shortOperatorName": "db-regio-stuttgart",
-        "contributors": [
-            {
-                "github": "oneiricbotcelot"
             },
-            {
-                "github": "wittighausen"
-            }
-        ],
-        "sources": [
-            {
-                "name": "Liniennetzplan Stuttgart-Neckartal 2023",
-                "source": "https://www.sweg.de/fileadmin//user_upload/pdf/liniennetzplaene/stuttgart-neckartal/Liniennetzplan-SBS-2023.pdf"
+			{
+                "name": "Liniennetzplan Hermann-Hesse-Bahn",
+                "source": "https://www.sweg.de/fileadmin//user_upload/pdf/liniennetzplaene/nordschwarzwald-heckengaeu/SWEG_Liniennetzplan_HHB-2.pdf"
             },
-            {
-                "name": "Streckenfahrplan MEX18 2025",
-                "source": "https://www.sweg.de/fileadmin/user_upload/pdf/fahrplaene/stuttgart-neckartal/stuttgart-neckartal-2025/2025_Jahresfahrplan_Tuebingen-Osterburken_MEX18.pdf?version=1733907872"
-            },
-            {
-                "name": "Streckenfahrplan MEX12/RE10 2025",
-                "source": "https://www.sweg.de/fileadmin/user_upload/pdf/fahrplaene/stuttgart-neckartal/stuttgart-neckartal-2025/2025_Jahresfahrplan_Tuebingen-Mannheim_RE10-MEX12.pdf?version=1733907884"
-            },
-            {
-                "name": "Liniennetzkarte Regionalverkehr 2026",
-                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_16-06-2026_barrierefrei.pdf"
+			{
+                "name": "Liniennetzplan bwegt",
+                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_25-11-2026_barrierefrei.pdf"
             }
         ]
     },
@@ -4057,6 +4455,20 @@
             }
         ]
     },
+		{
+        "shortOperatorName": "tpg",
+        "contributors": [
+            {
+                "github": "sahrawismus"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Plan tpg diurne 2026",
+                "source": "https://www.tpg.ch/sites/default/files/2026-09/Geneve%20TPG%20Plan%20Schematique%2020260817-1.pdf"
+            }
+        ]
+    },
     {
         "shortOperatorName": "trans-regio",
         "contributors": [
@@ -4093,12 +4505,26 @@
         ],
         "sources": [
             {
-                "name": "Liniennetzplan Stadtbahn Hannover (PDF) ab dem 10. Dezember 2023",
-                "source": "https://www.uestra.de/fileadmin/Material/Fahrgast/Linieplaene/GVH_Stadtbahn_2024.pdf"
+                "name": "Netzplan U 2027",
+                "source": "https://www.uestra.de/fileadmin/user_upload/PDF/Netzplaene/2027_Netzplaene/Netzplan_U_2027.pdf"
             },
             {
                 "name": "GVH Bus Hannover",
                 "source": "https://www.gvh.de/fileadmin/user_upload/PDF/2024-Linien-und-Netzplaene/gvh-linienplan-bus-hannover-2023-2024.pdf"
+            }
+        ]
+    },
+    {
+        "shortOperatorName": "vbb-bvg-bus",
+        "contributors": [
+            {
+                "github": "kajwich"
+            }
+        ],
+        "sources": [
+            {
+                "name": "BVG Bus- und Fährnetz",
+                "source": "https://www.bvg.de/dam/jcr:ee4647c3-ce1e-4b0a-9546-b1848b85ee7e/BVG_BusNetz_ABC_Web_202401.pdf"
             }
         ]
     },
@@ -4131,6 +4557,34 @@
         ]
     },
     {
+        "shortOperatorName": "vbb-cv-bus",
+        "contributors": [
+            {
+                "github": "kpleiss"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Cottbus Stadtverkehr Tagesliniennetz, gültig ab 24. August 2026",
+                "source": "https://www.vbb.de/fileadmin/user_upload/VBB/Dokumente/Liniennetze/cottbus-tageslinien.pdf"
+            }
+        ]
+    },
+    {
+        "shortOperatorName": "vbb-cv-tram",
+        "contributors": [
+            {
+                "github": "kpleiss"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Cottbus Stadtverkehr Tagesliniennetz, gültig ab 24. August 2026",
+                "source": "https://www.vbb.de/fileadmin/user_upload/VBB/Dokumente/Liniennetze/cottbus-tageslinien.pdf"
+            }
+        ]
+    },
+    {
         "shortOperatorName": "vbb-db-sbahn",
         "contributors": [
             {
@@ -4141,6 +4595,28 @@
             {
                 "name": "Netzplan S-Bahn Berlin",
                 "source": "https://sbahn.berlin/liniennetz/"
+            }
+        ]
+    },
+    {
+        "shortOperatorName": "vbb-regiobus-pm-bus",
+        "contributors": [
+            {
+                "github": "juliansd00-bit"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Liniennetz Teltow, Kleinmachnow, Stahnsdorf (VBB)",
+                "source": "https://vbb.de/fileadmin/user_upload/VBB/Dokumente/Liniennetze/liniennetz-teltow.pdf"
+            },
+            {
+                "name": "Liniennetz Buckautal-Fläming",
+                "source": "https://www.regiobus-pm.de/fileadmin/02_Fahrplaene/PDF/Liniennetzplaene/Liniennetz_Buckautal-Flaeming.pdf"
+            },
+            {
+                "name": "Potsdam Nachtliniennetz (ViP/SWP)",
+                "source": "https://www.swp-potsdam.de/content/verkehr/pdf_7/fahrplanwechsel_13_12_2026/potsdam_nacht_261213_261016.pdf"
             }
         ]
     },
@@ -4236,6 +4712,118 @@
         ]
     },
     {
+        "shortOperatorName": "vej-andreesen",
+        "contributors": [
+            {
+                "github": "KiloBravoBFE"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Das Liniennetz vom VEJ",
+                "source": "https://www.vej-bus.de/liniennetz"
+            }
+        ]
+    },
+    {
+        "shortOperatorName": "vej-arendt",
+        "contributors": [
+            {
+                "github": "KiloBravoBFE"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Das Liniennetz vom VEJ",
+                "source": "https://www.vej-bus.de/liniennetz"
+            }
+        ]
+    },
+    {
+        "shortOperatorName": "vej-edzards",
+        "contributors": [
+            {
+                "github": "KiloBravoBFE"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Das Liniennetz vom VEJ",
+                "source": "https://www.vej-bus.de/liniennetz"
+            }
+        ]
+    },
+    {
+        "shortOperatorName": "vej-jacobs",
+        "contributors": [
+            {
+                "github": "KiloBravoBFE"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Das Liniennetz vom VEJ",
+                "source": "https://www.vej-bus.de/liniennetz"
+            }
+        ]
+    },
+    {
+        "shortOperatorName": "vej-kreisbahn-aurich",
+        "contributors": [
+            {
+                "github": "KiloBravoBFE"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Das Liniennetz vom VEJ",
+                "source": "https://www.vej-bus.de/liniennetz"
+            }
+        ]
+    },
+    {
+        "shortOperatorName": "vej-sw-emden",
+        "contributors": [
+            {
+                "github": "KiloBravoBFE"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Liniennetzplan Stadtverkehr Emden",
+                "source": "https://www.stadtverkehr-emden.de/fileadmin/media/bilder/Liniennetzplan_ab_12.05.2025.pdf"
+            }
+        ]
+    },
+    {
+        "shortOperatorName": "vej-uffen",
+        "contributors": [
+            {
+                "github": "KiloBravoBFE"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Das Liniennetz vom VEJ",
+                "source": "https://www.vej-bus.de/liniennetz"
+            }
+        ]
+    },
+    {
+        "shortOperatorName": "vej-web",
+        "contributors": [
+            {
+                "github": "KiloBravoBFE"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Das Liniennetz vom VEJ",
+                "source": "https://www.vej-bus.de/liniennetz"
+            }
+        ]
+    },
+    {
         "shortOperatorName": "vgi-brb",
         "contributors": [
             {
@@ -4292,7 +4880,7 @@
         ]
     },
     {
-        "shortOperatorName": "vgc-rvs",
+        "shortOperatorName": "vgc-walz",
         "contributors": [
             {
                 "github": "wittighausen"
@@ -4320,7 +4908,7 @@
         ]
     },
     {
-        "shortOperatorName": "vgc-volz",
+        "shortOperatorName": "vgc-lb-nordost",
         "contributors": [
             {
                 "github": "wittighausen"
@@ -4624,6 +5212,34 @@
         ]
     },
     {
+        "shortOperatorName": "vmt-gvb-tram",
+        "contributors": [
+            {
+                "github": "hosekobold50"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Netzplan Gera",
+                "source": "https://www.gvbgera.de/fileadmin/user_upload/Downloads/GVB/GVB-Liniennetzplan.pdf"
+            }
+        ]
+    },
+	    {
+        "shortOperatorName": "vmt-gvb-bus",
+        "contributors": [
+            {
+                "github": "hosekobold50"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Netzplan Gera",
+                "source": "https://www.gvbgera.de/fileadmin/user_upload/Downloads/GVB/GVB-Liniennetzplan.pdf"
+            }
+        ]
+	},
+    {
         "shortOperatorName": "vmt-jena-bus",
         "contributors": [
             {
@@ -4651,6 +5267,20 @@
             }
         ]
     },
+	{
+        "shortOperatorName": "vmt-rvg-bus",
+        "contributors": [
+            {
+                "github": "hosekobold50"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Netzplan rvg",
+                "source": "https://www.bus-greiz.de/files/176660CFDDA/Landkreis-Liniennetzplan.pdf"
+            }
+        ]
+	},
     {
         "shortOperatorName": "vmt-weimar",
         "contributors": [
@@ -4920,6 +5550,20 @@
         ]
     },
     {
+        "shortOperatorName": "vrb-rbs",
+        "contributors": [
+            {
+                "github": "h1treX"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Netzplan Sickte – Cremlingen",
+                "source": "https://www.der-schmidt-gruppe.de/medien/2025/06/netzkarte_sickte-cremlingen.pdf"
+            }
+        ]
+    },
+    {
         "shortOperatorName": "vrb-sbgs",
         "contributors": [
             {
@@ -4984,6 +5628,24 @@
             {
                 "name": "Bus-Liniennetzplan für WOB gültig ab 21. Oktober 2024 (Mo – Sa: ab 20 Uhr, Sonntag: ganztägig)",
                 "source": "https://www.wvg.de/fileadmin/wvg/downloads/Fahrplaene_Stadtlinien_Schulfahrten/Liniennetz/Gesamtliniennetzplan_Nacht.pdf"
+            }
+        ]
+    },
+    {
+        "shortOperatorName": "vrm-koveb",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Liniennetzplan Koblenz Tagnetz",
+                "source": "https://www.koveb.de/liniennetz/liniennetzplan-tag-2026-koveb.pdf?cid=3ktf"
+            },
+            {
+                "name": "Liniennetzplan Koblenz Nachtnetz",
+                "source": "https://www.koveb.de/liniennetz/liniennetzplan-nacht-2026-koveb.pdf?cid=3kte"
             }
         ]
     },
@@ -5289,6 +5951,9 @@
             },
             {
                 "github": "luna-cant-code"
+            },
+			{
+                "github": "wittighausen"
             }
         ],
         "sources": [
@@ -5299,6 +5964,10 @@
             {
                 "name": "Liniennetzplan Heidelberg regulär - Gültig ab 07. April 2024",
                 "source": "https://www.rnv-online.de/media/rnv-online.de/Fahrtinfo/Liniennetzplaene/regulaer/Liniennetzplan_HD_regulaer_ab_07._April_2024.pdf"
+            },
+			{
+                "name": "Linienfarben rnv (Autor: Marcel Tornow, Quelle: rnv-online.de, Lizenz: Creative Commons)",
+                "source": "https://www.opendata-oepnv.de/ht/de/organisation/verkehrsunternehmen/rnv/openrnv/datensaetze?id=1405&tx_vrrkit_view[dataset_name]=linienfarben-rnv&tx_vrrkit_view[action]=details&tx_vrrkit_view[controller]=View"
             }
         ]
     },
@@ -5310,12 +5979,19 @@
             },
             {
                 "github": "luna-cant-code"
+            },
+			{
+                "github": "wittighausen"
             }
         ],
         "sources": [
             {
                 "name": "Liniennetz regulär Schiene RNV",
                 "source": "https://www.rnv-online.de/media/rnv-online.de/Fahrtinfo/Liniennetzplaene/regulaer/Liniennetzplan_Schiene.pdf"
+            },
+			{
+                "name": "Linienfarben rnv (Autor: Marcel Tornow, Quelle: rnv-online.de, Lizenz: Creative Commons)",
+                "source": "https://www.opendata-oepnv.de/ht/de/organisation/verkehrsunternehmen/rnv/openrnv/datensaetze?id=1405&tx_vrrkit_view[dataset_name]=linienfarben-rnv&tx_vrrkit_view[action]=details&tx_vrrkit_view[controller]=View"
             }
         ]
     },
@@ -5897,6 +6573,186 @@
         ]
     },
     {
+        "shortOperatorName": "vrt-andre",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "VRT Liniennetzkarte Schneifel",
+                "source": "https://www.vrt-info.de/downloads/Liniennetzkarte-Schneifel"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "vrt-bkr",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "VRT Liniennetzkarte Eifelmaare und Eifel-Kondelwald",
+                "source": "https://www.vrt-info.de/downloads/Liniennetzplankarte-Eifel-Kondelwald"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "vrt-drm",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "VRT Liniennetzkarte Eifelmaare und Eifel-Kondelwald",
+                "source": "https://www.vrt-info.de/downloads/Liniennetzplankarte-Eifel-Kondelwald"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "vrt-emv",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "VRT Liniennetzkarte Neuerburger Land",
+                "source": "https://www.vrt-info.de/downloads/Liniennetzkarte-Neuerburgerland"
+            },
+			{
+                "name": "VRT Liniennetzkarte Wittlicher Land und Hunsrück",
+                "source": "https://www.vrt-info.de/downloads/Liniennetzkarte-Wittlicher-Land"
+            },
+			{
+                "name": "VRT Liniennetzkarte Waldeifel",
+                "source": "https://www.vrt-info.de/downloads/Liniennetzkarte-Waldeifel"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "vrt-jozi",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "VRT Liniennetzkarte Ruwertal-Hochwald",
+                "source": "https://www.vrt-info.de/downloads/Liniennetzkarte-Ruwertal-Hochwald"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "vrt-kylltal",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "VRT Liniennetzkarte Trier-Land",
+                "source": "https://www.vrt-info.de/downloads/Liniennetzkarte-Trier-Land"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "vrt-linden",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "VRT Liniennetzkarte Kylltal",
+                "source": "https://www.vrt-info.de/downloads/Liniennetzkarte-Kylltal"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "vrt-moselbahn",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "VRT Liniennetzkarte Mosel und Römische Weinstraße",
+                "source": "https://www.vrt-info.de/downloads/Liniennetzkarte-Roemische-Weinstrasse"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "vrt-rmb",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "VRT Liniennetzkarte Östliche Vulkaneifel",
+                "source": "https://www.vrt-info.de/downloads/Liniennetzkarte-Oestliche-Vulkaneifel"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "vrt-saargau",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "VRT Liniennetzkarte Saargau",
+                "source": "https://www.vrt-info.de/downloads/Liniennetkarte-Saargau"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "vrt-swt",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+			{
+                "name": "SWT Liniennetzplan Trier 2024",
+                "source": "https://www.vrt-info.de/downloads/liniennetzplan-trier.pdf"
+            },
+            {
+                "name": "SWT Fahrpläne Schülerverkehr",
+                "source": "https://www.swt.de/api/media/file/9973_full.pdf"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "vrt-tempus",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "VRT Liniennetzkarte Südeifel",
+                "source": "https://www.vrt-info.de/downloads/Liniennetzkarte-Suedeifel"
+            }
+        ]
+    },
+    {
         "shortOperatorName": "vsn-goevb",
         "contributors": [
             {
@@ -5907,6 +6763,38 @@
             {
                 "name": "Liniennetzplan Göttingen",
                 "source": "https://www.goevb.de/fileadmin/user_upload/Fahrplaene/downloads/Fahrplaene/2025/GoeVB_Liniennetzplan.pdf"
+            }
+        ]
+    },
+    {
+        "shortOperatorName": "vsn-rbb",
+        "contributors": [
+            {
+                "github": "KiloBravoBFE"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Netzplan VSN",
+                "source": "https://netzplan.vsninfo.de/maps/tlnp"
+            },
+            {
+                "name": "Liniennetzplan Stadtbus Holzminden",
+                "source": "https://www.holzminden.de/downloads/bild/linienplan-stadtbus-holzminden-900001105-25610.pdf"
+            }
+        ]
+    },
+    {
+        "shortOperatorName": "vsn-uhlendorff",
+        "contributors": [
+            {
+                "github": "KiloBravoBFE"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Netzplan VSN",
+                "source": "https://netzplan.vsninfo.de/maps/tlnp"
             }
         ]
     },
@@ -6202,30 +7090,6 @@
         ]
     },
     {
-        "shortOperatorName": "vvs-db-sbs",
-        "contributors": [
-            {
-                "github": "jheubuch"
-            },
-            {
-                "github": "Nagiphaaa"
-            },
-            {
-                "github": "oneiricbotcelot"
-            }
-        ],
-        "sources": [
-            {
-                "name": "Netzplan S-Bahn Stuttgart",
-                "source": "https://download.vvs.de/SBahn_Liniennetz.pdf"
-            },
-            {
-                "name": "Liniennetzplan bwegt",
-                "source": "https://www.bwegt.de/fileadmin/assets/www.bwegt.de/0000_v2/c_PDFs/Karten/bwegt_Liniennetzplan_Regionalverkehr_BW_08.12.2023_barrierefrei.pdf"
-            }
-        ]
-    },
-    {
         "shortOperatorName": "vvo-ferry",
         "contributors": [
             {
@@ -6261,6 +7125,148 @@
         ]
     },
     {
+        "shortOperatorName": "vvs-buergerbus",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Botnanger OrtsBus",
+                "source": "https://950botnang.de/wp-content/uploads/2026/03/BOB-Fahrplan-Druckversion-final.pdf"
+            },
+			{
+                "name": "OrtsBus Feuerbach - Route 1",
+                "source": "https://woehr-tours.de/wp-content/uploads/2021/05/Flyer_Ortsbus_Feuerbach_Route-1.pdf"
+            },
+			{
+                "name": "OrtsBus Feuerbach - Route 2",
+                "source": "https://woehr-tours.de/wp-content/uploads/2021/05/Flyer_Ortsbus_Feuerbach_Route-2.pdf"
+            },
+			{
+                "name": "OrtsBus Feuerbach - Route 3",
+                "source": "https://woehr-tours.de/wp-content/uploads/2021/05/Flyer_Ortsbus_Feuerbach_Route-3.pdf"
+            },
+			{
+                "name": "OrtsBus Weilimdorf-Wolfbusch",
+                "source": "https://woehr-tours.de/wp-content/uploads/2021/05/Flyer_Ortsbus_Weilimdorf-Wolfbusch.pdf"
+            },
+			{
+                "name": "OrtsBus Hausen - Wolfbusch",
+                "source": "https://woehr-tours.de/wp-content/uploads/2021/05/Flyer_Ortsbus_Wolfbusch-Hausen.pdf"
+            },
+			{
+                "name": "Bürgerbus Wendlingen am Neckar",
+                "source": "https://cdn.website-editor.net/s/5b139b905c0c47d59f2721cabab15b7c/files/uploaded/Flyer.pdf?Expires=1794915602&Signature=F6a06DpTThC4GJmyeMn2t4Xu1Ts8p2J8TIUze3QFY5WpWN6ex7JtQf4yd9OyMFTp9SFURfqYTPY~tOTaGN8oU-sBnyN9biyLyE703q5rSnKsSSoXdEUAHm4CDggOCiWaaXNVMLnUaSJd-UV7ZbViytf5Z-DQTdk983q7ULRFYIbrqQWuP0fNM5OERuO0g~YullVlMHTtsdUUt5k9DVE6wmtFM2478CjWWObR3cJkkg-iMFFNElPhBTMWAbfAs4u~bB8H0M-Nb3mltUVGqnJvCF0-6Ft3aloyL7rjyJGuUZf2L9KNi~grE31L8J4YNTwvOPnVUmiD3wjdCUR6dbsxcw__&Key-Pair-Id=K2NXBXLF010TJW"
+            },
+			{
+                "name": "Fahrplanheft Bürgerbuch Aichwald",
+                "source": "https://www.buergerbus-aichwald.de/dokumente/upload/89e74_web_fahr_anheft_2026-kl-komprimiert.pdf"
+            },
+			{
+                "name": "Bürgerbus Frickenhausen Linsenhofen Tischardt",
+                "source": "https://www.frickenhausen.de/fileadmin/Dateien/Gemeinde_Frickenhausen/Dateien/Hauptamt/Buergerbus/Bu%CC%88rgerbus_Fahrplan2024_Homepage.pdf"
+            },
+			{
+                "name": "Verlauf der Linie BB40",
+                "source": "https://www.schillerstadt-marbach.de/fileadmin/standard/inhalt/bilder/B%C3%BCrger/B%C3%BCrgerschaftliches_Engagement/B%C3%BCrgerbus/Linienverlauf_Stand_17.02.2026.PDF"
+            },
+			{
+                "name": "Steinheimer Bürgerbus",
+                "source": "https://www.stadt-steinheim.de/leben-in-steinheim/buergerbeteiligung-engagement/buergerbus#c2619"
+            },
+			{
+                "name": "Bürgerbus Vaihingen Kernstadt",
+                "source": "https://www.buergerbus-vai.de/fileadmin/user_upload/Fahrpl%C3%A4ne/Fahrplan_Kernstadt_2026-06_vollbild.jpg"
+            },
+			{
+                "name": "Bürgerbus Aurich - Enzweihingen - Riet",
+                "source": "https://www.buergerbus-vai.de/fileadmin/user_upload/Fahrpl%C3%A4ne/Fahrplan_Suedroute.jpg"
+            },
+			{
+                "name": "Bürgerbus Aichtal Rote Route",
+                "source": "https://www.aichtal.de/fileadmin/Dateien/Buergerserviceportal/Bilder/B%C3%BCrgerbus/Flyer_2026_01.09_Rote_Route_.pdf.pdf"
+            },
+			{
+                "name": "Bürgerbus Aichtal Grüne Route",
+                "source": "https://www.aichtal.de/fileadmin/Dateien/Buergerserviceportal/Bilder/B%C3%BCrgerbus/Flyer_2026_01.09_Gr%C3%BCne_Route_.pdf.pdf"
+            },
+			{
+                "name": "Bürgerbus Aichtal Blaue Route",
+                "source": "https://www.aichtal.de/fileadmin/Dateien/Buergerserviceportal/Bilder/B%C3%BCrgerbus/Flyer_2026_01.09_Blaue_Route_.pdf.pdf"
+            },
+			{
+                "name": "Linienplan Bürgerbus Oberboihingen",
+                "source": "https://www.oberboihingen.de/fileadmin/Dateien/Website/Dateien/Sonstiges/Linienplan_Neu_2022.pdf"
+            },
+			{
+                "name": "Bürgerbus Uhingen Fahrplan",
+                "source": "https://www.uhingen.de/resources/02%20Datenobjekte/Formulare%20und%20Flyer/Ordnungsamt/B%C3%BCrgerbus/Fahrplan%20Uhinger%20B%C3%BCrgerbus%20ab%2001.08.2022%20%28PDF%29.pdf"
+            },
+			{
+                "name": "Bürgerbus Donzdorf / MEX Messelstein-Express",
+                "source": "https://www.donzdorf.de/fileadmin/Medienpool/Rathaus_Service/B%C3%BCrgerbus/Fahrplan_inkl.Liniennetz.pdf"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "vvs-daeuble",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Liniennetzplan VGC",
+                "source": "https://www.vgc-online.de/downloads/pdf/strecken-tarife/VGC-Liniennetzplan.pdf"
+            },
+			{
+                "name": "Verkehrslinienplan Herrenberg",
+                "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/Verkehrslinienpl%C3%A4ne/VLP14_Herrenberg.pdf"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "vvs-dannenmann",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Verkehrslinienplan Verbundraum",
+                "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/Verkehrslinienpl%C3%A4ne/VLP17_Verbundraum.pdf"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "vvs-db-sbs",
+        "contributors": [
+            {
+                "github": "jheubuch"
+            },
+            {
+                "github": "Nagiphaaa"
+            },
+            {
+                "github": "oneiricbotcelot"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Netzplan S-Bahn Stuttgart",
+                "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/S-Bahn_Stadtbahn/SBahn_Liniennetz.pdf"
+            },
+            {
+                "name": "Liniennetzplan bwegt",
+                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_02-07-2026_barrierefrei.pdf"
+            }
+        ]
+    },
+	{
         "shortOperatorName": "vvs-eberhardt",
         "contributors": [
             {
@@ -6269,13 +7275,13 @@
         ],
         "sources": [
             {
-                "name": "ÖPNV – Liniennetz Vaihingen an der Enz",
-                "source": "https://www.vaihingen.de/fileadmin/Dateien/Dateien/Sonstige_Planung/00_Verkehrsentwicklungsplan_09_Kapitel_8_O__ffentlicher_Verkehr.pdf#page=11"
+                "name": "Verkehrslinienplan Verbundraum",
+                "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/Verkehrslinienpl%C3%A4ne/VLP17_Verbundraum.pdf"
             }
         ]
     },
-    {
-        "shortOperatorName": "vvs-fischle",
+	{
+        "shortOperatorName": "vvs-eisemann",
         "contributors": [
             {
                 "github": "wittighausen"
@@ -6283,12 +7289,30 @@
         ],
         "sources": [
             {
-                "name": "Netzplan Esslingen",
-                "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/Bus/Netzplan-esslingen.pdf"
+                "name": "Verkehrslinienplan Verbundraum",
+                "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/Verkehrslinienpl%C3%A4ne/VLP17_Verbundraum.pdf"
             }
         ]
     },
-    {
+	{
+        "shortOperatorName": "vvs-fischle",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+			{
+                "name": "Netzplan Esslingen",
+                "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/Bus/Netzplan-esslingen.pdf"
+            },
+            {
+                "name": "Verkehrslinienplan Verbundraum",
+                "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/Verkehrslinienpl%C3%A4ne/VLP17_Verbundraum.pdf"
+            }
+        ]
+    },
+	{
         "shortOperatorName": "vvs-flattich",
         "contributors": [
             {
@@ -6297,10 +7321,10 @@
         ],
         "sources": [
             {
-                "name": "ÖPNV – Liniennetz Vaihingen an der Enz",
-                "source": "https://www.vaihingen.de/fileadmin/Dateien/Dateien/Sonstige_Planung/00_Verkehrsentwicklungsplan_09_Kapitel_8_O__ffentlicher_Verkehr.pdf#page=11"
+                "name": "Verkehrslinienplan Verbundraum",
+                "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/Verkehrslinienpl%C3%A4ne/VLP17_Verbundraum.pdf"
             },
-            {
+			{
                 "name": "Verkehrslinienplan Stadtverkehr - Stadtbus Ditzingen",
                 "source": "https://www.ditzingen.de/fileadmin/Dateien/Cross7/Startseite/Info_%26_Aktuelles/Verkehr/OPNV/Verkehrslinienplan_Stadtverkehr_Baustellenfahrplan.pdf"
             },
@@ -6310,21 +7334,7 @@
             }
         ]
     },
-    {
-        "shortOperatorName": "vvs-frank-stoeckle",
-        "contributors": [
-            {
-                "github": "wittighausen"
-            }
-        ],
-        "sources": [
-            {
-                "name": "Bus-Liniennetz Landkreis Göppingen",
-                "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/Bus/Netzplan-G%C3%B6ppingen.pdf"
-            }
-        ]
-    },
-    {
+	{
         "shortOperatorName": "vvs-fmo",
         "contributors": [
             {
@@ -6340,13 +7350,41 @@
                 "name": "Fahrplan-Merker 2026",
                 "source": "https://www.waiblingen.de/ceasy/resource/?id=29535&download=1"
             },
-            {
-                "name": "ÖPNV – Liniennetz Vaihingen an der Enz",
-                "source": "https://www.vaihingen.de/fileadmin/Dateien/Dateien/Sonstige_Planung/00_Verkehrsentwicklungsplan_09_Kapitel_8_O__ffentlicher_Verkehr.pdf#page=11"
+			{
+                "name": "Verkehrslinienplan Verbundraum",
+                "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/Verkehrslinienpl%C3%A4ne/VLP17_Verbundraum.pdf"
             }
         ]
     },
-    {
+	{
+        "shortOperatorName": "vvs-frank-stoeckle",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Bus-Liniennetz Landkreis Göppingen",
+                "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/Bus/Netzplan-G%C3%B6ppingen.pdf"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "vvs-hassler",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Verkehrslinienplan Verbundraum",
+                "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/Verkehrslinienpl%C3%A4ne/VLP17_Verbundraum.pdf"
+            }
+        ]
+    },
+	{
         "shortOperatorName": "vvs-hildenbrand",
         "contributors": [
             {
@@ -6360,7 +7398,7 @@
             }
         ]
     },
-    {
+	{
         "shortOperatorName": "vvs-kappus",
         "contributors": [
             {
@@ -6375,10 +7413,32 @@
             {
                 "name": "Verkehrslinienplan Ditzingen",
                 "source": "https://www.ditzingen.de/fileadmin/Dateien/Cross7/Startseite/Info_%26_Aktuelles/Verkehr/OPNV/Verkehrslinienplan_Gesamtstadt_Baustellenfahrplan.pdf"
+            },
+			{
+                "name": "Verkehrslinienplan Verbundraum",
+                "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/Verkehrslinienpl%C3%A4ne/VLP17_Verbundraum.pdf"
+            },
+			{
+                "name": "Notiz von @wittighausen: Die PDF-Version dieses Netzplanes bei Interesse bitte beim VVS anfragen, da mir Lizenz zur Weitergabe nicht bekannt ist. Danke :)",
+                "source": "https://www.leonberg.de/media/custom/4170_967_1_g.JPG?1766155100"
             }
         ]
     },
-    {
+	{
+        "shortOperatorName": "vvs-knisel",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Verkehrslinienplan Verbundraum",
+                "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/Verkehrslinienpl%C3%A4ne/VLP17_Verbundraum.pdf"
+            }
+        ]
+    },
+	{
         "shortOperatorName": "vvs-lvl",
         "contributors": [
             {
@@ -6393,10 +7453,28 @@
             {
                 "name": "Liniennetz Ludwigsburg (13.04. – 14.06.2026)",
                 "source": "https://ems.vvs.de/s/uPFTB"
+            },
+			{
+                "name": "Verkehrslinienplan Verbundraum",
+                "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/Verkehrslinienpl%C3%A4ne/VLP17_Verbundraum.pdf"
             }
         ]
     },
-    {
+	{
+        "shortOperatorName": "vvs-museumsverkehr",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Liniennetzplan Oldtimerlinien",
+                "source": "https://www.shb-ev.net/web/fileadmin/images/Liniennetz_OL_525.jpg"
+            }
+        ]
+    },
+	{
         "shortOperatorName": "vvs-nachtbus",
         "contributors": [
             {
@@ -6414,21 +7492,7 @@
             }
         ]
     },
-    {
-        "shortOperatorName": "vvs-osb",
-        "contributors": [
-            {
-                "github": "wittighausen"
-            }
-        ],
-        "sources": [
-            {
-                "name": "Liniennetz Fa. Spillmann",
-                "source": "https://www.bietigheim-bissingen.de/fileadmin/user_upload_stadtverwaltung/seitenstruktur/wirtschaft-einkaufen-verkehr/verkehr-und-mobilitaet/Mobilit%C3%A4tsplan-2035.pdf#page=30"
-            }
-        ]
-    },
-    {
+	{
         "shortOperatorName": "vvs-ovg",
         "contributors": [
             {
@@ -6442,7 +7506,7 @@
             }
         ]
     },
-    {
+	{
         "shortOperatorName": "vvs-ovr",
         "contributors": [
             {
@@ -6454,13 +7518,31 @@
                 "name": "Fahrplan-Merker 2026",
                 "source": "https://www.waiblingen.de/ceasy/resource/?id=29535&download=1"
             },
-            {
-                "name": "ÖPNV – Liniennetz Vaihingen an der Enz",
-                "source": "https://www.vaihingen.de/fileadmin/Dateien/Dateien/Sonstige_Planung/00_Verkehrsentwicklungsplan_09_Kapitel_8_O__ffentlicher_Verkehr.pdf#page=11"
+			{
+                "name": "Verkehrslinienplan Verbundraum",
+                "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/Verkehrslinienpl%C3%A4ne/VLP17_Verbundraum.pdf"
             }
         ]
     },
-    {
+	{
+        "shortOperatorName": "vvs-pflieger",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Stadtverkehr Böblingen-Sindelfingen",
+                "source": "https://www.pflieger.net/fileadmin/bilder/3.2-Liniennetz/Liniennetz_BB_SiFi_2025_abAugust.pdf"
+            },
+			{
+                "name": "Verkehrslinienplan Verbundraum",
+                "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/Verkehrslinienpl%C3%A4ne/VLP17_Verbundraum.pdf"
+            }
+        ]
+    },
+	{
         "shortOperatorName": "vvs-rab",
         "contributors": [
             {
@@ -6471,10 +7553,14 @@
             {
                 "name": "Bus-Liniennetz Landkreis Göppingen",
                 "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/Bus/Netzplan-G%C3%B6ppingen.pdf"
+            },
+			{
+                "name": "Verkehrslinienplan Verbundraum",
+                "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/Verkehrslinienpl%C3%A4ne/VLP17_Verbundraum.pdf"
             }
         ]
     },
-    {
+	{
         "shortOperatorName": "vvs-relex",
         "contributors": [
             {
@@ -6485,14 +7571,10 @@
             {
                 "name": "Expressbus-Liniennetz",
                 "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/Bus/Expressbus-Liniennetz.pdf"
-            },
-            {
-                "name": "Bus-Liniennetz Landkreis Göppingen",
-                "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/Bus/Netzplan-G%C3%B6ppingen.pdf"
             }
         ]
     },
-    {
+	{
         "shortOperatorName": "vvs-ruftaxi",
         "contributors": [
             {
@@ -6506,7 +7588,7 @@
             }
         ]
     },
-    {
+	{
         "shortOperatorName": "vvs-schlienz",
         "contributors": [
             {
@@ -6521,10 +7603,18 @@
             {
                 "name": "Fahrplan-Merker 2026",
                 "source": "https://www.waiblingen.de/ceasy/resource/?id=29535&download=1"
+            },
+			{
+                "name": "Verkehrslinienplan Verbundraum",
+                "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/Verkehrslinienpl%C3%A4ne/VLP17_Verbundraum.pdf"
+            },
+			{
+                "name": "Flughafen/Messe Liniennetzanbindung",
+                "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/Weitere_Plaene/Liniennetz_Flughafen_Messe.pdf"
             }
         ]
     },
-    {
+	{
         "shortOperatorName": "vvs-seitter",
         "contributors": [
             {
@@ -6538,7 +7628,21 @@
             }
         ]
     },
-    {
+	{
+        "shortOperatorName": "vvs-spillmann",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Verkehrslinienplan Verbundraum",
+                "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/Verkehrslinienpl%C3%A4ne/VLP17_Verbundraum.pdf"
+            }
+        ]
+    },
+	{
         "shortOperatorName": "vvs-ssb-bus",
         "contributors": [
             {
@@ -6552,7 +7656,7 @@
             }
         ]
     },
-    {
+	{
         "shortOperatorName": "vvs-ssb-nachtbus",
         "contributors": [
             {
@@ -6583,7 +7687,21 @@
             }
         ]
     },
-    {
+	{
+        "shortOperatorName": "vvs-staebler",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Verkehrslinienplan Verbundraum",
+                "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/Verkehrslinienpl%C3%A4ne/VLP17_Verbundraum.pdf"
+            }
+        ]
+    },
+	{
         "shortOperatorName": "vvs-sve",
         "contributors": [
             {
@@ -6597,7 +7715,35 @@
             }
         ]
     },
-    {
+	{
+        "shortOperatorName": "vvs-svl",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Bus-Liniennetz Landkreis Göppingen",
+                "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/Bus/Netzplan-G%C3%B6ppingen.pdf"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "vvs-sw-herrenberg",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Verkehrslinienplan Verbundraum",
+                "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/Verkehrslinienpl%C3%A4ne/VLP17_Verbundraum.pdf"
+            }
+        ]
+    },
+	{
         "shortOperatorName": "vvs-wbg",
         "contributors": [
             {
@@ -6608,10 +7754,14 @@
             {
                 "name": "Bus-Liniennetz Stadtgebiet Ludwigsburg ab 11.12.2022",
                 "source": "https://www.lvl-jaeger.de/fileadmin/LVL-Material/06_Tarife/Netzplan-Ludwigsburg_2023.svg"
+            },
+			{
+                "name": "Verkehrslinienplan Verbundraum",
+                "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/Verkehrslinienpl%C3%A4ne/VLP17_Verbundraum.pdf"
             }
         ]
     },
-    {
+	{
         "shortOperatorName": "vvs-weg",
         "contributors": [
             {
@@ -6624,7 +7774,21 @@
         "sources": [
             {
                 "name": "Liniennetzplan bwegt",
-                "source": "https://www2.bwegt.de/fileadmin/assets/media/PDF/Karten/Liniennetzplan/bwegt_Karte_Liniennetzplan_Regionalverkehr_19.07.2024_barrierefrei.pdf"
+                "source": "https://www.bwegt.de/fileadmin/media/PDF/Karten/Liniennetzkarte/bwegt_Karte_Liniennetzkarte_Regionalverkehr_02-07-2026_barrierefrei.pdf"
+            }
+        ]
+    },
+	{
+        "shortOperatorName": "vvs-woehr",
+        "contributors": [
+            {
+                "github": "wittighausen"
+            }
+        ],
+        "sources": [
+            {
+                "name": "Verkehrslinienplan Verbundraum",
+                "source": "https://www.vvs.de/fileadmin/2_Verbindungen_und_Mobilitaet/2.3_Liniennetz_und_Tarifzonenplan/Verkehrslinienpl%C3%A4ne/VLP17_Verbundraum.pdf"
             }
         ]
     },
@@ -6899,6 +8063,10 @@
             {
                 "name": "NachtBus-Linie N14: Fahrplan & Linienweg",
                 "source": "https://www.mobiel.de/fileadmin/user_upload/Downloads/NachtBus/N14_Fahrplan_und_Linienweg.pdf"
+            },
+            {
+                "name": "Stadtbahn SEV Sommer 2026",
+                "source": "https://www.mobiel.de/fileadmin/user_upload/Allgemein/2026_News/SEV-Sommerferien/StadtBahn_SEV_Sommer_2026.pdf"
             }
         ]
     },
